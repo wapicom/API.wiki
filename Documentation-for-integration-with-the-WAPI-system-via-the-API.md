@@ -111,28 +111,27 @@ A signature should be indicated in the x-signature HTTP header
         "zipCode": "38062" // String. Required
     },
 
-"pickUpPoint":
+"pickUpPoint": // All fields in this section are required if "selfCollect" field is true
     {
-    "id": "NTM07M" ,
-    "description": "supermercato di la pescado" ,
-    "name": "point NTM07M" ,
-    "address": "Calle di la vino blanco, 2"  ,
-    "city": "Venice" ,
-    "country":"IT",
-    "zipCode":"30123"
+        "id": "NTM07M", // String, code of a pickup point
+        "description": "Vicino all'ospedale di Arco" ,
+        "name": "point NTM07M", 
+        "address": "Calle di la vino blanco, 2",
+        "city": "Arco",
+        "country": "IT",
+        "zipCode": "38062"
     },
-"selfCollect":true, // Boolean - 
-"ReasonForExport":"sale", //String (50) "sale" for default - free text with reason for custom service
 
+"selfCollect": true, // Boolean, specify as true if the parcel must be delivered to pickup point. Not required
+"ReasonForExport": "sale", // String (50), "sale" by default, free text with reason for custom service. Required for customs zone orders
 
- 
-
-"attachments":[
-    {
-    "name" : "name of a file", //String, name of file with extention
-    "body" : "base64 string of byte array (binary object of file)", 
-    "type" : "Invoice" //String
-    }
+"attachments":
+    [
+        {
+            "name" : "name of a file", // String, name of a file with extension. Required if you want to attach a file
+            "body" : "base64 string of byte array (binary object of file)", // Required if you want to attach a file
+            "type" : "Invoice" // String, can be "Invoice", "Customs invoice", "Delivery note" and other. Required if you want to attach a file
+        }
     ]
 
 }
