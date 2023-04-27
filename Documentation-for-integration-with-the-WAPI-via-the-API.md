@@ -34,6 +34,7 @@ A signature should be indicated in the x-signature HTTP header
 
 `{`
 `"order":`
+
 `{`
   `"id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95", // Uuid of the order in your system. Required`
   `"number":"712838612", // String, number of the order in your system. Not required`
@@ -81,52 +82,49 @@ A signature should be indicated in the x-signature HTTP header
     `"additionalService":true //Boolean, is it an additional service (for example - additional packing matherial)`
     `}`
 `],`
-
- 
-
-"warehouse":
-        {"code":"ITWH6", //code of Warehouse if you wish choose this warehouse for send parcel
-        "name":"TWE - IT", // String, name of warehouse
-        "mandatory":true, //Boolean, if you select false - this warehouse will be concider as priority
-        "comment":"Some comment for warehouse" //String - text that will be received to warehouse like additional info 
-    },
-"courierService":
-        {"name":"CorreosExpress", // String, name of courier Service
-        "mandatory":true, //Boolean, if you select false - this courier service will be concider as priority
-        "comment":"Some comment for carrier" //String - text that will be received to warehouse like additional info 
-        },        
-"receiver": 
-    {  
-        "fullName":"receiver name", //String, content full name, last name or other
-        "phone":"123456789", //String 
-        "email":"test@test.com",//String, only with one email address
-        "address":"Via San Dionigi, 19", // String, content street, building, apartment, etc.
-        "city":"Venice", //String
-        "country":"IT",    //String, Code of Country in Alpha-2 code
-        "zipCode":"30123" //String
-    },
-"pickUpPoint":
-    {
-    "id": "NTM07M" ,
-    "description": "supermercato di la pescado" ,
-    "name": "point NTM07M" ,
-    "address": "Calle di la vino blanco, 2"  ,
-    "city": "Venice" ,
-    "country":"IT",
-    "zipCode":"30123"
-    },
-"selfCollect":true, // Boolean - 
-"ReasonForExport":"sale", //String (50) "sale" for default - free text with reason for custom service
+`"warehouse":`
+        `{"code":"ITWH6", //code of Warehouse if you wish choose this warehouse for send parcel`
+        `"name":"TWE - IT", // String, name of warehouse`
+        `"mandatory":true, //Boolean, if you select false - this warehouse will be concider as priority`
+        `"comment":"Some comment for warehouse" //String - text that will be received to warehouse like additional info `
+    `},`
+`"courierService":`
+        `{"name":"CorreosExpress", // String, name of courier Service`
+        `"mandatory":true, //Boolean, if you select false - this courier service will be concider as priority`
+        `"comment":"Some comment for carrier" //String - text that will be received to warehouse like additional info `
+        `},        `
+`"receiver": `
+    `{  `
+        `"fullName":"receiver name", //String, content full name, last name or other`
+        `"phone":"123456789", //String `
+        `"email":"test@test.com",//String, only with one email address`
+        `"address":"Via San Dionigi, 19", // String, content street, building, apartment, etc.`
+        `"city":"Venice", //String`
+        `"country":"IT",    //String, Code of Country in Alpha-2 code`
+        `"zipCode":"30123" //String`
+    `},`
+`"pickUpPoint":`
+    `{`
+    `"id": "NTM07M" ,`
+    `"description": "supermercato di la pescado" ,`
+    `"name": "point NTM07M" ,`
+    `"address": "Calle di la vino blanco, 2"  ,`
+    `"city": "Venice" ,`
+    `"country":"IT",`
+    `"zipCode":"30123"`
+    `},`
+`"selfCollect":true, // Boolean - `
+`"ReasonForExport":"sale", //String (50) "sale" for default - free text with reason for custom service`
 
 
  
 
-"attachments":[
-    {
-    "name" : "name of a file", //String, name of file with extention
-    "body" : "base64 string of byte array (binary object of file)", 
-    "type" : "Invoice" //String
-    }
-    ]
+`"attachments":[`
+    `{`
+    `"name" : "name of a file", //String, name of file with extention`
+    `"body" : "base64 string of byte array (binary object of file)", `
+    `"type" : "Invoice" //String`
+    `}`
+    `]`
 
-}
+`}`
