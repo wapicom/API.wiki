@@ -36,9 +36,9 @@ A signature should be indicated in the x-signature HTTP header
 {
 "order":
 {
-  "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95", // <font size = 5> Пожалуйста, введите текст здесь </font> Uuid of the order in your system. Required
-  "number":"712838612", // String, number of the order in your system. Not required
-  "externalNumber":"982782587RR" // String, number, external order number from a marketplace or something like that. Not required  
+    "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95", // <font size = 5> Пожалуйста, введите текст здесь </font> Uuid of the order in your system. Required
+    "number":"712838612", // String, number of the order in your system. Not required
+    "externalNumber":"982782587RR" // String, number, external order number from a marketplace or something like that. Not required  
 } ,
 
 "date":"2023-04-25T10:54:12", // Date of the order in UTC. Required
@@ -46,7 +46,7 @@ A signature should be indicated in the x-signature HTTP header
 "comment":"some comment ", // String, this comment is not for warehouse or carrier service (comment for warehouse or carrier service see below). Not required
 "currency":"EUR", // String, used for the invoices for the orders to the customs zone. Code of currency by ISO-(4217). Required for customs zone orders
 "preferredDeliveryDate":"2023-04-27T10:54:12", // The day when the order should be delivered to the buyer. The mechanism calculates approximately when to send the order to the warehouse based on the delivery time statistics. Not required
-
+```
 "products":
 [
   {
