@@ -47,6 +47,7 @@ A signature should be indicated in the x-signature HTTP header
 "currency":"EUR", // String, used for the invoices for the orders to the customs zone. Code of currency by ISO-(4217). Required for customs zone orders
 "preferredDeliveryDate":"2023-04-27T10:54:12", // The day when the order should be delivered to the buyer. The mechanism calculates approximately when to send the order to the warehouse based on the delivery time statistics. Not required
 ```
+```
 "products":
 [
   {
@@ -84,7 +85,9 @@ A signature should be indicated in the x-signature HTTP header
     "additionalService": true
     }
 ],
+```
 
+```
 "warehouse":
     {
         "code": "ITWH6", // Code of the warehouse if you want to choose this warehouse for sending your parcel. Ask your manager for full list of warehouses' names and codes. Not required
@@ -99,7 +102,10 @@ A signature should be indicated in the x-signature HTTP header
         "mandatory": true, // Boolean, if you specify false - this courier service will be considered as priority. Not required
         "comment": "Some comment for the carrier" // String - text that will be received to warehouse like additional info. Must be agreed with your manager. Not required
      },        
+```
 
+
+```
 "customer": 
     {  
         "fullName": "customer's name", // String, full name, last name or other. Required
@@ -110,7 +116,9 @@ A signature should be indicated in the x-signature HTTP header
         "country": "IT", // String, code of a country in Alpha-2 code. Required
         "zipCode": "38062" // String. Required
     },
+```
 
+```
 "pickUpPoint": // All fields in this section are required if "selfCollect" field is true
     {
         "id": "NTM07M", // String, code of a pickup point
