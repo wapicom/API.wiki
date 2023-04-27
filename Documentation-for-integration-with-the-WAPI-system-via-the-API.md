@@ -63,25 +63,25 @@ A signature should be indicated in the x-signature HTTP header
     "tax":3.00, // Number, amount of tax for this product line. If tax is not included in "cod" field, you need to specify "taxIncludedInPrice" field as False. Not required
     "total": 18.00, // Number, total amount = (price - discount plus tax) of this product line. Required for customs zone orders. If this is a COD-order, "total" is equal to "cod" field. Required for customs zone orders
     "cod": 18.00, // Number, amount of cash-on-delivery. Required for cash-on-delivery orders
-    "lineId": "1", // String, Number  - id for synchronization with your system when a few same goods in one order. You can use just line number for example
-    "additionalService":false // Boolean, is it an additional service (for example - additional packing matherial)
+    "lineId": "1", // String, Number, used when you need to send only specific lines from the order. Not required
+    "additionalService": false // Boolean, is it an additional service (for example, additional packing material). Not required
     },
     {
     "product":
-          {
-        "name":"Delivery", // String, Product name  
-        "sku":"", //String - sku or alias of product
-        "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95", ////String,Number   uuid in your system
-        "barcode":"" //String (250), barcode of product       
+         {
+         "name":"Delivery", 
+         "sku":"", 
+         "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95", 
+         "barcode":""  
         },
-    "quantity": 1, //Number
-    "price":5.00, //Number , can be 0.00 (example for free delivery)
-    "discount": 0.00, // Number - amount of discount by product line
-    "total": 5.00, // Number, total amount without discount and by product line
-    "cod":5.00, // Number, amount of cash-On-Delivery
-    "lineId":"2", //Srting, Integer  - id for syncronization with your system when a few same goods in one order. You can use just line number for example
-    "tax":0.50, // Number, amount of tax for line
-    "additionalService":true //Boolean, is it an additional service (for example - additional packing matherial)
+    "quantity": 1, 
+    "price": 5.00, // Number, can be 0.00 (example for free delivery)
+    "discount": 0.00, 
+    "tax": 0.50, 
+    "total": 5.00, 
+    "cod": 5.00, 
+    "lineId": "2", 
+    "additionalService": true
     }
 ],
 
