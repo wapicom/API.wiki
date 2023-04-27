@@ -32,55 +32,55 @@ A signature should be indicated in the x-signature HTTP header
 
 ## How to send order to WAPI
 
-{
-"order":
-{
-  "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95", // Uuid of the order in your system. Required
-  "number":"712838612", // String, number of the order in your system. Not required
-  "externalNumber":"982782587RR" // String, number, external order number from a marketplace or something like that. Not required   
-} ,
-"date":"2023-04-25T10:54:12", // Date of the order in UTC. Required
-"taxIncludedInPrice":true, // Boolean, used for the invoices of the orders to the customs zone. True by default. If you specify it as "false" - you need to fill "tax" field in the product line section. Not required
-"comment":"some comment", // String, this comment is not for warehouse or carrier service (comment for warehouse or carrier service see below)
-"currency":"EUR", // String, used for the invoices of the orders to the customs zone. Code of currency by ISO-(4217)
-"preferredDeliveryDate":"2023-06-31T10:54:12",
-"products":
-[
-  {
-    "product":
-          {
-        "name":"Best product", // String, Product name  
-        "sku":"AA19-55", //String - sku or alias of product
-        "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95", ////String,Number   uuid in your system
-        "barcode":"123766912311" //String (250), barcode of product       
-        },
-    "quantity": 2, //Number
-    "price":10.00, //Number  
-    "discount": 2.00, // Number - amount of discount by product line
-    "total": 18.00, // Number, total amount without discount and by product line
-    "cod":18.00, // Number, amount of cash-On-Delivery
-    "lineId":"1", //Srting, Number  - id for syncronization with your system when a few same goods in one order. You can use just line number for example
-    "tax":3.00, // Number, amount of tax for line
-    "additionalService":false //Boolean, is it an additional service (for example - additional packing matherial)
-    },
-    {
-    "product":
-          {
-        "name":"Delivery", // String, Product name  
-        "sku":"", //String - sku or alias of product
-        "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95", ////String,Number   uuid in your system
-        "barcode":"" //String (250), barcode of product       
-        },
-    "quantity": 1, //Number
-    "price":5.00, //Number , can be 0.00 (example for free delivery)
-    "discount": 0.00, // Number - amount of discount by product line
-    "total": 5.00, // Number, total amount without discount and by product line
-    "cod":5.00, // Number, amount of cash-On-Delivery
-    "lineId":"2", //Srting, Integer  - id for syncronization with your system when a few same goods in one order. You can use just line number for example
-    "tax":0.50, // Number, amount of tax for line
-    "additionalService":true //Boolean, is it an additional service (for example - additional packing matherial)
-    }
-],
+`{`
+`"order":`
+`{`
+  `"id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95", // Uuid of the order in your system. Required`
+  `"number":"712838612", // String, number of the order in your system. Not required`
+  `"externalNumber":"982782587RR" // String, number, external order number from a marketplace or something like that. Not required   `
+`} ,`
+`"date":"2023-04-25T10:54:12", // Date of the order in UTC. Required`
+`"taxIncludedInPrice":true, // Boolean, used for the invoices of the orders to the customs zone. True by default. If you specify it as "false" - you need to fill "tax" field in the product line section. Not required`
+`"comment":"some comment", // String, this comment is not for warehouse or carrier service (comment for warehouse or carrier service see below)`
+`"currency":"EUR", // String, used for the invoices of the orders to the customs zone. Code of currency by ISO-(4217)`
+`"preferredDeliveryDate":"2023-06-31T10:54:12",`
+`"products":`
+`[`
+  `{`
+    `"product":`
+          `{`
+        `"name":"Best product", // String, Product name  `
+        `"sku":"AA19-55", //String - sku or alias of product`
+        `"id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95", ////String,Number   uuid in your system`
+        `"barcode":"123766912311" //String (250), barcode of product       `
+        `},`
+    `"quantity": 2, //Number`
+    `"price":10.00, //Number  `
+    `"discount": 2.00, // Number - amount of discount by product line`
+    `"total": 18.00, // Number, total amount without discount and by product line`
+    `"cod":18.00, // Number, amount of cash-On-Delivery`
+    `"lineId":"1", //Srting, Number  - id for syncronization with your system when a few same goods in one order. You can use just line number for example`
+    `"tax":3.00, // Number, amount of tax for line`
+    `"additionalService":false //Boolean, is it an additional service (for example - additional packing matherial)`
+    `},`
+    `{`
+    `"product":`
+          `{`
+        `"name":"Delivery", // String, Product name  `
+        `"sku":"", //String - sku or alias of product`
+        `"id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95", ////String,Number   uuid in your system`
+        `"barcode":"" //String (250), barcode of product       `
+        `},`
+    `"quantity": 1, //Number`
+    `"price":5.00, //Number , can be 0.00 (example for free delivery)`
+    `"discount": 0.00, // Number - amount of discount by product line`
+    `"total": 5.00, // Number, total amount without discount and by product line`
+    `"cod":5.00, // Number, amount of cash-On-Delivery`
+    `"lineId":"2", //Srting, Integer  - id for syncronization with your system when a few same goods in one order. You can use just line number for example`
+    `"tax":0.50, // Number, amount of tax for line`
+    `"additionalService":true //Boolean, is it an additional service (for example - additional packing matherial)`
+    `}`
+`],`
 
  
 
