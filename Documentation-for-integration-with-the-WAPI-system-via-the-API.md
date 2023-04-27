@@ -85,19 +85,21 @@ A signature should be indicated in the x-signature HTTP header
     }
 ],
 
- 
-
 "warehouse":
-        {"code":"ITWH6", //code of Warehouse if you wish choose this warehouse for send parcel
-        "name":"TWE - IT", // String, name of warehouse
-        "mandatory":true, //Boolean, if you select false - this warehouse will be concider as priority
-        "comment":"Some comment for warehouse" //String - text that will be received to warehouse like additional info 
+    {
+        "code": "ITWH6", // Code of the warehouse if you want to choose this warehouse for sending your parcel. Ask your manager for full list of warehouses' names and codes. Not required
+        "name": "TWE - IT", // String, name of the warehouse. Not required
+        "mandatory": true, // Boolean, if you specify false - this warehouse will be considered as priority. Not required
+        "comment": "Some comment for warehouse" // String, text that will be received by warehouse like additional info. Not required
     },
+
 "courierService":
-        {"name":"CorreosExpress", // String, name of courier Service
-        "mandatory":true, //Boolean, if you select false - this courier service will be concider as priority
-        "comment":"Some comment for carrier" //String - text that will be received to warehouse like additional info 
-        },        
+    {
+        "name": "CorreosExpress", // String, name of the courier service. Must be agreed with your manager. Not required
+        "mandatory": true, // Boolean, if you specify false - this courier service will be considered as priority. Not required
+        "comment": "Some comment for the carrier" // String - text that will be received to warehouse like additional info. Must be agreed with your manager. Not required
+     },        
+
 "receiver": 
     {  
         "fullName":"receiver name", //String, content full name, last name or other
