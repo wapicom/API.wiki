@@ -30,3 +30,5 @@ Hash key (e.g. HMAC secret) will be provided personally
 A signature should be indicated in the x-signature HTTP header
 
 ## How to send order to WAPI
+>`POST /outbounds`
+CreateOrder
