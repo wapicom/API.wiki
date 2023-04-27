@@ -95,7 +95,9 @@ A signature should be indicated in the x-signature HTTP header
         "mandatory": true, // Boolean, if you specify false - this warehouse will be considered as priority. Not required
         "comment": "Some comment for warehouse" // String, text that will be received by warehouse like additional info. Not required
     },
+```
 
+```
 "courierService":
     {
         "name": "CorreosExpress", // String, name of the courier service. Must be agreed with your manager. Not required
@@ -129,10 +131,14 @@ A signature should be indicated in the x-signature HTTP header
         "country": "IT",
         "zipCode": "38062"
     },
+```
 
+```
 "selfCollect": true, // Boolean, specify as true if the parcel must be delivered to pickup point. Not required
 "ReasonForExport": "sale", // String (50), "sale" by default, free text with reason for custom service. Required for customs zone orders
+```
 
+```
 "attachments":
     [
         {
