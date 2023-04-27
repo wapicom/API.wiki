@@ -37,9 +37,7 @@ A signature should be indicated in the x-signature HTTP header
 "order":
 {
   "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95", // Uuid of the order in your system. Required
-
   "number":"712838612", // String, number of the order in your system. Not required
-
   "externalNumber":"982782587RR" // String, number, external order number from a marketplace or something like that. Not required  
 } ,
 
