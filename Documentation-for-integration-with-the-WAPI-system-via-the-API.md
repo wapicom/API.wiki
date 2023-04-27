@@ -42,13 +42,9 @@ A signature should be indicated in the x-signature HTTP header
 } ,
 
 "date":"2023-04-25T10:54:12", // Date of the order in UTC. Required
-
 "taxIncludedInPrice":true, // Boolean, used for the invoices for the orders to the customs zone. True by default. If you specify it as "false" - you need to fill "tax" field in the product line section. Not required
-
 "comment":"some comment ", / String, this comment is not for warehouse or carrier service (comment for warehouse or carrier service see below)
-
 "currency":"EUR", // String, used for the invoices for the orders to the customs zone. Code of currency by ISO-(4217). Required for customs zone orders
-
 "preferredDeliveryDate":"2023-04-27T10:54:12", // The day when the order should be delivered to the buyer. The mechanism calculates approximately when to send the order to the warehouse based on the delivery time statistics. 
 
 "products":
