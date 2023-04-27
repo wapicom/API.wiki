@@ -100,16 +100,17 @@ A signature should be indicated in the x-signature HTTP header
         "comment": "Some comment for the carrier" // String - text that will be received to warehouse like additional info. Must be agreed with your manager. Not required
      },        
 
-"receiver": 
+"customer": 
     {  
-        "fullName":"receiver name", //String, content full name, last name or other
-        "phone":"123456789", //String 
-        "email":"test@test.com",//String, only with one email address
-        "address":"Via San Dionigi, 19", // String, content street, building, apartment, etc.
-        "city":"Venice", //String
-        "country":"IT",    //String, Code of Country in Alpha-2 code
-        "zipCode":"30123" //String
+        "fullName": "customer's name", // String, full name, last name or other. Required
+        "phone": "123456789", // String. Required
+        "email": "test@test.com", // String, only with one email address. Not required
+        "address": "Via Francesco II di Borbone, 14", // String, street, building, apartment, etc. Required
+        "city": "Arco, TN", // String, name of the city. For Italy a province must be specified. Required
+        "country": "IT", // String, code of a country in Alpha-2 code. Required
+        "zipCode": "38062" // String. Required
     },
+
 "pickUpPoint":
     {
     "id": "NTM07M" ,
