@@ -18,16 +18,10 @@ API base URL is:
 
 https://first.wapi.com:4443/API/hs/v1/ExternalAPI/APIIntegration/{method}
 
-The endpoint is protected by the authentication token. The personalizes token is provided to each client via token HTTP header. Please ask WAPI It team for a token.
-
+The endpoint is protected by the authentication token. The personalizes token must be specified in a request's header. Please ask WAPI IT team for a token.
 
 Link to the production user interface: https://my.wapi.com/ (please ask your manager for an access).
 
-Message signing
-For the message signing the HMAC-SHA1 is used
-
-Hash key (e.g. HMAC secret) will be provided personally
-A signature should be indicated in the x-signature HTTP header
 
 ## How to send order to WAPI
 >`POST /CreateOrder`
