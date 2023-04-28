@@ -190,7 +190,7 @@ token: <a guid, provided specially for you>
     "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95", // Uuid of the order in your system 
     "number":"712838612", // String, number of the order in your system
     "externalNumber":"982782587RR" // String, number, external order number from a marketplace or something like that
-    //at least one of above fields (order's identifier is required)
+    // at least one of the above fields (order's identifier is required)
     "comment":"test order" // String, the reason of cancellation
 }
 ```
