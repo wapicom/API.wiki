@@ -54,7 +54,7 @@ token: <a guid, provided specially for you>
 "currency":"EUR", // String, used for the invoices for the orders to the customs zone. Code of currency by ISO-(4217). Required for customs zone orders
 "preferredDeliveryDate":"2023-04-27T10:54:12", // The day when the order should be delivered to the buyer. The mechanism calculates approximately when to send the order to the warehouse based on the delivery time statistics. Not required
 ```
-```
+```js
 "products":
 [
   {
@@ -94,7 +94,7 @@ token: <a guid, provided specially for you>
 ],
 ```
 
-```
+```js
 "warehouse":
     {
         "code": "ITWH6", // Code of the warehouse if you want to choose this warehouse for sending your parcel. Ask your manager for full list of warehouses' names and codes. Not required
@@ -104,7 +104,7 @@ token: <a guid, provided specially for you>
     },
 ```
 
-```
+```js
 "courierService":
     {
         "name": "CorreosExpress", // String, name of the courier service. Must be agreed with your manager. Not required
@@ -113,8 +113,7 @@ token: <a guid, provided specially for you>
      },        
 ```
 
-
-```
+```js
 "customer": 
     {  
         "fullName": "customer's name", // String, full name, last name or other. Required
@@ -127,7 +126,7 @@ token: <a guid, provided specially for you>
     },
 ```
 
-```
+```js
 "pickUpPoint": // All fields in this section are required if "selfCollect" field is true
     {
         "id": "NTM07M", // String, code of a pickup point
@@ -140,12 +139,12 @@ token: <a guid, provided specially for you>
     },
 ```
 
-```
+```js
 "selfCollect": true, // Boolean, specify as true if the parcel must be delivered to pickup point. Not required
 "ReasonForExport": "sale", // String (50), "sale" by default, free text with reason for custom service. Required for customs zone orders
 ```
 
-```
+```js
 "attachments":
     [
         {
@@ -161,7 +160,7 @@ token: <a guid, provided specially for you>
  
 **200 OK** 
 
-Status means that order has been created. In response you are getting the Tracking number of the order registered in WAPI system
+Status means that order has been created. In response you are getting the WapiTrackingNumber of the order registered in WAPI system
 
 ```json
 {
