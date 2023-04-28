@@ -159,12 +159,16 @@ Status means that order has been created. In response you are getting the WapiTr
 First response from WAPI:
 ```json
 {
-    "WapiTrackingNumber":"WH0000000024",
-    "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0"
+    "success":true,
+    "data":
+    {
+        "WapiTrackingNumber":"WH0000000024",
+        "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0"
+    }
 }
 ```
 After that WAPI checks stock levels and validates your order and then send WapiTrackingNumber, uuid and status (pending/out of stock/error) by webhook. Webhook from WAPI:
-```json
+```js
 {
     "WapiTrackingNumber":"WH0000000024",
     "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0",
@@ -172,8 +176,6 @@ After that WAPI checks stock levels and validates your order and then send WapiT
 }
 ```
 
-
-Any status except 200 OK should be considered as an error
 
 ## How to cancel an order
 >`POST /CancelOrder`
