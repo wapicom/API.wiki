@@ -150,3 +150,16 @@ A signature should be indicated in the x-signature HTTP header
 
 }
 ```
+**Response:**
+ 
+**200 OK** 
+
+Status means that order has been created. In response you are getting the Tracking number of the order registered in WAPI system
+
+```json
+{
+    "trackingNumber":"WH0000000024"
+}
+```
+
+_Any status except 200 OK should be considered as an error
