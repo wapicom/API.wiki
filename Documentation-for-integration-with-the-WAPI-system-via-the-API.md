@@ -38,7 +38,7 @@ token: <a guid, provided specially for you>
 "order":
     {
         "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95", // Uuid of the order in your system. Required
-        "number":"712838612", // String, number of the order in your system. Not required
+        "number":"712838612", // String, number of the order in your system. Required
         "externalNumber":"982782587RR" // String, number, external order number from a marketplace or something like that. Not required  
     } ,
 
@@ -54,19 +54,19 @@ token: <a guid, provided specially for you>
   {
     "product":
         {
-        "name":"Best product", // String, name of the product. Required
-        "sku":"AA19-55", // String - SKU or alias of the product. Required
+        "name":"Demo Product-1", // String, name of the product. Required
+        "sku":"AA19-55", // String, SKU or alias of the product. Required
         "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95", // String, product's uuid in your system. Required
-        "barcode":"123766912311" // String (250), barcode of product. Not required 
+        "barcode":"123766912311" // String (250), barcode of the product. Not required 
         },
-    "quantity":2, // Number, how many items of of this product line. Required
-    "price":10.00, // Number, the price of this product line. Required
+    "quantity":2, // Number, how many items of this product should be sent. Required
+    "price":10.00, // Number, the price of this product line. Fur Hungary orders this field must be a multiple of 5. Required
     "discount":2.00, // Number, amount of discount of this product line. Not required
     "tax":3.00, // Number, amount of tax for this product line. If tax is not included in "cod" field, you need to specify "taxIncludedInPrice" field as False. Not required
-    "total":18.00, // Number, total amount = (price - discount plus tax) of this product line. Required for customs zone orders. If this is a COD-order, "total" is equal to "cod" field. Required for customs zone orders
+    "total":18.00, // Number, total amount = (price minus discount plus tax) of this product line. Required for customs zone orders. If this is a COD-order, "total" is equal to "cod" field. Required for customs zone orders
     "cod":18.00, // Number, amount of cash-on-delivery. Required for cash-on-delivery orders
-    "lineId":"1", // String, Number, used when you need to send only specific lines from the order. Not required
-    "additionalService":false // Boolean, is it an additional service (for example, additional packing material). Not required
+    "lineId":"1", // String/Number, used when you need to send only specific lines from the order. Not required
+    "additionalService":false // Boolean, specify true if it is an additional service (for example, additional packing material). Not required
     },
     {
     "product":
@@ -77,7 +77,7 @@ token: <a guid, provided specially for you>
          "barcode":""  
         },
     "quantity":1, 
-    "price":5.00, // Number, can be 0.00 (example for free delivery)
+    "price":5.00, // Number, can be 0.00 (an example for free delivery)
     "discount":0.00, 
     "tax":0.50, 
     "total":5.00, 
@@ -91,10 +91,10 @@ token: <a guid, provided specially for you>
 ```js
 "warehouse":
     {
-        "code":"ITWH6", // Code of the warehouse if you want to choose this warehouse for sending your parcel. Ask your manager for full list of warehouses' names and codes. Not required
+        "code":"ITWH6", // Code of the warehouse if you want to choose this warehouse for sending your parcel. Ask your manager for the full list of warehouses' names and codes. Not required
         "name":"TWE - IT", // String, name of the warehouse. Not required
-        "mandatory":true, // Boolean, if you specify false - this warehouse will be considered as priority. Not required
-        "comment":"Some comment for warehouse" // String, text that will be received by warehouse like additional info. Not required
+        "mandatory":true, // Boolean, if you specify as "false" - this warehouse will be considered as priority. Not required
+        "comment":"Some comment for the warehouse" // String, text that will be received by warehouse like additional info. Not required
     },
 ```
 
@@ -102,8 +102,8 @@ token: <a guid, provided specially for you>
 "courierService":
     {
         "name":"CorreosExpress", // String, name of the courier service. Must be agreed with your manager. Not required
-        "mandatory":true, // Boolean, if you specify false - this courier service will be considered as priority. Not required
-        "comment":"Some comment for the carrier" // String - text that will be received to warehouse like additional info. Must be agreed with your manager. Not required
+        "mandatory":true, // Boolean, if you specify "false" - this courier service will be considered as priority. Not required
+        "comment":"Some comment for the carrier" // String, text that will be received by the carrier like additional info. Must be agreed with your manager. Not required
      },        
 ```
 
@@ -124,9 +124,9 @@ token: <a guid, provided specially for you>
 "pickUpPoint": // All fields in this section are required if "selfCollect" field is true
     {
         "id":"NTM07M", // String, code of a pickup point
-        "description":"Vicino all'ospedale di Arco" ,
+        "description":"Vicino all'ospedale di Arco" , // String, description of the pickup point
         "name":"point NTM07M", 
-        "address":"Via Francesco II di Borbone, 12",
+        "address":"Via Francesco II di Borbone, 12", // String, an address of the pickup point
         "city":"Arco",
         "country":"IT",
         "zipCode":"38062"
@@ -134,12 +134,12 @@ token: <a guid, provided specially for you>
 ```
 
 ```js
-"selfCollect":true, // Boolean, specify as true if the parcel must be delivered to pickup point. Not required
-"ReasonForExport":"sale", // String (50), "sale" by default, free text with reason for custom service. Required for customs zone orders
+"selfCollect":true, // Boolean, specify as "true" if the parcel must be delivered to a pickup point. Not required
+"ReasonForExport":"sale", // String (50), "sale" by default, free text with the reason for custom service. Required for customs zone orders
 ```
 
 ```js
-"attachments":
+"attachments": // File attachment must be agreed with your manager
     [
         {
             "name":"name of a file", // String, name of a file with extension. Required if you want to attach a file
