@@ -234,3 +234,113 @@ token: <a guid, provided specially for you>
     "returningQuantity":0 
 }
 ```
+
+
+## How to request status information
+>`POST /GetStatusHistory`
+
+**Headers:**
+```text
+accept: application/json
+content-type: application/json
+token: <a guid, provided specially for you>
+```
+
+```js
+{  
+    "WapiTrackingNumbers":
+    [  
+        "WH0000000024", // Wapi tracking number of the order you want to check
+        ...
+    ]
+}
+```
+
+**Response:**
+
+**200 OK**
+
+```json
+[
+    {
+        "statusHistory": 
+        [
+            {
+                "statusDate": "2022-05-02T05:56:52.05",
+                "statusName": "Pending",
+                "statusComment": null,
+                "troubleStatus": null
+            },
+            {
+                "statusDate": "2022-05-02T06:30:30.15",
+                "statusName": "AssignedToPartner",
+                "statusComment": null,
+                "troubleStatus": null
+            },
+            {
+                "statusDate": "2022-05-02T08:30:04",
+                "statusName": "AssignedToPartner",
+                "statusComment": "RECEIVED",
+                "troubleStatus": null
+            },
+            {
+                "statusDate": "2022-05-02T08:42:15",
+                "statusName": "AssignedToPartner",
+                "statusComment": "Ready for shipment",
+                "troubleStatus": null
+            },
+            {
+                "statusDate": "2022-05-03T01:28:00",
+                "statusName": "InTransit",
+                "statusComment": "Partita dal Centro Operativo SDA",
+                "troubleStatus": null
+            },
+            {
+                "statusDate": "2022-05-03T08:48:00",
+                "statusName": "InTransit",
+                "statusComment": "In consegna",
+                "troubleStatus": null
+            },
+            {
+                "statusDate": "2022-05-03T13:48:00",
+                "statusName": "InTransit",
+                "statusComment": "Mancata consegna per destinatario assente",
+                "troubleStatus": "IsAbsent"
+            },
+            {
+                "statusDate": "2022-05-03T20:30:00",
+                "statusName": "InTransit",
+                "statusComment": "In lavorazione",
+                "troubleStatus": null
+            },
+            {
+                "statusDate": "2022-05-04T13:18:00",
+                "statusName": "InTransit",
+                "statusComment": "Mancata consegna per destinatario assente",
+                "troubleStatus": "IsAbsent"
+            },
+            {
+                "statusDate": "2022-05-04T19:22:00",
+                "statusName": "InTransit",
+                "statusComment": "In lavorazione",
+                "troubleStatus": null
+            },
+            {
+                "statusDate": "2022-05-04T20:43:00",
+                "statusName": "InTransit",
+                "statusComment": "Disponibile per il ritiro presso il Centro Operativo SDA",
+                "troubleStatus": null
+            }
+        ],
+        "statusDate": null,
+        "WapiTrackingNumber": "WH0000653702",
+        "deliveryStatus": "InTransit",
+        "deliveryStatusText": "[04.05.2022 20:43:00] Status: 'InTransit'; Comments: 'Disponibile per il ritiro presso il Centro Operativo SDA'",
+        "troubleStatus": null,
+        "courierName": "SDA",
+        "courierSite": "https://www.sda.it",
+        "courierTrackingNumber": "383148H047484",
+        "courierTrackingSiteLink": "https://www.sda.it/wps/portal/Servizi_online/dettaglio-spedizione?locale=it&tracing.letteraVettura=383148H047484"
+    }
+]
+```
