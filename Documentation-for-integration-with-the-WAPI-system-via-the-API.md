@@ -18,7 +18,7 @@ API base URL is:
 
 https://first.wapi.com:4443/API/hs/v1/ExternalAPI/APIIntegration/{method}
 
-The endpoint is protected by the authentication token. The personalizes token must be specified in a request's header. Please ask WAPI IT team for a token.
+The endpoint is protected by the authentication token. The personalized token must be specified in a request's header. Please ask WAPI IT team for a token.
 
 Link to the production user interface: https://my.wapi.com/ (please ask your manager for an access).
 
