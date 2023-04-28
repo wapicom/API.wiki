@@ -204,8 +204,9 @@ accept: application/json
 content-type: application/json
 token: <a guid, provided specially for you>
 ```
+
 **Body:**
-```json 
+```js 
 {
   "name": "Demo Product-1", // String, name of the product you want to check 
   "sku":"AA19-55", // String - SKU or alias of the product you want to check 
