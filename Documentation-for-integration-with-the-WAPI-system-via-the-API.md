@@ -114,9 +114,9 @@ token: <a guid, provided specially for you>
 ```
 
 ```js
-"customer": 
+"receiver": 
     {  
-        "fullName":"customer's name", // String, full name, last name or other. Required
+        "fullName":"receiver's name", // String, full name of the customer. Required
         "phone":"123456789", // String. Required
         "email":"test@test.com", // String, only with one email address. Not required
         "address":"Via Francesco II di Borbone, 14", // String, street, building, apartment, etc. Required
@@ -160,7 +160,7 @@ token: <a guid, provided specially for you>
  
 **200 OK** 
 
-Status means that order has been created. In response you are getting the WapiTrackingNumber of the order registered in WAPI system
+Status means that order has been created. In response you are getting the WapiTrackingNumber of the order registered in the WAPI system
 
 ```json
 {
@@ -192,5 +192,44 @@ token: <a guid, provided specially for you>
     "externalNumber":"982782587RR" // String, number, external order number from a marketplace or something like that
     // at least one of the above fields (order's identifier is required)
     "comment":"test order" // String, the reason of cancellation
+}
+```
+
+## How to request a stock
+>`POST /GetStock`
+
+**Headers:**
+```text
+accept: application/json
+content-type: application/json
+token: <a guid, provided specially for you>
+```
+**Body:**
+```json 
+{
+  "name": "Demo Product-1", // String, name of the product you want to check 
+  "sku":"AA19-55", // String - SKU or alias of the product you want to check 
+  "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95", // String, product's uuid in your system you want to check 
+  "barcode":"123766912311" // String (250), barcode of product you want to check 
+  // at least one of the above fields (product's identifier is required)
+  "country":"IT", // String, code of a country in Alpha-2 code. Not required
+  "warehouseName":"ITWH2" // Code of the warehouse. Not required
+}
+```
+
+**Response:**
+
+**200 OK**
+
+```json
+{
+    "country":"IT",
+    "warehouseCode":"ITWH2",
+    "sku":"AA19-55",
+    "remainingQuantity":20,
+    "reservedQuantity":2,
+    "availableQuantity":18, 
+    "inTransitQuantity":1, 
+    "returningQuantity":0 
 }
 ```
