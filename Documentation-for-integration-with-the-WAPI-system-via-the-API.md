@@ -65,14 +65,14 @@ token: <a guid, provided specially for you>
         "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95", // String, product's uuid in your system. Required
         "barcode":"123766912311" // String (250), barcode of product. Not required 
         },
-    "quantity": 2, // Number, how many items of of this product line. Required
+    "quantity":2, // Number, how many items of of this product line. Required
     "price":10.00, // Number, the price of this product line. Required
-    "discount": 2.00, // Number, amount of discount of this product line. Not required
+    "discount":2.00, // Number, amount of discount of this product line. Not required
     "tax":3.00, // Number, amount of tax for this product line. If tax is not included in "cod" field, you need to specify "taxIncludedInPrice" field as False. Not required
-    "total": 18.00, // Number, total amount = (price - discount plus tax) of this product line. Required for customs zone orders. If this is a COD-order, "total" is equal to "cod" field. Required for customs zone orders
-    "cod": 18.00, // Number, amount of cash-on-delivery. Required for cash-on-delivery orders
-    "lineId": "1", // String, Number, used when you need to send only specific lines from the order. Not required
-    "additionalService": false // Boolean, is it an additional service (for example, additional packing material). Not required
+    "total":18.00, // Number, total amount = (price - discount plus tax) of this product line. Required for customs zone orders. If this is a COD-order, "total" is equal to "cod" field. Required for customs zone orders
+    "cod":18.00, // Number, amount of cash-on-delivery. Required for cash-on-delivery orders
+    "lineId":"1", // String, Number, used when you need to send only specific lines from the order. Not required
+    "additionalService":false // Boolean, is it an additional service (for example, additional packing material). Not required
     },
     {
     "product":
@@ -82,14 +82,14 @@ token: <a guid, provided specially for you>
          "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95", 
          "barcode":""  
         },
-    "quantity": 1, 
-    "price": 5.00, // Number, can be 0.00 (example for free delivery)
-    "discount": 0.00, 
-    "tax": 0.50, 
-    "total": 5.00, 
-    "cod": 5.00, 
-    "lineId": "2", 
-    "additionalService": true
+    "quantity":1, 
+    "price":5.00, // Number, can be 0.00 (example for free delivery)
+    "discount":0.00, 
+    "tax":0.50, 
+    "total":5.00, 
+    "cod":5.00, 
+    "lineId":"2", 
+    "additionalService":true
     }
 ],
 ```
@@ -97,60 +97,60 @@ token: <a guid, provided specially for you>
 ```js
 "warehouse":
     {
-        "code": "ITWH6", // Code of the warehouse if you want to choose this warehouse for sending your parcel. Ask your manager for full list of warehouses' names and codes. Not required
-        "name": "TWE - IT", // String, name of the warehouse. Not required
-        "mandatory": true, // Boolean, if you specify false - this warehouse will be considered as priority. Not required
-        "comment": "Some comment for warehouse" // String, text that will be received by warehouse like additional info. Not required
+        "code":"ITWH6", // Code of the warehouse if you want to choose this warehouse for sending your parcel. Ask your manager for full list of warehouses' names and codes. Not required
+        "name":"TWE - IT", // String, name of the warehouse. Not required
+        "mandatory":true, // Boolean, if you specify false - this warehouse will be considered as priority. Not required
+        "comment":"Some comment for warehouse" // String, text that will be received by warehouse like additional info. Not required
     },
 ```
 
 ```js
 "courierService":
     {
-        "name": "CorreosExpress", // String, name of the courier service. Must be agreed with your manager. Not required
-        "mandatory": true, // Boolean, if you specify false - this courier service will be considered as priority. Not required
-        "comment": "Some comment for the carrier" // String - text that will be received to warehouse like additional info. Must be agreed with your manager. Not required
+        "name":"CorreosExpress", // String, name of the courier service. Must be agreed with your manager. Not required
+        "mandatory":true, // Boolean, if you specify false - this courier service will be considered as priority. Not required
+        "comment":"Some comment for the carrier" // String - text that will be received to warehouse like additional info. Must be agreed with your manager. Not required
      },        
 ```
 
 ```js
 "customer": 
     {  
-        "fullName": "customer's name", // String, full name, last name or other. Required
-        "phone": "123456789", // String. Required
-        "email": "test@test.com", // String, only with one email address. Not required
-        "address": "Via Francesco II di Borbone, 14", // String, street, building, apartment, etc. Required
-        "city": "Arco, TN", // String, name of the city. For Italy a province must be specified. Required
-        "country": "IT", // String, code of a country in Alpha-2 code. Required
-        "zipCode": "38062" // String. Required
+        "fullName":"customer's name", // String, full name, last name or other. Required
+        "phone":"123456789", // String. Required
+        "email":"test@test.com", // String, only with one email address. Not required
+        "address":"Via Francesco II di Borbone, 14", // String, street, building, apartment, etc. Required
+        "city":"Arco, TN", // String, name of the city. For Italy a province must be specified. Required
+        "country":"IT", // String, code of a country in Alpha-2 code. Required
+        "zipCode":"38062" // String. Required
     },
 ```
 
 ```js
 "pickUpPoint": // All fields in this section are required if "selfCollect" field is true
     {
-        "id": "NTM07M", // String, code of a pickup point
-        "description": "Vicino all'ospedale di Arco" ,
-        "name": "point NTM07M", 
-        "address": "Calle di la vino blanco, 2",
-        "city": "Arco",
-        "country": "IT",
-        "zipCode": "38062"
+        "id":"NTM07M", // String, code of a pickup point
+        "description":"Vicino all'ospedale di Arco" ,
+        "name":"point NTM07M", 
+        "address":"Via Francesco II di Borbone, 12",
+        "city":"Arco",
+        "country":"IT",
+        "zipCode":"38062"
     },
 ```
 
 ```js
-"selfCollect": true, // Boolean, specify as true if the parcel must be delivered to pickup point. Not required
-"ReasonForExport": "sale", // String (50), "sale" by default, free text with reason for custom service. Required for customs zone orders
+"selfCollect":true, // Boolean, specify as true if the parcel must be delivered to pickup point. Not required
+"ReasonForExport":"sale", // String (50), "sale" by default, free text with reason for custom service. Required for customs zone orders
 ```
 
 ```js
 "attachments":
     [
         {
-            "name" : "name of a file", // String, name of a file with extension. Required if you want to attach a file
-            "body" : "base64 string of byte array (binary object of file)", // Required if you want to attach a file
-            "type" : "Invoice" // String, can be "Invoice", "Customs invoice", "Delivery note" and other. Required if you want to attach a file
+            "name":"name of a file", // String, name of a file with extension. Required if you want to attach a file
+            "body":"base64 string of byte array (binary object of file)", // Required if you want to attach a file
+            "type":"Invoice" // String, can be "Invoice", "Customs invoice", "Delivery note" and other. Required if you want to attach a file
         }
     ]
 
@@ -186,9 +186,11 @@ token: <a guid, provided specially for you>
 **Body:**
 ```js
 {  
-    "trackingNumber":"WH0000XXXXXX",  // Enter here the tracking number of the order you want to cancel
-    "orderNumber": "XX0011", // Order number from your ERP system
-    "sourceOrderId": "1212121212", // order Id from a platform where order is originated
-    "comment":"test order"
+    "WapiTrackingNumber":"WH0000XXXXXX",  // Wapi tracking number of the order you want to cancel
+    "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95", // Uuid of the order in your system 
+    "number":"712838612", // String, number of the order in your system
+    "externalNumber":"982782587RR" // String, number, external order number from a marketplace or something like that
+    //at least one of above fields (order's identifier is required)
+    "comment":"test order" // String, the reason of cancellation
 }
 ```
