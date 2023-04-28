@@ -154,11 +154,12 @@ token: <a guid, provided specially for you>
  
 **200 OK** 
 
-Status means that order has been created. In response you are getting the WapiTrackingNumber of the order registered in the WAPI system
+Status means that order has been created. In response you are getting the WapiTrackingNumber and uuid of the order registered in the WAPI system. 
 
 ```json
 {
-    "WapiTrackingNumber":"WH0000000024"
+    "WapiTrackingNumber":"WH0000000024",
+    "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0"
 }
 ```
 
