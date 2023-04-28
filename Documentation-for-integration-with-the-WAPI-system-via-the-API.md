@@ -240,6 +240,7 @@ token: <a guid, provided specially for you>
     "country":"IT",
     "warehouseCode":"ITWH2",
     "sku":"AA19-55",
+    "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95",
     "remainingQuantity":20,
     "reservedQuantity":2,
     "availableQuantity":18, 
