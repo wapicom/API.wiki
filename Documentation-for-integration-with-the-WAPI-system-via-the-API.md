@@ -233,7 +233,7 @@ token: <a guid, provided specially for you>
 
 
 ## How to request status information
->`POST /GetStatusHistory`
+>`GET /GetStatusHistory`
 
 **Headers:**
 ```text
@@ -242,13 +242,15 @@ content-type: application/json
 token: <a guid, provided specially for you>
 ```
 
+**Body:**
 ```js
 {  
-    "WapiTrackingNumbers":
-    [  
-        "WH0000000024", // Wapi tracking number of the order you want to check
-        ...
-    ]
+    "WapiTrackingNumber":"WH0000000024",  // Wapi tracking number of the order you want to check
+    "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0", // Uuid of the order in the WAPI system 
+    "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95", // Uuid of the order in your system 
+    "number":"712838612", // String, number of the order in your system
+    "externalNumber":"982782587RR" // String, number, external order number from a marketplace or something like that
+    // at least one of the above fields (order's identifier is required)
 }
 ```
 
@@ -328,8 +330,9 @@ token: <a guid, provided specially for you>
                 "troubleStatus": null
             }
         ],
-        "statusDate": null,
-        "WapiTrackingNumber": "WH0000653702",
+        "statusDate": "2022-05-04T23:41:00",
+        "WapiTrackingNumber":"WH0000000024",  
+        "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0", 
         "deliveryStatus": "InTransit",
         "deliveryStatusText": "[04.05.2022 20:43:00] Status: 'InTransit'; Comments: 'Disponibile per il ritiro presso il Centro Operativo SDA'",
         "troubleStatus": null,
