@@ -181,7 +181,8 @@ token: <a guid, provided specially for you>
 **Body:**
 ```js
 {  
-    "WapiTrackingNumber":"WH0000XXXXXX",  // Wapi tracking number of the order you want to cancel
+    "WapiTrackingNumber":"WH0000000024",  // Wapi tracking number of the order you want to cancel
+    "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0", // Uuid of the order in the WAPI system 
     "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95", // Uuid of the order in your system 
     "number":"712838612", // String, number of the order in your system
     "externalNumber":"982782587RR" // String, number, external order number from a marketplace or something like that
@@ -191,7 +192,7 @@ token: <a guid, provided specially for you>
 ```
 
 ## How to request a stock
->`POST /GetStock`
+>`GET /GetStock`
 
 **Headers:**
 ```text
