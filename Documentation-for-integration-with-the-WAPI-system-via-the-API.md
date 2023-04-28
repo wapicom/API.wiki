@@ -154,14 +154,24 @@ token: <a guid, provided specially for you>
  
 **200 OK** 
 
-Status means that order has been created. In response you are getting the WapiTrackingNumber and uuid of the order registered in the WAPI system. 
+Status means that order has been created. In response you are getting the WapiTrackingNumber and uuid of the order registered in the WAPI system. First, WAPI send WapiTrackingNumber and uuid as a response. 
 
+First response from WAPI:
 ```json
 {
     "WapiTrackingNumber":"WH0000000024",
     "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0"
 }
 ```
+After that WAPI checks stock levels and validates your order and then send WapiTrackingNumber, uuid and status (pending/out of stock/error) by webhook. Webhook from WAPI:
+```json
+{
+    "WapiTrackingNumber":"WH0000000024",
+    "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0",
+    status: "Pending"
+}
+```
+
 
 Any status except 200 OK should be considered as an error
 
