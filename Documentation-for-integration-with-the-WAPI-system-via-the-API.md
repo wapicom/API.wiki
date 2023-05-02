@@ -283,15 +283,15 @@ token: <a guid, provided specially for you>
 {
   "product":
     {
-      "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95",        // Product's uuid in your system
-      "uuid":"4d6991de-87e8-42e9-bfc9-992be1cc7e95",      // Product's uuid in the WAPI system
-      "name":"Demo Product-1",                            // Name of the product
-      "sku":"AA19-55",                                    // SKU or alias of the product  
-      "barcode":"123766912311"                            // Barcode of the product
-                                                          // At least one of the above fields must be specified f you want to check stock levels for special product
+      "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95",       // Product's uuid in your system
+      "uuid":"4d6991de-87e8-42e9-bfc9-992be1cc7e95",     // Product's uuid in the WAPI system
+      "name":"Demo Product-1",                           // Name of the product
+      "sku":"AA19-55",                                   // SKU or alias of the product  
+      "barcode":"123766912311"                           // Barcode of the product
+                                                         // At least one of the above fields must be specified if you want to check stock levels for special product
     },   
-  "country":"IT",                                         // Optional, Code of a country in Alpha-2 code
-  "warehouseCode":"ITWH2"                                 // Optional, Code of the warehouse       
+  "country":"IT",                                        // Code of a country in Alpha-2 code
+  "warehouseCode":"ITWH2"                                // Code of the warehouse       
 }
 ```
 
@@ -353,14 +353,15 @@ token: <a guid, provided specially for you>
 "orders":
   [
     {
-      "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95",     // Uuid of the order in your system 
-      "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0", // Uuid of the order in the WAPI system
-      "wapiTrackingNumber":"WH0000000024",  // Wapi tracking number of the order you want to check
+      "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95",       // Uuid of the order in your system 
+      "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0",     // Uuid of the order in the WAPI system
+      "wapiTrackingNumber":"WH0000000024",               // Wapi tracking number of the order you want to check
+                                                         // At least one of the above fields (order's identifier) is required
     },
     {
-      "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e92",     // Uuid of the order in your system 
-      "uuid":"5cbfacf0-e07c-11ed-9b50-5bad0f6899d0", // Uuid of the order in the WAPI system
-      "wapiTrackingNumber":"WH0000000078",  // Wapi tracking number of the order you want to check
+      "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e92",       
+      "uuid":"5cbfacf0-e07c-11ed-9b50-5bad0f6899d0", 
+      "wapiTrackingNumber":"WH0000000078",  
     }
   ]
 }
