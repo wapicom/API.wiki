@@ -36,16 +36,16 @@ token: <a guid, provided specially for you>
 {
 "order":
   {
-    "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95",     // Required,  (Type: String, Integer), Order uuid in your system.  If your system hasn't an id, specify your order number here
-    "number":"712838612",                            // Required,  (Type: String, Integer), Number of the order in your system
-    "externalNumber":"982782587RR"                   // Optional,  (Type: String, Integer - By default: ""), External order number from a marketplace or something like that
+    "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95",           // Required,  (Type: String, Integer), Order uuid in your system.  If your system hasn't an id, specify your order number here
+    "number":"712838612",                                  // Required,  (Type: String, Integer), Number of the order in your system
+    "externalNumber":"982782587RR"                         // Optional,  (Type: String, Integer - By default: ""), External order number from a marketplace or something like that
   },
 
-"date":"2023-04-25T10:54:12",                        // Required,  (Type: Date), Date of the order in UTC
-"taxIncludedInPrice":true,                           // Optional,  (Type: Boolean - By default: true), Used for the invoices for the orders to the customs zone. If you specify it as "false" - you need to fill "tax" field in the product line section
-"comment":"some comment ",                           // Optional,  (Type: String - By default: ""),  This comment is not for warehouse or carrier service (comment for warehouse or carrier service see below)
-"currency":"EUR",                                    // Optional,  (Type: String - By default: "EUR"), Used for the invoices for the orders to the customs zone. Code of currency by ISO-(4217). Required for customs zone orders
-"preferredDeliveryDate":"2023-04-27T10:54:12",       // Optional,  (Type: Date - By default: null), The day when the order should be delivered to the buyer. The mechanism calculates approximately when to send the order to the warehouse based on the delivery time statistics.
+"date":"2023-04-25T10:54:12",                              // Required,  (Type: Date), Date of the order in UTC
+"taxIncludedInPrice":true,                                 // Optional,  (Type: Boolean - By default: true), Used for the invoices for the orders to the customs zone. If you specify it as "false" - you need to fill "tax" field in the product line section
+"comment":"some comment ",                                 // Optional,  (Type: String - By default: ""),  This comment is not for warehouse or carrier service (comment for warehouse or carrier service see below)
+"currency":"EUR",                                          // Optional,  (Type: String - By default: "EUR"), Used for the invoices for the orders to the customs zone. Code of currency by ISO-(4217). Required for customs zone orders
+"preferredDeliveryDate":"2023-04-27T10:54:12",             // Optional,  (Type: Date - By default: null), The day when the order should be delivered to the buyer. The mechanism calculates approximately when to send the order to the warehouse based on the delivery time statistics.
 ```
 ```js
 "products":
