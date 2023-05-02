@@ -213,7 +213,6 @@ After that WAPI checks stock levels and validates your order and then sends wapi
 ```
 
 ```json
-// 2nd example of a webhook if the order wasn't created in Wapi
 {
     "success":false,
     "data":
