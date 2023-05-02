@@ -325,109 +325,113 @@ token: <a guid, provided specially for you>
 
 **Headers:**
 ```text
-accept: application/json
 content-type: application/json
 token: <a guid, provided specially for you>
 ```
 
 **Body:**
 ```js
-{  
-    "WapiTrackingNumber":"WH0000000024",  // Wapi tracking number of the order you want to check
-    "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0", // Uuid of the order in the WAPI system 
-    "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95", // Uuid of the order in your system 
-    "number":"712838612", // String, number of the order in your system
-    "externalNumber":"982782587RR" // String, number, external order number from a marketplace or something like that
-    // at least one of the above fields (order's identifier is required)
+{  
+"orders":
+  [
+    {
+      "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95",     // Uuid of the order in your system 
+      "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0", // Uuid of the order in the WAPI system
+      "wapiTrackingNumber":"WH0000000024",  // Wapi tracking number of the order you want to check
+    },
+    {
+      "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e92",     // Uuid of the order in your system 
+      "uuid":"5cbfacf0-e07c-11ed-9b50-5bad0f6899d0", // Uuid of the order in the WAPI system
+      "wapiTrackingNumber":"WH0000000078",  // Wapi tracking number of the order you want to check
+    }
+  ]
 }
 ```
 
 **Response:**
 
-**200 OK**
+```js
+{
+"orders":
+  [
+    {
+      "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95",     // Uuid of the order in your system 
+      "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0", // Uuid of the order in the WAPI system
+      "wapiTrackingNumber":"WH0000000024",  // Wapi tracking number of the order 
+      "courierName": "SDA",
+      "status":"InTransit", // current status of order
+      "courierSite": "https://www.sda.it",
+      "trackingNumbers":
+        [        
+          {
+            "status": "InTransit", //current status for track
+            "statusDate": "2023-01-04T23:41:00", //last update date 
+            "additionalInfo": "[04.05.2022 20:43:00] Status: 'InTransit'; Comments: 'Disponibile per il ritiro presso il Centro Operativo SDA'",        
+            "courierTrackingNumber": "383148H047484",
+            "courierTrackingSiteLink": "[https://www.sda.it/wps/portal/Servizi_online/dettaglio-spedizione?locale=it&tracing.letteraVettura=383148H047484"](https://www.sda.it/wps/portal/Servizi_online/dettaglio-spedizione?locale=it&tracing.letteraVettura=383148H047484%22)
+          },    
+          {
+            "status": "InTransit", // current status for track
+            "statusDate": "2023-01-04T23:41:00", //last update date 
+            "additionalInfo": "[04.05.2022 20:43:00] Status: 'InTransit'; Comments: 'Disponibile per il ritiro presso il Centro Operativo SDA'",        
+            "courierTrackingNumber": "383148H047485",
+            "courierTrackingSiteLink": "[https://www.sda.it/wps/portal/Servizi_online/dettaglio-spedizione?locale=it&tracing.letteraVettura=383148H047485"](https://www.sda.it/wps/portal/Servizi_online/dettaglio-spedizione?locale=it&tracing.letteraVettura=383148H047485%22)
+          }    
+        ],
 
-```json
-[
-    {
-        "statusHistory": 
+
+      "statusHistory": 
         [
-            {
-                "statusDate": "2022-05-02T05:56:52.05",
-                "statusName": "Pending",
-                "statusComment": null,
-                "troubleStatus": null
-            },
-            {
-                "statusDate": "2022-05-02T06:30:30.15",
-                "statusName": "AssignedToPartner",
-                "statusComment": null,
-                "troubleStatus": null
-            },
-            {
-                "statusDate": "2022-05-02T08:30:04",
-                "statusName": "AssignedToPartner",
-                "statusComment": "RECEIVED",
-                "troubleStatus": null
-            },
-            {
-                "statusDate": "2022-05-02T08:42:15",
-                "statusName": "AssignedToPartner",
-                "statusComment": "Ready for shipment",
-                "troubleStatus": null
-            },
-            {
-                "statusDate": "2022-05-03T01:28:00",
-                "statusName": "InTransit",
-                "statusComment": "Partita dal Centro Operativo SDA",
-                "troubleStatus": null
-            },
-            {
-                "statusDate": "2022-05-03T08:48:00",
-                "statusName": "InTransit",
-                "statusComment": "In consegna",
-                "troubleStatus": null
-            },
-            {
-                "statusDate": "2022-05-03T13:48:00",
-                "statusName": "InTransit",
-                "statusComment": "Mancata consegna per destinatario assente",
-                "troubleStatus": "IsAbsent"
-            },
-            {
-                "statusDate": "2022-05-03T20:30:00",
-                "statusName": "InTransit",
-                "statusComment": "In lavorazione",
-                "troubleStatus": null
-            },
-            {
-                "statusDate": "2022-05-04T13:18:00",
-                "statusName": "InTransit",
-                "statusComment": "Mancata consegna per destinatario assente",
-                "troubleStatus": "IsAbsent"
-            },
-            {
-                "statusDate": "2022-05-04T19:22:00",
-                "statusName": "InTransit",
-                "statusComment": "In lavorazione",
-                "troubleStatus": null
-            },
-            {
-                "statusDate": "2022-05-04T20:43:00",
-                "statusName": "InTransit",
-                "statusComment": "Disponibile per il ritiro presso il Centro Operativo SDA",
-                "troubleStatus": null
-            }
-        ],
-        "statusDate": "2022-05-04T23:41:00",
-        "WapiTrackingNumber":"WH0000000024",  
-        "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0", 
-        "deliveryStatus": "InTransit",
-        "deliveryStatusText": "[04.05.2022 20:43:00] Status: 'InTransit'; Comments: 'Disponibile per il ritiro presso il Centro Operativo SDA'",
-        "troubleStatus": null,
-        "courierName": "SDA",
-        "courierSite": "https://www.sda.it",
-        "courierTrackingNumber": "383148H047484",
-        "courierTrackingSiteLink": "https://www.sda.it/wps/portal/Servizi_online/dettaglio-spedizione?locale=it&tracing.letteraVettura=383148H047484"
+          {
+            "status": "Pending",
+            "trackingNumber": "",
+            "statusDate": "2023-04-18T07:10:52",
+            "additionalInfo": ""
+          },
+          {
+            "status": "Assigned to partner",
+            "trackingNumber": "",
+            "statusDate": "2023-04-18T08:00:52",
+            "additionalInfo": "[18.04.2023 08:00:49] Status: 'AssignedToPartner'"
+          },
+          {
+            "status": "In transit",
+            "trackingNumber": "383148H047484",
+            "statusDate": "2023-04-19T18:51:06",
+            "additionalInfo": "[19.04.2023 18:51:00] Status: 'InTransit'; Comments: 'EN RUTA A LOCALIDAD DE DESTINO. Su envío está en uno de nuestro vehículos siendo transportado a la localidad de destino. Lo recibirá en la fecha de entrega prevista.'; Location: 'VALENCIA'"
+          },
+          {
+            "status": "In transit",
+            "trackingNumber": "383148H047485",
+            "statusDate": "2023-04-19T18:51:06",
+            "additionalInfo": "[19.04.2023 18:51:00] Status: 'InTransit'; Comments: 'EN RUTA A LOCALIDAD DE DESTINO. Su envío está en uno de nuestro vehículos siendo transportado a la localidad de destino. Lo recibirá en la fecha de entrega prevista.'; Location: 'VALENCIA'"
+          },
+          {
+            "status": "In transit",
+            "trackingNumber": "383148H047484",
+            "statusDate": "2023-04-19T18:51:07",
+            "additionalInfo": "[19.04.2023 18:51:00] Status: 'InTransit'; Comments: 'ADMITIDO'; Location: 'VALENCIA'"
+          },
+          {
+            "status": "In transit",
+            "trackingNumber": "383148H047485",
+            "statusDate": "2023-04-19T18:51:07",
+            "additionalInfo": "[20.04.2023 18:51:00] Status: 'InTransit'; Comments: 'ADMITIDO'; Location: 'VALENCIA'"
+          },
+          {
+            "status": "In transit",
+            "trackingNumber": "383148H047484",
+            "statusDate": "2023-04-20T08:45:07",
+            "additionalInfo": "[20.04.2023 08:45:00] Status: 'InTransit'; Comments: 'EN REPARTO. Su envío se encuentra en reparto. Lo recibirá en la fecha de entrega prevista.'; Location: 'LEIRIA'"
+          },
+          {
+            "status": "Returned to sender",
+            "trackingNumber": "383148H047484",
+            "statusDate": "2023-04-21T17:03:10",
+            "additionalInfo": "[21.04.2023 17:03:00] Status: 'ReturnedToSender'; Comments: 'DEVUELTO. Su envío no ha podido ser entregado al no haberse hecho efectivo el importe solicitado.'; Location: 'LEIRIA'"
+          }
+        ]
     }
-]
+  ]
+}
 ```
