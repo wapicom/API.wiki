@@ -281,19 +281,41 @@ token: <a guid, provided specially for you>
 
 **Response:**
 
-**200 OK**
-
 ```json
 {
-    "country":"IT",
-    "warehouseCode":"ITWH2",
-    "sku":"AA19-55",
-    "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95",
-    "remainingQuantity":20,
-    "reservedQuantity":2,
-    "availableQuantity":18, 
-    "inTransitQuantity":1, 
-    "returningQuantity":0 
+"success":true,
+"errorMessage:null,
+"data": 
+  [
+    {
+      "remainingQuantity": 79,
+      "reservedQuantity": 0,
+      "product":
+        {
+          "id": "2c6991de-87e8-42e9-bfc9-992be1cc7e95", // Product's uuid in your system. 
+          "uuid": "4d6991de-87e8-42e9-bfc9-992be1cc7e95", // Product's uuid in the WAPI system.  
+          "name": "Demo Product-1", // Name of the product. 
+          "sku": "AA19-55" // SKU or alias of the product. 
+        },
+      "warehouseName": "Warehouse1",
+      "warehouseCode": "WH3",
+      "country": "ES"
+      },
+    {
+      "remainingQuantity": 347,
+      "reservedQuantity": 0,
+      "product":
+        {
+          "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95", 
+          "uuid":"4d6991de-87e8-42e9-bfc9-992be1cc7e95", 
+          "name":"Demo Product-1", 
+          "sku":"AA19-55" 
+        },
+      "warehouseName": "Warehouse2",
+      "warehouseCode": "WH1",
+      "country": "US"
+    }
+  ]
 }
 ```
 
