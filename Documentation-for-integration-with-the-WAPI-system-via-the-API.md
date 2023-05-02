@@ -91,7 +91,7 @@ token: <a guid, provided specially for you>
 "warehouse":
     {
         "code":"ITWH6", // Code of the warehouse if you want to choose this warehouse for sending your parcel. Ask your manager for the full list of warehouses' names and codes. Not required
-        "name":"Warehouse_name - IT", // String, name of the warehouse. Not required
+        "name":"Warehouse1", // String, name of the warehouse. Not required
         "mandatory":true, // Boolean, if you specify as "false" - this warehouse will be considered as priority. Not required
         "comment":"Some comment for the warehouse" // String, text that will be received by warehouse like additional info. Not required
     },
@@ -281,7 +281,7 @@ token: <a guid, provided specially for you>
 
 **Response:**
 
-```json
+```js
 {
 "success":true,
 "errorMessage:null,
@@ -298,8 +298,8 @@ token: <a guid, provided specially for you>
           "sku": "AA19-55" // SKU or alias of the product. 
         },
       "warehouseName": "Warehouse1",
-      "warehouseCode": "WH3",
-      "country": "ES"
+      "warehouseCode": "ITWH2",
+      "country": "IT"
       },
     {
       "remainingQuantity": 347,
@@ -312,8 +312,8 @@ token: <a guid, provided specially for you>
           "sku":"AA19-55" 
         },
       "warehouseName": "Warehouse2",
-      "warehouseCode": "WH1",
-      "country": "US"
+      "warehouseCode": "ITWH2",
+      "country": "IT"
     }
   ]
 }
