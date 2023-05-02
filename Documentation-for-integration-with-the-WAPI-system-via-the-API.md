@@ -206,20 +206,21 @@ After that WAPI checks stock levels and validates your order and then sends wapi
     {
         "wapiTrackingNumber":"WH0000000024",
         "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0"
-    }
+    },
     "status": "Out of stock",
     "errorMessage":"Product Demo-1 is out of stock"
 }
 ```
 
 ```json
+// 2nd example of a webhook if the order wasn't created in Wapi
 {
     "success":false,
     "data":
     {
         "wapiTrackingNumber":"WH0000000024",
         "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0"
-    }
+    },
     "status": "Error",
     "errorMessage":"In requested country COD is not supported"
 }
