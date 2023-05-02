@@ -261,7 +261,9 @@ token: <a guid, provided specially for you>
 
 **Body:**
 ```js 
-// if you don't pass any of the parameters, you'll get the stock information for all your products in all warehouses. An empty value (null) will also work as a filter. If you don't need to filter, just don't pass the parameter (product/country/warehouse).
+// if you don't pass any of the parameters, you'll get the stock information for all your products in all warehouses. 
+// An empty value (null) will also work as a filter. 
+// If you don't need to filter, just don't pass the parameter (product/country/warehouse).
 {
     "product":
         {
