@@ -3,7 +3,7 @@ Warehouse API is a service that provides easy and understandable working with wa
 How the process works:
 
 *   you send an order via API to the WAPI system
-*   the order is handled by the WAPI system (if there are no errors, lack of leftovers, etc.)
+*   the order is handled by the WAPI system (if there are no errors, lack of inventory, etc.)
 *   the WAPI system sends the order to the warehouse system
 *   the warehouse picks and packs the parcel and passes the parcel to the courier
 *   the parcel goes to the final customer 
