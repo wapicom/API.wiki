@@ -143,9 +143,9 @@ token: <a guid, provided specially for you>
 "attachments":                                           // File attachment must be agreed with your manager
   [
     {
-      "name":"name of a file",                           // Optional,  (Type: String), name of a file with extension. Required if you want to attach a file
-      "body":"base64 string of byte array",              // Optional,  (Type: String)
-      "type":"Invoice"                                   // Optional,  (Type: String), can be "Invoice", "Customs invoice", "Delivery note" and other. Required if you want to attach a file
+      "name":"name of a file",                           // Optional,  (Type: String), Name of a file with extension. Required if you want to attach a file
+      "body":"base64 string of byte array",              // Optional,  (Type: String), Binary object of file
+      "type":"Invoice"                                   // Optional,  (Type: String), Can be "Invoice", "Customs invoice", "Delivery note" and other. Required if you want to attach a file
     }
   ]
 
