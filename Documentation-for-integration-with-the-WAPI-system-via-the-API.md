@@ -91,34 +91,34 @@ token: <a guid, provided specially for you>
 
 ```js
 "warehouse":
-    {
-        "code":"ITWH6", // Code of the warehouse if you want to choose this warehouse for sending your parcel. Ask your manager for the full list of warehouses' names and codes. Not required
-        "name":"Warehouse1", // String, name of the warehouse. Not required
-        "mandatory":true, // Boolean, if you specify as "false" - this warehouse will be considered as priority. Not required
-        "comment":"Some comment for the warehouse" // String, text that will be received by warehouse like additional info. Not required
-    },
+  {
+    "code":"ITWH6",                                        // Optional,  (Type: String), Code of the warehouse if you want to choose this warehouse for sending your parcel. Ask your manager for the full list of warehouses' names and codes
+    "name":"Warehouse1",                                   // Optional,  (Type: String), Name of the warehouse
+    "mandatory":true,                                      // Optional,  (Type: Boolean), If you specify as false - this warehouse will be considered as priority
+    "comment":"Some comment for the warehouse"             // Optional,  (Type: String), Text that will be received by warehouse like additional info. The option to send comments to the warehouse must be agreed with your manager
+  },
 ```
 
 ```js
 "courierService":
-    {
-        "name":"CorreosExpress", // String, name of the courier service. Must be agreed with your manager. Not required
-        "mandatory":true, // Boolean, if you specify "false" - this courier service will be considered as priority. Not required
-        "comment":"Some comment for the carrier" // String, text that will be received by the carrier like additional info. Must be agreed with your manager. Not required
-     },        
+  {
+    "name":"CorreosExpress",                              // Optional,  (Type: String), Name of the courier service. Must be agreed with your manager
+    "mandatory":true,                                     // Optional,  (Type: Boolean), If you specify as false - this courier service will be considered as priority
+    "comment":"Some comment for the carrier"              // Optional,  (Type: String), Text that will be received by the carrier like additional info. Must be agreed with your manager
+  },        
 ```
 
 ```js
 "receiver": 
-    {  
-        "fullName":"receiver's name", // String, full name of the customer. Required
-        "phone":"123456789", // String. Required
-        "email":"test@test.com", // String, only with one email address. Not required
-        "address":"Via Francesco II di Borbone, 14", // String, street, building, apartment, etc. Required
-        "city":"Arco, TN", // String, name of the city. For Italy a province must be specified. Required
-        "country":"IT", // String, code of a country in Alpha-2 code. Required
-        "zipCode":"38062" // String. Required
-    },
+  {  
+    "fullName":"receiver's name",                         // Required,  (Type: String), Full name of the customer
+    "phone":"123456789",                                  // Required,  (Type: String), Customer's phone number
+    "email":"test@test.com",                              // Optional,  (Type: String), Customer's email address
+    "address":"Via Francesco II di Borbone, 14",          // Required,  (Type: String), Street, building, apartment, etc
+    "city":"Arco, TN",                                    // Required,  (Type: String), Name of the city. For Italy a province must be specified after the city name
+    "country":"IT",                                       // Required,  (Type: String), Code of a country in Alpha-2 code
+    "zipCode":"38062"                                     // Required,  (Type: String), Customer's zipcode
+  },
 ```
 
 ```js
