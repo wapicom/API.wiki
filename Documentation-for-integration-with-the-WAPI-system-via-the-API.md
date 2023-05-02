@@ -53,20 +53,20 @@ token: <a guid, provided specially for you>
   {
     "product":
         {
-           "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95", // String, product's uuid in your system. Required
-           "uuid":"4d6991de-87e8-42e9-bfc9-992be1cc7e95", // String, product's uuid in the WAPI system. Not required
-           "name":"Demo Product-1", // String, name of the product. Required
-           "sku":"AA19-55", // String, SKU or alias of the product. Required
-           "barcode":"123766912311" // String (250), barcode of the product. Not required 
+           "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95",    // Required,  (Type: String, Integer), Product's uuid in your system
+           "uuid":"4d6991de-87e8-42e9-bfc9-992be1cc7e95",  // Optional,  (Type: String), Product's uuid in the WAPI system
+           "name":"Demo Product-1",                        // Required,  (Type: String), Name of the product
+           "sku":"AA19-55",                                // Required,  (Type: String), SKU or alias of the product
+           "barcode":"123766912311"                        // Optional,  (Type: String), Barcode of the product
         },
-    "quantity":2, // Number, how many items of this product should be sent. Required
-    "price":10.00, // Number, the price of this product line. Fur Hungary orders this field must be a multiple of 5. Required
-    "discount":2.00, // Number, amount of discount of this product line. Not required
-    "tax":3.00, // Number, amount of tax for this product line. If tax is not included in "cod" field, you need to specify "taxIncludedInPrice" field as False. Not required
-    "total":18.00, // Number, total amount = (price minus discount plus tax) of this product line. Required for customs zone orders. If this is a COD-order, "total" is equal to "cod" field. Required for customs zone orders
-    "cod":18.00, // Number, amount of cash-on-delivery. Required for cash-on-delivery orders
-    "lineId":"1", // String/Number, used when you need to send only specific lines from the order. Not required
-    "additionalService":false // Boolean, specify true if it is an additional service (for example, additional packing material). Not required
+    "quantity":2,                                          // Required,  (Type: Float), How many items of this product should be sent
+    "price":10.00,                                         // Required,  (Type: Float), The price of this product line. Fur Hungary orders this field must be a multiple of 5
+    "discount":2.00,                                       // Optional,  (Type: Float), Amount of discount of this product line
+    "tax":3.00,                                            // Optional,  (Type: Float), Amount of tax for this product line. If tax is not included in "cod" field, you need to specify "taxIncludedInPrice" field as False
+    "total":18.00,                                         // Optional,  (Type: Float), Total amount = (price minus discount plus tax) of this product line. Required for customs zone orders. If this is a COD-order, "total" is equal to "cod" field
+    "cod":18.00,                                           // Optional,  (Type: Float), Amount of cash-on-delivery. Required for cash-on-delivery orders
+    "lineId":"1",                                          // Optional,  (Type: String, Integer), Used when you need to send only specific lines from the order
+    "additionalService":false                              // Optional,  (Type: Boolean - By default: false), Specify as true if it is an additional service (for example, additional packing material)
     },
     {
     "product":
