@@ -255,21 +255,25 @@ token: <a guid, provided specially for you>
 
 **Headers:**
 ```text
-accept: application/json
 content-type: application/json
 token: <a guid, provided specially for you>
 ```
 
 **Body:**
 ```js 
+// if you don't pass any of the parameters, you'll get the stock information for all your products in all warehouses. An empty value (null) will also work as a filter. If you don't need to filter, just don't pass the parameter (product/country/warehouse).
 {
-  "name": "Demo Product-1", // String, name of the product you want to check 
-  "sku":"AA19-55", // String - SKU or alias of the product you want to check 
-  "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95", // String, product's uuid in your system you want to check 
-  "barcode":"123766912311" // String (250), barcode of product you want to check 
-  // at least one of the above fields (product's identifier is required)
-  "country":"IT", // String, code of a country in Alpha-2 code. Not required
-  "warehouseName":"ITWH2" // Code of the warehouse. Not required
+    "product":
+        {
+        "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95", // String/Integer product's uuid in your system. Required
+        "uuid":"4d6991de-87e8-42e9-bfc9-992be1cc7e95", // String, product's uuid in the WAPI system. Not Required
+        "name":"Demo Product-1", // String, name of the product. Required
+        "sku":"AA19-55", // String, SKU or alias of the product. Required        
+        "barcode":"123766912311" // String, barcode of the product. Not required 
+        // if you want to check stock levels for special product, you need to specify at least one of the above fields
+        },   
+    "country":"IT", // String, code of a country in Alpha-2 code. Not required
+    "warehouseCode":"ITWH2" // Code of the warehouse. Not required        
 }
 ```
 
