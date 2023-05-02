@@ -242,16 +242,16 @@ token: <a guid, provided specially for you>
 **Body:**
 ```js
 {  
-    "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95", // Uuid of the order in your system 
-    "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0", // Uuid of the order in the WAPI system 
-    "wapiTrackingNumber":"WH0000000024",  // Wapi tracking number of the order you want to cancel
-    // at least one of the above fields (order's identifier) is required
-    "comment":"test order" // String, the reason of cancellation
+  "wapiTrackingNumber":"WH0000000024",                   // Wapi tracking number of the order you want to cancel  
+  "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95",           // Order uuid in your system
+  "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0",         // Uuid of the order in the WAPI system 
+                                                         // At least one of the above fields (order's identifier) is required
+  "comment":"test order"                                 // Required,   (Type: String), The reason of cancellation
 }
 ```
 
 ```js
-// A response if the order was successfully cancelled
+// A response when the order was successfully cancelled
 {
   "success":true,
   "errorMessage":null
@@ -259,7 +259,7 @@ token: <a guid, provided specially for you>
 ```
 
 ```js
-// A response if the order can't be cancelled
+// A response when the order can't be cancelled
 {
   "success":false,
   "errorMessage":"Order has already been delivered"
