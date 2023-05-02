@@ -156,7 +156,7 @@ token: <a guid, provided specially for you>
 Status means that order has been created. In response you are getting the WapiTrackingNumber and uuid of the order registered in the WAPI system. First, WAPI send WapiTrackingNumber and uuid as a response. 
 
 First response from WAPI:
-```json
+```js
 // a response if the order was accepted 
 {
     "success":true,
@@ -169,7 +169,7 @@ First response from WAPI:
 }
 ```
 
-```json
+```js
 // a response if the order wasn't accepted 
 {
     "success":false,
@@ -184,7 +184,7 @@ First response from WAPI:
 
 After that WAPI checks stock levels and validates your order and then sends wapiTrackingNumber, uuid and status (pending/out of stock/error) by webhook. Webhook from WAPI:
 
-```json
+```js
 // a webhook if the order was successfully created in Wapi
 {
     "success":true,
@@ -198,7 +198,7 @@ After that WAPI checks stock levels and validates your order and then sends wapi
 }
 ```
 
-```json
+```js
 // 1st example of a webhook if the order wasn't created in Wapi
 {
     "success":false,
