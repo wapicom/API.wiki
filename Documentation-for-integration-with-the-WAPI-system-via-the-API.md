@@ -431,6 +431,12 @@ token: <a guid, provided specially for you>
             "additionalInfo": "[21.04.2023 17:03:00] Status: 'ReturnedToSender'; Comments: 'DEVUELTO. Su envío no ha podido ser entregado al no haberse hecho efectivo el importe solicitado.'; Location: 'LEIRIA'"
           }
         ]
+    },
+    {
+      "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95",     // Uuid of the order in your system 
+      "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0", // Uuid of the order in the WAPI system
+      "wapiTrackingNumber":"WH0000000024",  // Wapi tracking number of the order you want to check
+      "errorMessage": "Order is not found by incoming data"
     }
   ]
 }
