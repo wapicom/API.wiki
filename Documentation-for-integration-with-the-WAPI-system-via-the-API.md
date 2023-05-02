@@ -259,10 +259,10 @@ token: <a guid, provided specially for you>
 ```
 
 ```js
-// A response if the order was successfully cancelled
+// A response if the order can't be cancelled
 {
   "success":false,
-  "errorMessage":"Order already delivered"
+  "errorMessage":"Order has already been delivered"
 }
 ```
 
