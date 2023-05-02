@@ -153,32 +153,32 @@ token: <a guid, provided specially for you>
 ```
 **Response:**
  
-In response you are getting the WapiTrackingNumber and uuid of the order registered in the WAPI system. First, WAPI send WapiTrackingNumber and uuid as a response. 
+First, WAPI sends wapiTrackingNumber, uuid and errorMessage as a response. 
 
 First response from WAPI:
 ```js
 // a response if the order was accepted 
 {
-    "success":true,
-    "data":
-    {
-        "WapiTrackingNumber":"WH0000000024",
-        "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0"
+  "success":true,
+  "data":
+    {
+      "wapiTrackingNumber":"WH0000000024",
+      "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0"
     },
-    "errorMessage":null
+  "errorMessage":null
 }
 ```
 
 ```js
 // a response if the order wasn't accepted 
 {
-    "success":false,
-    "data":
-    {
-        "wapiTrackingNumber":null,
-        "uuid":null
+  "success":false,
+  "data":
+    {
+      "wapiTrackingNumber":null,
+      "uuid":null
     },
-    "errorMessage":"error description"
+  "errorMessage":"error description"
 }
 ```
 
