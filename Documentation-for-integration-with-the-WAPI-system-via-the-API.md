@@ -378,12 +378,12 @@ token: <a guid, provided specially for you>
       "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0",     // Uuid of the order in the WAPI system
       "wapiTrackingNumber":"WH0000000024",               // Wapi tracking number of the order 
       "courierName": "SDA",
-      "status":"InTransit", // current status of order
+      "status":"InTransit",                              // Current status of the order
       "courierSite": "https://www.sda.it",
       "trackingNumbers":
         [        
           {
-            "status": "InTransit",                       // Сurrent status for a tracking number
+            "status": "InTransit",                       // Current status for a tracking number
             "statusDate": "2023-01-04T23:41:00",         // Last update date 
             "additionalInfo": "[04.05.2022 20:43:00] Status: 'InTransit'; Comments: 'Disponibile per il ritiro presso il Centro Operativo SDA'",        
             "courierTrackingNumber": "383148H047484",
