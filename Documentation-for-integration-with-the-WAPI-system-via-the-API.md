@@ -249,7 +249,7 @@ token: <a guid, provided specially for you>
   "comment":"test order"                                 // Required,   (Type: String), The reason of cancellation
 }
 ```
-
+**Response:**
 ```js
 // A response when the order was successfully cancelled
 {
