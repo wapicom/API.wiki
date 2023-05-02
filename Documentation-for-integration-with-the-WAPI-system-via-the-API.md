@@ -281,17 +281,17 @@ token: <a guid, provided specially for you>
 // An empty value (null) will also work as a filter. 
 // If you don't need to filter, just don't pass the parameter (product/country/warehouse).
 {
-    "product":
-        {
-        "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95", // String/Integer product's uuid in your system. Required
-        "uuid":"4d6991de-87e8-42e9-bfc9-992be1cc7e95", // String, product's uuid in the WAPI system. Not Required
-        "name":"Demo Product-1", // String, name of the product. Required
-        "sku":"AA19-55", // String, SKU or alias of the product. Required        
-        "barcode":"123766912311" // String, barcode of the product. Not required 
-        // if you want to check stock levels for special product, you need to specify at least one of the above fields
-        },   
-    "country":"IT", // String, code of a country in Alpha-2 code. Not required
-    "warehouseCode":"ITWH2" // Code of the warehouse. Not required        
+  "product":
+    {
+      "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95",        // Product's uuid in your system
+      "uuid":"4d6991de-87e8-42e9-bfc9-992be1cc7e95",      // Product's uuid in the WAPI system
+      "name":"Demo Product-1",                            // Name of the product
+      "sku":"AA19-55",                                    // SKU or alias of the product  
+      "barcode":"123766912311"                            // Barcode of the product
+                                                          // At least one of the above fields must be specified f you want to check stock levels for special product
+    },   
+  "country":"IT",                                         // Optional, Code of a country in Alpha-2 code
+  "warehouseCode":"ITWH2"                                 // Optional, Code of the warehouse       
 }
 ```
 
@@ -309,10 +309,10 @@ token: <a guid, provided specially for you>
       "availableQuantity": 70,
       "product":
         {
-          "id": "2c6991de-87e8-42e9-bfc9-992be1cc7e95", // Product's uuid in your system. 
-          "uuid": "4d6991de-87e8-42e9-bfc9-992be1cc7e95", // Product's uuid in the WAPI system.  
-          "name": "Demo Product-1", // Name of the product. 
-          "sku": "AA19-55" // SKU or alias of the product. 
+          "id": "2c6991de-87e8-42e9-bfc9-992be1cc7e95",   
+          "uuid": "4d6991de-87e8-42e9-bfc9-992be1cc7e95", 
+          "name": "Demo Product-1", 
+          "sku": "AA19-55"
         },
       "warehouseName": "Warehouse1",
       "warehouseCode": "ITWH2",
