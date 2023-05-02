@@ -251,7 +251,7 @@ token: <a guid, provided specially for you>
 ```
 **Response:**
 ```js
-// A response when the order was successfully cancelled
+// a response when the order was successfully cancelled
 {
   "success":true,
   "errorMessage":null
@@ -259,7 +259,7 @@ token: <a guid, provided specially for you>
 ```
 
 ```js
-// A response when the order can't be cancelled
+// a response when the order can't be cancelled
 {
   "success":false,
   "errorMessage":"Order has already been delivered"
