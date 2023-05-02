@@ -250,6 +250,7 @@ token: <a guid, provided specially for you>
                                                          // At least one of the above fields (order's identifier) is required
   },
 "comment":"test order"                                   // Required,   (Type: String), The reason of cancellation
+}
 ```
 **Response:**
 ```js
