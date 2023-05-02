@@ -304,8 +304,9 @@ token: <a guid, provided specially for you>
 "data": 
   [
     {
-      "remainingQuantity": 79,
-      "reservedQuantity": 0,
+      "remainingQuantity": 80,
+      "reservedQuantity": 10,
+      "availableQuantity": 70,
       "product":
         {
           "id": "2c6991de-87e8-42e9-bfc9-992be1cc7e95", // Product's uuid in your system. 
@@ -318,8 +319,9 @@ token: <a guid, provided specially for you>
       "country": "IT"
       },
     {
-      "remainingQuantity": 347,
-      "reservedQuantity": 0,
+      "remainingQuantity": 70,
+      "reservedQuantity": 20,
+      "availableQuantity": 50,
       "product":
         {
           "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95", 
