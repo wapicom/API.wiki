@@ -36,9 +36,9 @@ token: <a guid, provided specially for you>
 {
 "order":
     {
-        "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95", // String/Integer, Uuid of the order in your system. Required. If your system hasn't id, specify your order number here
-        "number":"712838612", // String/Integer, number of the order in your system. Required
-        "externalNumber":"982782587RR" // String/Integer, external order number from a marketplace or something like that. Not required  
+        "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95", // Required,       (Type: String, Integer), Order uuid in your system.  If your system hasn't an id, specify your order number here
+        "number":"712838612", // Required,       (Type: String, Integer), Number of the order in your system
+        "externalNumber":"982782587RR" // Not required, (Type: String, Integer - By default: ""), External order number from a marketplace or something like that
     } ,
 
 "date":"2023-04-25T10:54:12", // Date, Date of the order in UTC. Required
@@ -330,7 +330,7 @@ token: <a guid, provided specially for you>
           "sku":"AA19-55" 
         },
       "warehouseName": "Warehouse2",
-      "warehouseCode": "ITWH2",
+      "warehouseCode": "ITWH3",
       "country": "IT"
     }
   ]
