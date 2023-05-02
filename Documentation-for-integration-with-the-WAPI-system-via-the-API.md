@@ -250,6 +250,22 @@ token: <a guid, provided specially for you>
 }
 ```
 
+```js
+// A response if the order was successfully cancelled
+{
+  "success":true,
+  "errorMessage":null
+}
+```
+
+```js
+// A response if the order was successfully cancelled
+{
+  "success":false,
+  "errorMessage":"Order already delivered"
+}
+```
+
 ## How to request a stock
 >`GET /GetStock`
 
