@@ -53,10 +53,11 @@ token: <a guid, provided specially for you>
   {
     "product":
         {
-        "name":"Demo Product-1", // String, name of the product. Required
-        "sku":"AA19-55", // String, SKU or alias of the product. Required
-        "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95", // String, product's uuid in your system. Required
-        "barcode":"123766912311" // String (250), barcode of the product. Not required 
+           "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95", // String, product's uuid in your system. Required
+           "uuid":"4d6991de-87e8-42e9-bfc9-992be1cc7e95", // String, product's uuid in the WAPI system. Not required
+           "name":"Demo Product-1", // String, name of the product. Required
+           "sku":"AA19-55", // String, SKU or alias of the product. Required
+           "barcode":"123766912311" // String (250), barcode of the product. Not required 
         },
     "quantity":2, // Number, how many items of this product should be sent. Required
     "price":10.00, // Number, the price of this product line. Fur Hungary orders this field must be a multiple of 5. Required
@@ -70,10 +71,11 @@ token: <a guid, provided specially for you>
     {
     "product":
          {
-         "name":"Delivery", 
-         "sku":"", 
-         "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95", 
-         "barcode":""  
+           "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95", 
+           "uuid":"4d6991de-87e8-42e9-bfc9-992be1cc7e95", // String, product's uuid in the WAPI system. Not required
+           "name":"Delivery", 
+           "sku":"", 
+           "barcode":""  
         },
     "quantity":1, 
     "price":5.00, // Number, can be 0.00 (an example for free delivery)
