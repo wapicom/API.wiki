@@ -226,10 +226,6 @@ After that WAPI checks stock levels and validates your order and then sends wapi
 }
 ```
 
-```json
-Here goes your json object definition
-```
-
 ## How to cancel an order
 >`POST /CancelOrder`
 
