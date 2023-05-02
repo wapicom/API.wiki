@@ -36,7 +36,7 @@ token: <a guid, provided specially for you>
 {
 "order":
     {
-        "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95", // String/Integer, Uuid of the order in your system. Required
+        "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95", // String/Integer, Uuid of the order in your system. Required. If your system hasn't id, specify your order number here
         "number":"712838612", // String/Integer, number of the order in your system. Required
         "externalNumber":"982782587RR" // String/Integer, external order number from a marketplace or something like that. Not required  
     } ,
