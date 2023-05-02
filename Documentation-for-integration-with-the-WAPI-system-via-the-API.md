@@ -32,7 +32,7 @@ content-type: application/json
 token: <a guid, provided specially for you>
 ```
 **Body:**
-```js
+```json
 {
 "order":
     {
