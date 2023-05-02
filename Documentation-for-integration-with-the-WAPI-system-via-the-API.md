@@ -192,7 +192,7 @@ After that WAPI checks stock levels and validates your order and then sends wapi
     {
         "wapiTrackingNumber":"WH0000000024",
         "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0"
-    }
+    },
     "status": "Pending",
     "errorMessage":null
 }
