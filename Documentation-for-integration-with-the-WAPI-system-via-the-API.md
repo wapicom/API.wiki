@@ -28,7 +28,6 @@ Link to the production user interface: https://my.wapi.com/ (please ask your man
 
 **Headers:**
 ```text
-accept: application/json
 content-type: application/json
 token: <a guid, provided specially for you>
 ```
@@ -37,16 +36,16 @@ token: <a guid, provided specially for you>
 {
 "order":
     {
-        "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95", // Uuid of the order in your system. Required
-        "number":"712838612", // String, number of the order in your system. Required
-        "externalNumber":"982782587RR" // String, number, external order number from a marketplace or something like that. Not required  
+        "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95", // String/Integer, Uuid of the order in your system. Required
+        "number":"712838612", // String/Integer, number of the order in your system. Required
+        "externalNumber":"982782587RR" // String/Integer, external order number from a marketplace or something like that. Not required  
     } ,
 
-"date":"2023-04-25T10:54:12", // Date of the order in UTC. Required
+"date":"2023-04-25T10:54:12", // Date, Date of the order in UTC. Required
 "taxIncludedInPrice":true, // Boolean, used for the invoices for the orders to the customs zone. True by default. If you specify it as "false" - you need to fill "tax" field in the product line section. Not required
 "comment":"some comment ", // String, this comment is not for warehouse or carrier service (comment for warehouse or carrier service see below). Not required
 "currency":"EUR", // String, used for the invoices for the orders to the customs zone. Code of currency by ISO-(4217). Required for customs zone orders
-"preferredDeliveryDate":"2023-04-27T10:54:12", // The day when the order should be delivered to the buyer. The mechanism calculates approximately when to send the order to the warehouse based on the delivery time statistics. Not required
+"preferredDeliveryDate":"2023-04-27T10:54:12", // Date, The day when the order should be delivered to the buyer. The mechanism calculates approximately when to send the order to the warehouse based on the delivery time statistics. Not required
 ```
 ```js
 "products":
@@ -92,7 +91,7 @@ token: <a guid, provided specially for you>
 "warehouse":
     {
         "code":"ITWH6", // Code of the warehouse if you want to choose this warehouse for sending your parcel. Ask your manager for the full list of warehouses' names and codes. Not required
-        "name":"TWE - IT", // String, name of the warehouse. Not required
+        "name":"Warehouse_name - IT", // String, name of the warehouse. Not required
         "mandatory":true, // Boolean, if you specify as "false" - this warehouse will be considered as priority. Not required
         "comment":"Some comment for the warehouse" // String, text that will be received by warehouse like additional info. Not required
     },
@@ -135,7 +134,7 @@ token: <a guid, provided specially for you>
 
 ```js
 "selfCollect":true, // Boolean, specify as "true" if the parcel must be delivered to a pickup point. Not required
-"ReasonForExport":"sale", // String (50), "sale" by default, free text with the reason for custom service. Required for customs zone orders
+"reasonForExport":"sale", // String (50), "sale" by default, free text with the reason for custom service. Required for customs zone orders
 ```
 
 ```js
@@ -158,26 +157,72 @@ Status means that order has been created. In response you are getting the WapiTr
 
 First response from WAPI:
 ```js
+// a response if the order was accepted 
 {
-    "success":true,
-    "data":
-    {
-        "WapiTrackingNumber":"WH0000000024",
-        "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0"
-    }
+    "success":true,
+    "data":
+    {
+        "WapiTrackingNumber":"WH0000000024",
+        "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0"
+    },
+    "errorMessage":null
 }
 ```
-After that WAPI checks stock levels and validates your order and then send WapiTrackingNumber, uuid and status (pending/out of stock/error) by webhook. Webhook from WAPI:
 
 ```js
+// a response if the order wasn't accepted 
 {
-    "success":true,
-    "data":
-    {
-        "WapiTrackingNumber":"WH0000000024",
-        "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0"
-    }
-    status: "Pending"
+    "success":false,
+    "data":
+    {
+        "wapiTrackingNumber":null,
+        "uuid":null
+    },
+    "errorMessage":"error description"
+}
+```
+
+After that WAPI checks stock levels and validates your order and then sends wapiTrackingNumber, uuid and status (pending/out of stock/error) by webhook. Webhook from WAPI:
+
+```js
+// a webhook if the order was successfully created in Wapi
+{
+    "success":true,
+    "data":
+    {
+        "wapiTrackingNumber":"WH0000000024",
+        "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0"
+    }
+    "status": "Pending",
+    "errorMessage":null
+}
+```
+
+```js
+// 1st example of a webhook if the order wasn't created in Wapi
+{
+    "success":false,
+    "data":
+    {
+        "wapiTrackingNumber":"WH0000000024",
+        "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0"
+    }
+    "status": "Out of stock",
+    "errorMessage":"Product Demo-1 is out of stock"
+}
+```
+
+```js
+// 2nd example of a webhook if the order wasn't created in Wapi
+{
+    "success":false,
+    "data":
+    {
+        "wapiTrackingNumber":"WH0000000024",
+        "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0"
+    }
+    "status": "Error",
+    "errorMessage":"In requested country COD is not supported"
 }
 ```
 
