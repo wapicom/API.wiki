@@ -301,9 +301,10 @@ token: <a guid, provided specially for you>
 **Response:**
 
 ```js
+// successful response
 {
 "success":true,
-"errorMessage:null,
+"errorMessage":null,
 "data": 
   [
     {
@@ -337,6 +338,14 @@ token: <a guid, provided specially for you>
       "country": "IT"
     }
   ]
+}
+```
+
+```js
+// unsuccessful response
+{
+  "success":false,
+  "errorMessage":"incorrect incoming data"
 }
 ```
 
