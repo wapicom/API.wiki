@@ -122,40 +122,38 @@ token: <a guid, provided specially for you>
 ```
 
 ```js
-"pickUpPoint": // All fields in this section are required if "selfCollect" field is true
-    {
-        "id":"NTM07M", // String, code of a pickup point
-        "description":"Vicino all'ospedale di Arco" , // String, description of the pickup point
-        "name":"point NTM07M", 
-        "address":"Via Francesco II di Borbone, 12", // String, an address of the pickup point
-        "city":"Arco",
-        "country":"IT",
-        "zipCode":"38062"
-    },
+"pickUpPoint":                                           // All fields in this section are required if "selfCollect" field is true
+  {
+    "id":"NTM07M",                                       // Required,   (Type: String), Сode of a pickup point
+    "description":"Vicino all'ospedale di Arco" ,        // Required,   (Type: String), Some additional information
+    "name":"point NTM07M",                               // Required,   (Type: String), Name of a pickup point
+    "address":"Via Francesco II di Borbone, 12",         // Required,   (Type: String), An address of a pickup point
+    "city":"Arco",                                       // Required,   (Type: String), City of a pickup point
+    "country":"IT",                                      // Required,   (Type: String), Code of a country in Alpha-2 code
+    "zipCode":"38062"                                    // Required,   (Type: String), ZipCode of a pickup point
+  },
 ```
 
 ```js
-"selfCollect":true, // Boolean, specify as "true" if the parcel must be delivered to a pickup point. Not required
-"reasonForExport":"sale", // String (50), "sale" by default, free text with the reason for custom service. Required for customs zone orders
+"selfCollect":true,                                      // Optional,   (Type: Boolean - By default: false), Specify as true if the parcel must be delivered to a pickup point
+"reasonForExport":"sale",                                // Optional,   (Type: String - by default: sale), Free text with the reason for custom service. Required for customs zone orders
 ```
 
 ```js
 "attachments": // File attachment must be agreed with your manager
-    [
-        {
-            "name":"name of a file", // String, name of a file with extension. Required if you want to attach a file
-            "body":"base64 string of byte array (binary object of file)", // Required if you want to attach a file
-            "type":"Invoice" // String, can be "Invoice", "Customs invoice", "Delivery note" and other. Required if you want to attach a file
-        }
-    ]
+  [
+    {
+      "name":"name of a file",                           // Optional,  (Type: String), name of a file with extension. Required if you want to attach a file
+      "body":"base64 string of byte array",              // Optional,  (Type: String)
+      "type":"Invoice"                                   // Optional,  (Type: String), can be "Invoice", "Customs invoice", "Delivery note" and other. Required if you want to attach a file
+    }
+  ]
 
 }
 ```
 **Response:**
  
-**200 OK** 
-
-Status means that order has been created. In response you are getting the WapiTrackingNumber and uuid of the order registered in the WAPI system. First, WAPI send WapiTrackingNumber and uuid as a response. 
+In response you are getting the WapiTrackingNumber and uuid of the order registered in the WAPI system. First, WAPI send WapiTrackingNumber and uuid as a response. 
 
 First response from WAPI:
 ```js
