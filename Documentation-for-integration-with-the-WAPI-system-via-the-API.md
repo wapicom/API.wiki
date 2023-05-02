@@ -345,7 +345,8 @@ token: <a guid, provided specially for you>
 // unsuccessful response
 {
   "success":false,
-  "errorMessage":"incorrect incoming data"
+  "errorMessage":"incorrect incoming data",
+  "data":[]
 }
 ```
 
