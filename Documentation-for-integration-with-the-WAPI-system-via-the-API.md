@@ -491,11 +491,11 @@ token: <a guid, provided specially for you>
 ```
 
 **Body:**
+
+```js
 // 1st example - if packingListType = pallets
 // If packingListType = boxes then root tag must be "boxes" (you don't need to fill in "pallets" tag)
 // If packingListType = products then root tag must be "products" (you don't need to fill in "pallets" tag and "boxes" tag)
-
-```js
 {  
   "packingListType": "pallets",                          // Required,   (Type: String[pallets, boxes, products]), Type of the packing list
   "comment": "test order",                               // Required,   (Type: String), The reason of cancellation
