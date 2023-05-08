@@ -756,5 +756,5 @@ token: <a guid, provided specially for you>
 {
   "success":false,
   "errorMessage": "Packing list wasn't created because the incoming data is incorrect",
-  "uuid":"null"
+  "uuid":null
 }
