@@ -501,7 +501,7 @@ token: <a guid, provided specially for you>
   "comment": "test order",                               // Required,   (Type: String), The reason of cancellation
   "date": "2023-05-08T22:03:38",                         // Required,   (Type: Date), Date of the packing list
   "number": "00000000125",                               // Required,   (Type: String), Document number in your system
-  "id": "Packing list internal ID in your system",       // Required,   (Type: String), Document ID in your system
+  "id": "567657685878",                                  // Required,   (Type: String, Integer), Document ID in your system
   "pallets": [
     {
       "name": "name 1",                                  // Required,   (Type: String), Pallet name
