@@ -481,8 +481,8 @@ token: <a guid, provided specially for you>
 }
 ```
 
-## How to request status information
->`GET /CreatePackingList`
+## How to create or update a packing list
+>`POST /CreatePackingList`
 
 **Headers:**
 ```text
