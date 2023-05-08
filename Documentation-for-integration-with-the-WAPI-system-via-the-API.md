@@ -480,3 +480,262 @@ token: <a guid, provided specially for you>
   ]
 }
 ```
+
+## How to request status information
+>`GET /CreatePackingList`
+
+**Headers:**
+```text
+content-type: application/json
+token: <a guid, provided specially for you>
+```
+
+**Body:**
+// 1st example - if packingListType = pallets
+```js
+{  
+  "packingListType": "pallets",                          // Required,   (Type: String[pallets, boxes, products]), Type of the packing list
+  "comment": "test order",                               // Required,   (Type: String), The reason of cancellation
+  "date": "2023-05-08T22:03:38",                         // Required,   (Type: Date), Date of the packing list
+  "number": "00000000125",                               // Required,   (Type: String), Document number in your system
+  "id": "Packing list internal ID in your system",       // Required,   (Type: String), Document ID in your system
+  "pallets": [
+    {
+      "name": "name 1",                                  // Required,   (Type: String), Pallet name
+      "trackingNumber": "tracking number 1",             // Optional,   (Type: String), Pallet tracking number
+      "quantity": 1,                                     // Required,   (Type: Integer), Pallet quantity
+      "length": 120,                                     // Optional,   (Type: Float), Pallet length in cm
+      "height": 100,                                     // Optional,   (Type: Float), Pallet height in cm
+      "width": 80,                                       // Optional,   (Type: Float), Pallet width in cm
+      "volume": 0.96,                                    // Optional,   (Type: Float), Pallet volume in m3
+      "weight": 500,                                     // Optional,   (Type: Float), Pallet weight in kg
+      "comment": "Pallet comment",                       // Optional,   (Type: String), Some comment to this pallet 
+      "boxes": [
+        {
+          "name": "name 1",                              // Required,   (Type: String), Box name
+          "trackingNumber": "tracking number 1",         // Optional,   (Type: String), Box tracking number
+          "quantity": 4,                                 // Required,   (Type: Integer), Box quantity
+          "length": 50,                                  // Optional,   (Type: Float), Box length in cm
+          "height": 20,                                  // Optional,   (Type: Float), Box height in cm
+          "width": 100,                                  // Optional,   (Type: Float), Box width in cm
+          "volume": 0.04,                                // Optional,   (Type: Float), Box volume in cm
+          "weight": 500,                                 // Optional,   (Type: Float), Box weight in kg
+          "type": "mixed",                               // Optional,   (Type: String), Box type (for example, mixed or homogeneous)
+          "comment": "Box comment",                      // Optional,   (Type: String), Some comment to this box 
+          "products": [
+            {
+              "order": {
+                "externalNumber": 4246185,
+                "wapiTrackingNumber": "WH************",
+                "uuid": "55ee6cf2-1b04-4a98-82ea-cb7370edeb6b",
+                "number": "DE4206",
+                "id": 93327
+              },
+              "trackingNumber": "tracking number 1",
+              "quantity": 1,
+              "comment": "Product comment",
+              "product": {
+                "barcode": "barcode 1",
+                "name": "name 1",
+                "uuid": "80ea6ff0-a0b1-4e7a-8571-36b69b471d68",
+                "sku": "sku 1",
+                "id": 117382
+              }
+            },
+            {
+              "order": {
+                "externalNumber": 2467346,
+                "wapiTrackingNumber": "WH************",
+                "uuid": "c3d69347-4b25-404a-8310-164414402efd",
+                "number": "DE3915",
+                "id": 113508
+              },
+              "trackingNumber": "tracking number 2",
+              "quantity": 1,
+              "comment": "Product comment",
+              "product": {
+                "barcode": "barcode 2",
+                "name": "name 2",
+                "uuid": "b2fc40b7-4347-4ea8-b832-5a0a4c5e949e",
+                "sku": "sku 2",
+                "id": 253507
+              }
+            }
+          ]
+        },
+        {
+          "name": "name 2",
+          "trackingNumber": "tracking number 2",
+          "quantity": 4,
+          "length": 50,
+          "height": 20,
+          "width": 100,
+          "volume": 0.04,
+          "type": "mixed",
+          "comment": "Box comment",
+          "products": [
+            {
+              "order": {
+                "externalNumber": 8022400,
+                "wapiTrackingNumber": "WH************",
+                "uuid": "628cd288-10de-4feb-88b6-8ba9573dbba9",
+                "number": "DE4688",
+                "id": 247968
+              },
+              "trackingNumber": "tracking number 1",
+              "quantity": 1,
+              "comment": "Product comment",
+              "product": {
+                "barcode": "barcode 1",
+                "name": "name 1",
+                "uuid": "135fb78f-bb8a-4216-952d-fadea6ec2dbe",
+                "sku": "sku 1",
+                "id": 168486
+              }
+            },
+            {
+              "order": {
+                "externalNumber": 4902100,
+                "wapiTrackingNumber": "WH************",
+                "uuid": "d4c7faf5-4db7-404c-91b0-90c031840469",
+                "number": "DE4544",
+                "id": 179143
+              },
+              "trackingNumber": "tracking number 2",
+              "quantity": 1,
+              "comment": "Product comment",
+              "product": {
+                "barcode": "barcode 2",
+                "name": "name 2",
+                "uuid": "83c44620-efba-48fe-90fe-ef0aeca8c874",
+                "sku": "sku 2",
+                "id": 125361
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "name 2",
+      "trackingNumber": "tracking number 2",
+      "quantity": 1,
+      "length": 120,
+      "height": 100,
+      "width": 80,
+      "volume": 0.96,
+      "weight": 500,
+      "comment": "Pallet comment",
+      "boxes": [
+        {
+          "name": "name 1",
+          "trackingNumber": "tracking number 1",
+          "quantity": 4,
+          "length": 50,
+          "height": 20,
+          "width": 100,
+          "volume": 0.04,
+          "type": "mixed",
+          "comment": "Box comment",
+          "products": [
+            {
+              "order": {
+                "externalNumber": 1395811,
+                "wapiTrackingNumber": "WH************",
+                "uuid": "9406c17d-4009-4086-a770-e01b07d902ce",
+                "number": "DE5936",
+                "id": 156081
+              },
+              "trackingNumber": "tracking number 1",
+              "quantity": 1,
+              "comment": "Product comment",
+              "product": {
+                "barcode": "barcode 1",
+                "name": "name 1",
+                "uuid": "b53df8d6-0d65-4dec-a63d-45f9b1a695de",
+                "sku": "sku 1",
+                "id": 280499
+              }
+            },
+            {
+              "order": {
+                "externalNumber": 5729255,
+                "wapiTrackingNumber": "WH************",
+                "uuid": "94b25130-b1e0-48ae-8724-2415b3f0e177",
+                "number": "DE4544",
+                "id": 70596
+              },
+              "trackingNumber": "tracking number 2",
+              "quantity": 1,
+              "comment": "Product comment",
+              "product": {
+                "barcode": "barcode 2",
+                "name": "name 2",
+                "uuid": "bc7dc5f3-d209-40cf-8646-1f2788f90a27",
+                "sku": "sku 2",
+                "id": 276073
+              }
+            }
+          ]
+        },
+        {
+          "name": "name 2",
+          "trackingNumber": "tracking number 2",
+          "quantity": 4,
+          "length": 50,
+          "height": 20,
+          "width": 100,
+          "volume": 0.04,
+          "type": "mixed",
+          "comment": "Box comment",
+          "products": [
+            {
+              "order": {
+                "externalNumber": 3459036,
+                "wapiTrackingNumber": "WH************",
+                "uuid": "a6e366d9-1567-41a7-a2f4-ab86b17abc06",
+                "number": "DE5880",
+                "id": 73518
+              },
+              "trackingNumber": "tracking number 1",
+              "quantity": 1,
+              "comment": "Product comment",
+              "product": {
+                "barcode": "barcode 1",
+                "name": "name 1",
+                "uuid": "fe5968ca-61d1-47b9-90fc-5256eca431fc",
+                "sku": "sku 1",
+                "id": 207371
+              }
+            },
+            {
+              "order": {
+                "externalNumber": 4567583,
+                "wapiTrackingNumber": "WH************",
+                "uuid": "3d9892a0-46fc-4997-a11c-cee24f0a2c90",
+                "number": "DE5777",
+                "id": 178355
+              },
+              "trackingNumber": "tracking number 2",
+              "quantity": 1,
+              "comment": "Product comment",
+              "product": {
+                "barcode": "barcode 2",
+                "name": "name 2",
+                "uuid": "681c502d-b3f8-4816-8ed1-5268a1296911",
+                "sku": "sku 2",
+                "id": 111541
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+```
+
+**Response:**
+
+```js
+```
