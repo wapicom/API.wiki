@@ -492,6 +492,9 @@ token: <a guid, provided specially for you>
 
 **Body:**
 // 1st example - if packingListType = pallets
+// If packingListType = boxes then root tag must be "boxes" (you don't need to fill in "pallets" tag)
+// If packingListType = products then root tag must be "products" (you don't need to fill in "pallets" tag and "boxes" tag)
+
 ```js
 {  
   "packingListType": "pallets",                          // Required,   (Type: String[pallets, boxes, products]), Type of the packing list
@@ -740,4 +743,18 @@ token: <a guid, provided specially for you>
 **Response:**
 
 ```js
+// a response when the packing was successfully created or updated
+{
+  "success":true,
+  "errorMessage":null,
+  "uuid":"681c502d-b3f8-4816-8ed1"
+}
 ```
+
+```js
+// a response when the packing list wasn't created
+{
+  "success":false,
+  "errorMessage": "Packing list wasn't created because the incoming data is incorrect",
+  "uuid":"null"
+}
