@@ -525,21 +525,23 @@ token: <a guid, provided specially for you>
           "products": [
             {
               "order": {
-                "externalNumber": 4246185,
-                "wapiTrackingNumber": "WH************",
-                "uuid": "55ee6cf2-1b04-4a98-82ea-cb7370edeb6b",
-                "number": "DE4206",
-                "id": 93327
+                "externalNumber": 4246185,               // External order number from a marketplace or something like that
+                "wapiTrackingNumber": "WH************",  // Wapi tracking number of the order you want to cancel 
+                "uuid": "55ee6cf2-1b04-4a98-82ea-cb737 ",// Uuid of the order in the WAPI system 
+                "number": "DE4206",                      // Number of the order in your system
+                "id": 93327                              // Order uuid in your system
+                                                         // At least one of the above fields (order's identifier) is required
               },
-              "trackingNumber": "tracking number 1",
-              "quantity": 1,
-              "comment": "Product comment",
+              "trackingNumber": "tracking number 1",     // Optional,   (Type: String), Product tracking number
+              "quantity": 1,                             // Optional,   (Type: Integer), Product quantity
+              "comment": "Product comment",              // Optional,   (Type: String), Some comment to this product 
               "product": {
-                "barcode": "barcode 1",
-                "name": "name 1",
-                "uuid": "80ea6ff0-a0b1-4e7a-8571-36b69b471d68",
-                "sku": "sku 1",
-                "id": 117382
+                "barcode": "barcode 1",                  // Optional,   (Type: String), Barcode of the product 
+                "name": "name 1",                        // Optional,   (Type: String), Name of the product 
+                "uuid": "80ea6ff0-a0b1-4e7a-8571-36b69b",// Optional,   (Type: String), Uuid of the product in WAPI
+                "sku": "sku 1",                          // Optional,   (Type: String), Product SKU code
+                "id": 117382                             // Optional,   (Type: String), Product ID in your system
+                                                         // At least one of the above fields (product's identifier) is required
               }
             },
             {
