@@ -768,7 +768,7 @@ token: <a guid, provided specially for you>
   "errorMessage": "Packing list wasn't created because the incoming data is incorrect",
   "uuid":null
 }
-
+```
 
 ## How to recreate label for an order
 >`POST /RecreateLabel`
