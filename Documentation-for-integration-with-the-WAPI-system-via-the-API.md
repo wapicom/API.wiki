@@ -498,52 +498,52 @@ token: <a guid, provided specially for you>
 // If packingListType = products then root tag must be "products" (you don't need to fill in "pallets" tag and "boxes" tag)
 {  
   "packingListType": "pallets",                          // Required,   (Type: String[pallets, boxes, products]), Type of the packing list
-  "comment": "test order",                               // Required,   (Type: String),                           The reason of cancellation
-  "date": "2023-05-08T22:03:38",                         // Required,   (Type: Date),                             Date of the packing list
-  "number": "00000000125",                               // Required,   (Type: String),                           Document number in your system
-  "id": "567657685878",                                  // Required,   (Type: String, Integer),                  Document ID in your system
+  "comment": "test order",                               // Required,   (Type: String),          The reason of cancellation
+  "date": "2023-05-08T22:03:38",                         // Required,   (Type: Date),            Date of the packing list
+  "number": "00000000125",                               // Required,   (Type: String),          Document number in your system
+  "id": "567657685878",                                  // Required,   (Type: String, Integer), Document ID in your system
   "pallets": [
     {
-      "name": "name 1",                                  // Required,   (Type: String),                           Pallet name
-      "trackingNumber": "tracking number 1",             // Optional,   (Type: String),                           Pallet tracking number
-      "quantity": 1,                                     // Required,   (Type: Integer),                          Pallet quantity
-      "length": 120,                                     // Optional,   (Type: Float),                            Pallet length in cm
-      "height": 100,                                     // Optional,   (Type: Float),                            Pallet height in cm
-      "width": 80,                                       // Optional,   (Type: Float),                            Pallet width in cm
-      "volume": 0.96,                                    // Optional,   (Type: Float),                            Pallet volume in m3
-      "weight": 500,                                     // Optional,   (Type: Float),                            Pallet weight in kg
-      "comment": "Pallet comment",                       // Optional,   (Type: String),                           Some comment to this pallet 
+      "name": "name 1",                                  // Required,   (Type: String),          Pallet name
+      "trackingNumber": "tracking number 1",             // Optional,   (Type: String),          Pallet tracking number
+      "quantity": 1,                                     // Required,   (Type: Integer),         Pallet quantity
+      "length": 120,                                     // Optional,   (Type: Float),           Pallet length in cm
+      "height": 100,                                     // Optional,   (Type: Float),           Pallet height in cm
+      "width": 80,                                       // Optional,   (Type: Float),           Pallet width in cm
+      "volume": 0.96,                                    // Optional,   (Type: Float),           Pallet volume in m3
+      "weight": 500,                                     // Optional,   (Type: Float),           Pallet weight in kg
+      "comment": "Pallet comment",                       // Optional,   (Type: String),          Some comment to this pallet 
       "boxes": [
         {
-          "name": "name 1",                              // Required,   (Type: String),                           Box name
-          "trackingNumber": "tracking number 1",         // Optional,   (Type: String),                           Box tracking number
-          "quantity": 4,                                 // Required,   (Type: Integer),                          Box quantity
-          "length": 50,                                  // Optional,   (Type: Float),                            Box length in cm
-          "height": 20,                                  // Optional,   (Type: Float),                            Box height in cm
-          "width": 100,                                  // Optional,   (Type: Float),                            Box width in cm
-          "volume": 0.04,                                // Optional,   (Type: Float),                            Box volume in cm
-          "weight": 500,                                 // Optional,   (Type: Float),                            Box weight in kg
-          "type": "mixed",                               // Optional,   (Type: String),                           Box type (for example, mixed or homogeneous)
-          "comment": "Box comment",                      // Optional,   (Type: String),                           Some comment to this box 
+          "name": "name 1",                              // Required,   (Type: String),          Box name
+          "trackingNumber": "tracking number 1",         // Optional,   (Type: String),          Box tracking number
+          "quantity": 4,                                 // Required,   (Type: Integer),         Box quantity
+          "length": 50,                                  // Optional,   (Type: Float),           Box length in cm
+          "height": 20,                                  // Optional,   (Type: Float),           Box height in cm
+          "width": 100,                                  // Optional,   (Type: Float),           Box width in cm
+          "volume": 0.04,                                // Optional,   (Type: Float),           Box volume in cm
+          "weight": 500,                                 // Optional,   (Type: Float),           Box weight in kg
+          "type": "mixed",                               // Optional,   (Type: String),          Box type (for example, mixed or homogeneous)
+          "comment": "Box comment",                      // Optional,   (Type: String),          Some comment to this box 
           "products": [
             {
               "order": {
-                "externalNumber": 4246185,               //                                                       External order number from a marketplace or something like that
-                "wapiTrackingNumber": "WH************",  //                                                       Wapi tracking number of the order you want to cancel 
-                "uuid": "55ee6cf2-1b04-4a98-82ea-cb737 ",//                                                       Uuid of the order in the WAPI system 
-                "number": "DE4206",                      //                                                       Number of the order in your system
-                "id": 93327                              //                                                       Order uuid in your system
-                                                         //                                                       At least one of the above fields (order's identifier) is required
+                "externalNumber": 4246185,               // External order number from a marketplace or something like that
+                "wapiTrackingNumber": "WH************",  // Wapi tracking number of the order you want to cancel 
+                "uuid": "55ee6cf2-1b04-4a98-82ea-cb737 ",// Uuid of the order in the WAPI system 
+                "number": "DE4206",                      // Number of the order in your system
+                "id": 93327                              // Order uuid in your system
+                                                         // At least one of the above fields (order's identifier) is required
               },
-              "trackingNumber": "tracking number 1",     // Optional,   (Type: String),                           Product tracking number
-              "quantity": 1,                             // Optional,   (Type: Integer),                          Product quantity
-              "comment": "Product comment",              // Optional,   (Type: String),                           Some comment to this product 
+              "trackingNumber": "tracking number 1",     // Optional,   (Type: String),           Product tracking number
+              "quantity": 1,                             // Optional,   (Type: Integer),          Product quantity
+              "comment": "Product comment",              // Optional,   (Type: String),           Some comment to this product 
               "product": {
-                "barcode": "barcode 1",                  // Optional,   (Type: String),                           Barcode of the product 
-                "name": "name 1",                        // Optional,   (Type: String),                           Name of the product 
-                "uuid": "80ea6ff0-a0b1-4e7a-8571-36b69b",// Optional,   (Type: String),                           Uuid of the product in WAPI
-                "sku": "sku 1",                          // Optional,   (Type: String),                           Product SKU code
-                "id": 117382                             // Optional,   (Type: String),                           Product ID in your system
+                "barcode": "barcode 1",                  // Optional,   (Type: String),           Barcode of the product 
+                "name": "name 1",                        // Optional,   (Type: String),           Name of the product 
+                "uuid": "80ea6ff0-a0b1-4e7a-8571-36b69b",// Optional,   (Type: String),           Uuid of the product in WAPI
+                "sku": "sku 1",                          // Optional,   (Type: String),           Product SKU code
+                "id": 117382                             // Optional,   (Type: String),           Product ID in your system
                                                          // At least one of the above fields (product's identifier) is required
               }
             },
