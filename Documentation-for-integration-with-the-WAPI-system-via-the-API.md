@@ -244,9 +244,11 @@ token: <a guid, provided specially for you>
 {
 "order":
   {  
-    "wapiTrackingNumber":"WH0000000024",                 // Wapi tracking number of the order you want to cancel  
     "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95",         // Order uuid in your system
-    "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0",       // Uuid of the order in the WAPI system 
+    "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0",       // Uuid of the order in the WAPI system
+    "wapiTrackingNumber":"WH0000000024",                 // Wapi tracking number of the order you want to cancel   
+    "number":"712838612",                                // Number of the order in your system
+    "externalNumber":"982782587RR"                       // External order number from a marketplace or something like that
                                                          // At least one of the above fields (order's identifier) is required
   },
 "comment":"test order"                                   // Required,   (Type: String), The reason of cancellation
@@ -369,12 +371,16 @@ token: <a guid, provided specially for you>
       "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95",       // Uuid of the order in your system 
       "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0",     // Uuid of the order in the WAPI system
       "wapiTrackingNumber":"WH0000000024",               // Wapi tracking number of the order you want to check
+      "number":"712838612",                              // Number of the order in your system
+      "externalNumber":"982782587RR"                     // External order number from a marketplace or something like that
                                                          // At least one of the above fields (order's identifier) is required
     },
     {
       "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e92",       
       "uuid":"5cbfacf0-e07c-11ed-9b50-5bad0f6899d0", 
-      "wapiTrackingNumber":"WH0000000078",  
+      "wapiTrackingNumber":"WH0000000078", 
+      "number":"712838612",   
+      "externalNumber":"982782587RR"
     }
   ]
 }
@@ -391,7 +397,9 @@ token: <a guid, provided specially for you>
         {
           "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95",   // Uuid of the order in your system 
           "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0", // Uuid of the order in the WAPI system
-          "wapiTrackingNumber":"WH0000000024"            // Wapi tracking number of the order 
+          "wapiTrackingNumber":"WH0000000024",            // Wapi tracking number of the order 
+          "number":"712838612",                          // Number of the order in your system
+          "externalNumber":"982782587RR"                 // External order number from a marketplace or something like that
         },
       "errorMessage": null,
       "courierName": "SDA",
@@ -473,7 +481,9 @@ token: <a guid, provided specially for you>
         {
           "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95", 
           "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0",  
-          "wapiTrackingNumber":"WH0000000025"
+          "wapiTrackingNumber":"WH0000000025",
+          "number":"712838612", 
+          "externalNumber":"982782587RR"
         },
       "errorMessage": "Order is not found by incoming data"
     }
@@ -528,11 +538,11 @@ token: <a guid, provided specially for you>
           "products": [
             {
               "order": {
-                "externalNumber": 4246185,               // External order number from a marketplace or something like that
-                "wapiTrackingNumber": "WH************",  // Wapi tracking number of the order you want to cancel 
+                "id": 93327,                             // Order uuid in your system
                 "uuid": "55ee6cf2-1b04-4a98-82ea-cb737 ",// Uuid of the order in the WAPI system 
-                "number": "DE4206",                      // Number of the order in your system
-                "id": 93327                              // Order uuid in your system
+                "wapiTrackingNumber": "WH************",  // Wapi tracking number of the order you want to cancel
+                "number": "DE4206",                      // Number of the order in your system 
+                "externalNumber": 4246185               // External order number from a marketplace or something like that
                                                          // At least one of the above fields (order's identifier) is required
               },
               "trackingNumber": "tracking number 1",     // Optional,   (Type: String),           Product tracking number
@@ -549,11 +559,11 @@ token: <a guid, provided specially for you>
             },
             {
               "order": {
-                "externalNumber": 2467346,
-                "wapiTrackingNumber": "WH************",
+                "id": 113508,
                 "uuid": "c3d69347-4b25-404a-8310-164414402efd",
+                "wapiTrackingNumber": "WH************",
                 "number": "DE3915",
-                "id": 113508
+                "externalNumber": 2467346
               },
               "trackingNumber": "tracking number 2",
               "quantity": 1,
@@ -581,11 +591,11 @@ token: <a guid, provided specially for you>
           "products": [
             {
               "order": {
-                "externalNumber": 8022400,
-                "wapiTrackingNumber": "WH************",
+                "id": 247968,
                 "uuid": "628cd288-10de-4feb-88b6-8ba9573dbba9",
+                "wapiTrackingNumber": "WH************",
                 "number": "DE4688",
-                "id": 247968
+                "externalNumber": 8022400
               },
               "trackingNumber": "tracking number 1",
               "quantity": 1,
@@ -600,11 +610,11 @@ token: <a guid, provided specially for you>
             },
             {
               "order": {
-                "externalNumber": 4902100,
+                "id": 179143,
+                "uuid": "d4c7faf5-4db7-404c-91b0-90c031840469",                
                 "wapiTrackingNumber": "WH************",
-                "uuid": "d4c7faf5-4db7-404c-91b0-90c031840469",
                 "number": "DE4544",
-                "id": 179143
+                "externalNumber": 4902100
               },
               "trackingNumber": "tracking number 2",
               "quantity": 1,
@@ -645,11 +655,11 @@ token: <a guid, provided specially for you>
           "products": [
             {
               "order": {
-                "externalNumber": 1395811,
-                "wapiTrackingNumber": "WH************",
+                "id": 156081,
                 "uuid": "9406c17d-4009-4086-a770-e01b07d902ce",
+                "wapiTrackingNumber": "WH************",
                 "number": "DE5936",
-                "id": 156081
+                "externalNumber": 1395811
               },
               "trackingNumber": "tracking number 1",
               "quantity": 1,
@@ -664,11 +674,11 @@ token: <a guid, provided specially for you>
             },
             {
               "order": {
-                "externalNumber": 5729255,
-                "wapiTrackingNumber": "WH************",
+                "id": 70596,
                 "uuid": "94b25130-b1e0-48ae-8724-2415b3f0e177",
+                "wapiTrackingNumber": "WH************",
                 "number": "DE4544",
-                "id": 70596
+                "externalNumber": 5729255
               },
               "trackingNumber": "tracking number 2",
               "quantity": 1,
@@ -696,11 +706,11 @@ token: <a guid, provided specially for you>
           "products": [
             {
               "order": {
-                "externalNumber": 3459036,
-                "wapiTrackingNumber": "WH************",
+                "id": 73518,
                 "uuid": "a6e366d9-1567-41a7-a2f4-ab86b17abc06",
+                "wapiTrackingNumber": "WH************",
                 "number": "DE5880",
-                "id": 73518
+                "externalNumber": 3459036
               },
               "trackingNumber": "tracking number 1",
               "quantity": 1,
@@ -715,11 +725,11 @@ token: <a guid, provided specially for you>
             },
             {
               "order": {
-                "externalNumber": 4567583,
-                "wapiTrackingNumber": "WH************",
+                "id": 178355,
                 "uuid": "3d9892a0-46fc-4997-a11c-cee24f0a2c90",
+                "wapiTrackingNumber": "WH************",
                 "number": "DE5777",
-                "id": 178355
+                "externalNumber": 4567583
               },
               "trackingNumber": "tracking number 2",
               "quantity": 1,
@@ -747,7 +757,7 @@ token: <a guid, provided specially for you>
 {
   "success":true,
   "errorMessage":null,
-  "uuid":"681c502d-b3f8-4816-8ed1"
+  "uuid":"681c502d-b3f8-4816-8ed1"                       // uuid of created packing list
 }
 ```
 
