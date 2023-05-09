@@ -789,8 +789,7 @@ token: <a guid, provided specially for you>
     "number":"712838612",                                // Number of the order in your system
     "externalNumber":"982782587RR"                       // External order number from a marketplace or something like that
                                                          // At least one of the above fields (order's identifier) is required
-  },
-"comment":"test order"                                   // Required,   (Type: String), The reason of cancellation
+  }
 }
 ```
 **Response:**
@@ -807,5 +806,44 @@ token: <a guid, provided specially for you>
 {
   "success":false,
   "errorMessage":"Order has already been shipped"
+}
+```
+
+## How to reload order from a marketplace
+>`POST /ReloadOrder
+
+**Headers:**
+```text
+content-type: application/json
+token: <a guid, provided specially for you>
+```
+**Body:**
+```js
+{
+"order":
+  {  
+    "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95",         // Order uuid in your system
+    "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0",       // Uuid of the order in the WAPI system
+    "wapiTrackingNumber":"WH0000000024",                 // Wapi tracking number of the order you want to cancel   
+    "number":"712838612",                                // Number of the order in your system
+    "externalNumber":"982782587RR"                       // External order number from a marketplace 
+                                                         // At least one of the above fields (order's identifier) is required
+  }
+}
+```
+**Response:**
+```js
+// a response when the order was successfully reloaded
+{
+  "success":true,
+  "errorMessage":null
+}
+```
+
+```js
+// a response when the order can't be reloaded
+{
+  "success":false,
+  "errorMessage":"Order can't be reloaded"
 }
 ```
