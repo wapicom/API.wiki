@@ -901,6 +901,6 @@ token: <a guid, provided specially for you>
 // a response when the order can't be reloaded
 {
   "success":false,
-  "errorMessage":"Order can't be reloaded"
+  "errorMessage":"The comment can't be sent"
 }
 ```
