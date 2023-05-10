@@ -540,7 +540,7 @@ token: <a guid, provided specially for you>
               "order": {
                 "id": 93327,                             // Order uuid in your system
                 "uuid": "55ee6cf2-1b04-4a98-82ea-cb737 ",// Uuid of the order in the WAPI system 
-                "wapiTrackingNumber": "WH************",  // Wapi tracking number of the order you want to cancel
+                "wapiTrackingNumber": "WH************",  // Wapi tracking number of the order
                 "number": "DE4206",                      // Number of the order in your system 
                 "externalNumber": 4246185               // External order number from a marketplace or something like that
                                                          // At least one of the above fields (order's identifier) is required
@@ -785,7 +785,7 @@ token: <a guid, provided specially for you>
   {  
     "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95",         // Order uuid in your system
     "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0",       // Uuid of the order in the WAPI system
-    "wapiTrackingNumber":"WH0000000024",                 // Wapi tracking number of the order you want to cancel   
+    "wapiTrackingNumber":"WH0000000024",                 // Wapi tracking number of the order
     "number":"712838612",                                // Number of the order in your system
     "externalNumber":"982782587RR"                       // External order number from a marketplace or something like that
                                                          // At least one of the above fields (order's identifier) is required
@@ -824,7 +824,7 @@ token: <a guid, provided specially for you>
   {  
     "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95",         // Order uuid in your system
     "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0",       // Uuid of the order in the WAPI system
-    "wapiTrackingNumber":"WH0000000024",                 // Wapi tracking number of the order you want to cancel   
+    "wapiTrackingNumber":"WH0000000024",                 // Wapi tracking number of the order
     "number":"712838612",                                // Number of the order in your system
     "externalNumber":"982782587RR"                       // External order number from a marketplace 
                                                          // At least one of the above fields (order's identifier) is required
@@ -849,7 +849,7 @@ token: <a guid, provided specially for you>
 ```
 
 ## How to send a comment to courier
->`POST /SendComment
+>`POST /SendCommentToCourierService
 
 **Headers:**
 ```text
@@ -863,23 +863,23 @@ token: <a guid, provided specially for you>
   {  
     "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95",         // Order uuid in your system
     "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0",       // Uuid of the order in the WAPI system
-    "wapiTrackingNumber":"WH0000000024",                 // Wapi tracking number of the order you want to cancel   
+    "wapiTrackingNumber":"WH0000000024",                 // Wapi tracking number of the order 
     "number":"712838612",                                // Number of the order in your system
     "externalNumber":"982782587RR"                       // External order number from a marketplace 
                                                          // At least one of the above fields (order's identifier) is required
   },
-  "comment": "",                                         // Optional, (Type: String), Comment for a courier
-  "action": "",                                          // Required, (Type: Enum["Redelivery to the same address", "Delivery back to the sender", "Storage at courier agency", "Redelivery to another address"]), 
-  "receiver":                                            // Required if action = "Redelivery to another address"
-    {  
-      "fullName":"John Lennon",                          // Required,  (Type: String), Full name of the customer
-      "phone":"123456789",                               // Required,  (Type: String), Customer's phone number
-      "email":"test@test.com",                           // Optional,  (Type: String), Customer's email address
-      "address":"Via Francesco II di Borbone, 14",       // Required,  (Type: String), Street, building, apartment, etc
-      "city":"Arco, TN",                                 // Required,  (Type: String), Name of the city. For Italy a province must be specified after the city name
-      "country":"IT",                                    // Required,  (Type: String), Code of a country in Alpha-2 code
-      "zipCode":"38062"                                  // Required,  (Type: String), Customer's zipcode
-    },
+"comment": "",                                           // Optional, (Type: String), Comment to a courier
+"action": "",                                            // Required, (Type: Enum["Redelivery to the same address", "Delivery back to the sender", "Storage at courier agency", "Redelivery to another address"]), 
+"receiver":                                              // Required if action = "Redelivery to another address"
+  {  
+    "fullName":"John Lennon",                            // Required,  (Type: String), Full name of the customer
+    "phone":"123456789",                                 // Required,  (Type: String), Customer's phone number
+    "email":"test@test.com",                             // Optional,  (Type: String), Customer's email address
+    "address":"Via Francesco II di Borbone, 14",         // Required,  (Type: String), Street, building, apartment, etc
+    "city":"Arco, TN",                                   // Required,  (Type: String), Name of the city. For Italy a province must be specified after the city name
+    "country":"IT",                                      // Required,  (Type: String), Code of a country in Alpha-2 code
+    "zipCode":"38062"                                    // Required,  (Type: String), Customer's zipcode
+  },
 "deliveryDate":                                          // Required if action = "Redelivery to the same address"
   {
     "date": "",                                          // (Type: Date)
@@ -898,7 +898,7 @@ token: <a guid, provided specially for you>
 ```
 
 ```js
-// a response when the order can't be reloaded
+// a response when the comment can't be sent
 {
   "success":false,
   "errorMessage":"The comment can't be sent"
