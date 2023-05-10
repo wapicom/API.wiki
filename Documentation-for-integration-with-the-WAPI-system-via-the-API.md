@@ -230,9 +230,8 @@ After that WAPI checks stock levels and validates your order and then sends wapi
 ## How to cancel an order
 >`POST /CancelOrder`
 
-You can cancel an order if it is in the "Pending" status. The order is sent to the warehouse system 1 time in half an hour (at :00 and at :30). At this moment, the order status changes from "Pending" to "Assigned to partner". So, you need to keep in mind that there may not be enough time to cancel the order. Therefore, in situations where you know that a test order will need to be canceled, it is better to send it at time intervals far from :00 and :30.
+You can cancel an order if it is in the "Pending" status. The order is sent to the warehouse system 1 time in half an hour. At this moment, the order status changes from "Pending" to "Assigned to partner". So, you need to keep in mind that you have only 30 minutes to cancel the order. 
 
-For some special cases it is possible to cancel order in the "AssignedToPartner" status. Please contact your manager for details.
 
 **Headers:**
 ```text
