@@ -872,19 +872,19 @@ token: <a guid, provided specially for you>
   "action": "",                                          // Required, (Type: Enum["Redelivery to the same address", "Delivery back to the sender", "Storage at courier agency", "Redelivery to another address"]), 
   "receiver":                                            // Required if action = "Redelivery to another address"
     {  
-      "fullName":"John Lennon",                        // Required,  (Type: String), Full name of the customer
-      "phone":"123456789",                             // Required,  (Type: String), Customer's phone number
-      "email":"test@test.com",                         // Optional,  (Type: String), Customer's email address
-      "address":"Via Francesco II di Borbone, 14",     // Required,  (Type: String), Street, building, apartment, etc
-      "city":"Arco, TN",                               // Required,  (Type: String), Name of the city. For Italy a province must be specified after the city name
-      "country":"IT",                                  // Required,  (Type: String), Code of a country in Alpha-2 code
-      "zipCode":"38062"                                // Required,  (Type: String), Customer's zipcode
+      "fullName":"John Lennon",                          // Required,  (Type: String), Full name of the customer
+      "phone":"123456789",                               // Required,  (Type: String), Customer's phone number
+      "email":"test@test.com",                           // Optional,  (Type: String), Customer's email address
+      "address":"Via Francesco II di Borbone, 14",       // Required,  (Type: String), Street, building, apartment, etc
+      "city":"Arco, TN",                                 // Required,  (Type: String), Name of the city. For Italy a province must be specified after the city name
+      "country":"IT",                                    // Required,  (Type: String), Code of a country in Alpha-2 code
+      "zipCode":"38062"                                  // Required,  (Type: String), Customer's zipcode
     },
-"deliveryDate":                                            // Required if action = "Redelivery to the same address"
+"deliveryDate":                                          // Required if action = "Redelivery to the same address"
   {
-    "date": "",                                        // Required if ,  (Type: Date), YYYY-MM-DD, required if solveCode = 1
-    "hourFrom": "",                                    // Required,  (Type: Time), HH:MM, required if solveCode = 1
-    "hourTo": ""                                       // Required,  (Type: Time), HH:MM, required if solveCode = 1
+    "date": "",                                          // (Type: Date)
+    "hourFrom": "",                                      // (Type: Time)
+    "hourTo": ""                                         // (Type: Time)
   }
 }
 ```
