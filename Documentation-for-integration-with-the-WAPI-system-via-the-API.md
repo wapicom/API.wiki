@@ -397,7 +397,7 @@ token: <a guid, provided specially for you>
         {
           "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95",   // Uuid of the order in your system 
           "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0", // Uuid of the order in the WAPI system
-          "wapiTrackingNumber":"WH0000000024",            // Wapi tracking number of the order 
+          "wapiTrackingNumber":"WH0000000024",           // Wapi tracking number of the order 
           "number":"712838612",                          // Number of the order in your system
           "externalNumber":"982782587RR"                 // External order number from a marketplace or something like that
         },
@@ -828,6 +828,63 @@ token: <a guid, provided specially for you>
     "number":"712838612",                                // Number of the order in your system
     "externalNumber":"982782587RR"                       // External order number from a marketplace 
                                                          // At least one of the above fields (order's identifier) is required
+  }
+}
+```
+**Response:**
+```js
+// a response when the order was successfully reloaded
+{
+  "success":true,
+  "errorMessage":null
+}
+```
+
+```js
+// a response when the order can't be reloaded
+{
+  "success":false,
+  "errorMessage":"Order can't be reloaded"
+}
+```
+
+## How to send a comment to courier
+>`POST /SendComment
+
+**Headers:**
+```text
+content-type: application/json
+token: <a guid, provided specially for you>
+```
+**Body:**
+```js
+{
+"order":
+  {  
+    "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95",         // Order uuid in your system
+    "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0",       // Uuid of the order in the WAPI system
+    "wapiTrackingNumber":"WH0000000024",                 // Wapi tracking number of the order you want to cancel   
+    "number":"712838612",                                // Number of the order in your system
+    "externalNumber":"982782587RR"                       // External order number from a marketplace 
+                                                         // At least one of the above fields (order's identifier) is required
+  },
+  "comment": "",                                         // Optional, (Type: String), Comment for a courier
+  "action": "",                                          // Required, (Type: Enum["Redelivery to the same address", "Delivery back to the sender", "Storage at courier agency", "Redelivery to another address"]), 
+  "receiver":                                            // Required if action = "Redelivery to another address"
+    {  
+      "fullName":"John Lennon",                        // Required,  (Type: String), Full name of the customer
+      "phone":"123456789",                             // Required,  (Type: String), Customer's phone number
+      "email":"test@test.com",                         // Optional,  (Type: String), Customer's email address
+      "address":"Via Francesco II di Borbone, 14",     // Required,  (Type: String), Street, building, apartment, etc
+      "city":"Arco, TN",                               // Required,  (Type: String), Name of the city. For Italy a province must be specified after the city name
+      "country":"IT",                                  // Required,  (Type: String), Code of a country in Alpha-2 code
+      "zipCode":"38062"                                // Required,  (Type: String), Customer's zipcode
+    },
+"deliveryDate":                                            // Required if action = "Redelivery to the same address"
+  {
+    "date": "",                                        // Required if ,  (Type: Date), YYYY-MM-DD, required if solveCode = 1
+    "hourFrom": "",                                    // Required,  (Type: Time), HH:MM, required if solveCode = 1
+    "hourTo": ""                                       // Required,  (Type: Time), HH:MM, required if solveCode = 1
   }
 }
 ```
