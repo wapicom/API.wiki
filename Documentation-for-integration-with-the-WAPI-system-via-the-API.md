@@ -907,3 +907,43 @@ token: <a guid, provided specially for you>
   "errorMessage":"The comment can't be sent"
 }
 ```
+
+## How to get products from WAPI database
+>`GET /GetProductsList`
+ 
+
+**Headers:**
+```text
+content-type: application/json
+token: <a guid, provided specially for you>
+```
+**Body:**
+```js
+{
+}
+```
+**Response:**
+```js
+{
+"success": true,
+"errorMessage": null,
+"products": [
+  {
+    "fullName": "Full name 1",
+    "name": "Name 1",
+    "status": "Approved",
+    "uuid": "143f6b97-8048-11ec-b4a7-000d3adb828d",      // Product Uuid in WAPI
+    "sku": "SKU 1",                                      
+    "id": 1                                              // Product ID in your system
+  },
+  {
+    "fullName": "Full name 2",
+    "name": "Name 1",
+    "status": "Draft",
+    "uuid": "143f6ca8-8048-11ec-b4a7-000d3adb8289",
+    "sku": "SKU 2",
+    "id": 2
+  }
+  ]
+}
+```
