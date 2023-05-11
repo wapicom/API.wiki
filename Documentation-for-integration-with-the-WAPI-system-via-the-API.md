@@ -389,6 +389,8 @@ token: <a guid, provided specially for you>
 
 ```js
 {
+"success":true,
+"errorMessage": null,
 "orders":
   [
     {
@@ -400,7 +402,8 @@ token: <a guid, provided specially for you>
           "number":"712838612",                          // Number of the order in your system
           "externalNumber":"982782587RR"                 // External order number from a marketplace or something like that
         },
-      "errorMessage": null,
+      "success":true,
+      "errorMessage": null,
       "courierName": "SDA",
       "status":"InTransit",                              // Current status of the order
       "courierSite": "https://www.sda.it",
@@ -484,6 +487,7 @@ token: <a guid, provided specially for you>
           "number":"712838612", 
           "externalNumber":"982782587RR"
         },
+      "success":false,
       "errorMessage": "Order is not found by incoming data"
     }
   ]
