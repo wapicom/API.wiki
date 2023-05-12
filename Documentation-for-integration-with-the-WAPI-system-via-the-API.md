@@ -511,7 +511,7 @@ token: <a guid, provided specially for you>
 // If packingListType = products then root tag must be "products" (you don't need to fill in "pallets" tag and "boxes" tag)
 {  
   "packingListType": "pallets",                          // Required,   (Type: String[pallets, boxes, products]), Type of the packing list
-  "comment": "test order",                               // Required,   (Type: String),          The reason of cancellation
+  "comment": "some comment",                             // Optional,   (Type: String),          Comment for packing list
   "date": "2023-05-08T22:03:38",                         // Required,   (Type: Date),            Date of the packing list
   "number": "00000000125",                               // Required,   (Type: String),          Document number in your system
   "id": "567657685878",                                  // Required,   (Type: String, Integer), Document ID in your system
