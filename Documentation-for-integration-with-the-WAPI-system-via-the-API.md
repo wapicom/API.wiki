@@ -178,7 +178,7 @@ First response from WAPI:
       "wapiTrackingNumber":null,
       "uuid":null
     },
-  "errorMessage":"error description"
+  "errorMessage": "error description"                     // Can be string or array
 }
 ```
 
@@ -194,7 +194,7 @@ After that WAPI checks stock levels and validates your order and then sends wapi
       "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0"
     },
   "status": "Pending",
-  "errorMessage":null
+  "errorMessage":null 
 }
 ```
 
@@ -208,7 +208,7 @@ After that WAPI checks stock levels and validates your order and then sends wapi
       "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0"
     },
   "status": "Out of stock",
-  "errorMessage":"Product Demo-1 is out of stock"
+  "errorMessage":"Product Demo-1 is out of stock"        // Can be string or array
 }
 ```
 
@@ -223,7 +223,7 @@ After that WAPI checks stock levels and validates your order and then sends wapi
       "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0"
     },
   "status":"Error",
-  "errorMessage":"In requested country COD is not supported"
+  "errorMessage":"In requested country COD is not supported"// Can be string or array
 }
 ```
 
@@ -266,7 +266,7 @@ token: <a guid, provided specially for you>
 // a response when the order can't be cancelled
 {
   "success":false,
-  "errorMessage":"Order has already been delivered"
+  "errorMessage":"Order has already been delivered".     // Can be string or array
 }
 ```
 
@@ -346,7 +346,7 @@ token: <a guid, provided specially for you>
 // unsuccessful response
 {
   "success":false,
-  "errorMessage":"incorrect incoming data",
+  "errorMessage":"incorrect incoming data",              // Can be string or array
   "data":[]
 }
 ```
@@ -488,7 +488,7 @@ token: <a guid, provided specially for you>
           "externalNumber":"982782587RR"
         },
       "success":false,
-      "errorMessage": "Order is not found by incoming data"
+      "errorMessage": "Order is not found by incoming data"// Can be string or array
     }
   ]
 }
@@ -768,7 +768,7 @@ token: <a guid, provided specially for you>
 // a response when the packing list wasn't created
 {
   "success":false,
-  "errorMessage": "Packing list wasn't created because the incoming data is incorrect",
+  "errorMessage": "Packing list wasn't created because the incoming data is incorrect",// Can be string or array
   "uuid":null
 }
 ```
@@ -808,7 +808,7 @@ token: <a guid, provided specially for you>
 // a response when the label can't be recreated
 {
   "success":false,
-  "errorMessage":"Order has already been shipped"
+  "errorMessage":"Order has already been shipped"        // Can be string or array
 }
 ```
 
@@ -847,7 +847,7 @@ token: <a guid, provided specially for you>
 // a response when the order can't be reloaded
 {
   "success":false,
-  "errorMessage":"Order can't be reloaded"
+  "errorMessage":"Order can't be reloaded"               // Can be string or array
 }
 ```
 
@@ -904,7 +904,7 @@ token: <a guid, provided specially for you>
 // a response when the comment can't be sent
 {
   "success":false,
-  "errorMessage":"The comment can't be sent"
+  "errorMessage":"The comment can't be sent"             // Can be string or array
 }
 ```
 
@@ -945,5 +945,13 @@ token: <a guid, provided specially for you>
     "id": 2
   }
   ]
+}
+```
+
+```js
+// a response when the product list can't be downloaded 
+{
+  "success":false,
+  "errorMessage":"There is no registered products"       // Can be string or array
 }
 ```
