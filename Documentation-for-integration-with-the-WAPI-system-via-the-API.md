@@ -143,9 +143,9 @@ token: <a guid, provided specially for you>
 "attachments":                                           // File attachment must be agreed with your manager
   [
     {
-      "name":"name of a file",                           // Optional,  (Type: String), Name of a file with extension. Required if you want to attach a file
-      "body":"base64 string of byte array",              // Optional,  (Type: String), Binary object of file
-      "type":"Invoice"                                   // Optional,  (Type: String), Can be "Invoice", "Customs invoice", "Delivery note" and other. Required if you want to attach a file
+      "name":"name of a file",                           // Optional,   (Type: String), Name of a file with extension. Required if you want to attach a file
+      "body":"base64 string of byte array",              // Optional,   (Type: String), Binary object of file
+      "type":"Invoice"                                   // Optional,   (Type: String), Can be "Invoice", "Customs invoice", "Delivery note" and other. Required if you want to attach a file
     }
   ]
 
@@ -208,7 +208,7 @@ After that WAPI checks stock levels and validates your order and then sends wapi
       "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0"
     },
   "status": "Out of stock",
-  "errorMessage":"Product Demo-1 is out of stock"        // Can be string or array
+  "errorMessage":"Product Demo-1 is out of stock"          // Can be string or array
 }
 ```
 
@@ -545,7 +545,7 @@ token: <a guid, provided specially for you>
                 "uuid": "55ee6cf2-1b04-4a98-82ea-cb737 ",  // Uuid of the order in the WAPI system 
                 "wapiTrackingNumber": "WH************",    // Wapi tracking number of the order
                 "number": "DE4206",                        // Number of the order in your system 
-                "externalNumber": 4246185                 // External order number from a marketplace or something like that
+                "externalNumber": 4246185                  // External order number from a marketplace or something like that
                                                            // At least one of the above fields (order's identifier) is required
               },
               "trackingNumber": "tracking number 1",       // Optional,   (Type: String),           Product tracking number
