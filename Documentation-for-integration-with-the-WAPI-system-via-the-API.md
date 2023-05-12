@@ -94,7 +94,7 @@ token: <a guid, provided specially for you>
   {
     "code":"ITWH6",                                        // Optional,  (Type: String), Code of the warehouse if you want to choose this warehouse for sending your parcel. Ask your manager for the full list of warehouses' names and codes
     "name":"Warehouse1",                                   // Optional,  (Type: String), Name of the warehouse
-    "mandatory":true,                                      // Optional,  (Type: Boolean), If you specify as false - this warehouse will be considered as priority
+    "mandatory":true,                                      // Optional,  (Type: Boolean), If you specify as true - this warehouse will be considered as priority
     "comment":"Some comment for the warehouse"             // Optional,  (Type: String), Text that will be received by warehouse like additional info. The option to send comments to the warehouse must be agreed with your manager
   },
 ```
@@ -103,7 +103,7 @@ token: <a guid, provided specially for you>
 "courierService":
   {
     "name":"CorreosExpress",                              // Optional,  (Type: String), Name of the courier service. Must be agreed with your manager
-    "mandatory":true,                                     // Optional,  (Type: Boolean), If you specify as false - this courier service will be considered as priority
+    "mandatory":true,                                     // Optional,  (Type: Boolean), If you specify as true - this courier service will be considered as priority
     "comment":"Some comment for the carrier"              // Optional,  (Type: String), Text that will be received by the carrier like additional info. Must be agreed with your manager
   },        
 ```
