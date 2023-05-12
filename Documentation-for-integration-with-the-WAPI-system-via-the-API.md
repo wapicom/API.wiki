@@ -940,6 +940,7 @@ token: <a guid, provided specially for you>
 ```
 **Response:**
 ```js
+// a successful response 
 {
 "success": true,
 "errorMessage": null,
