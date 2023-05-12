@@ -540,44 +540,48 @@ token: <a guid, provided specially for you>
           "comment": "Box comment",                        // Optional,   (Type: String),          Some comment to this box 
           "products": [
             {
-              "order": {
+              "order": 
+                {
                 "id": 93327,                               // Order uuid in your system
                 "uuid": "55ee6cf2-1b04-4a98-82ea-cb737 ",  // Uuid of the order in the WAPI system 
                 "wapiTrackingNumber": "WH************",    // Wapi tracking number of the order
                 "number": "DE4206",                        // Number of the order in your system 
                 "externalNumber": 4246185                  // External order number from a marketplace or something like that
                                                            // At least one of the above fields (order's identifier) is required
-              },
-              "trackingNumber": "tracking number 1",       // Optional,   (Type: String),           Product tracking number
-              "quantity": 1,                               // Optional,   (Type: Integer),          Product quantity
-              "comment": "Product comment",                // Optional,   (Type: String),           Some comment to this product 
-              "product": {
-                "barcode": "barcode 1",                    // Optional,   (Type: String),           Barcode of the product 
-                "name": "name 1",                          // Optional,   (Type: String),           Name of the product 
-                "uuid": "80ea6ff0-a0b1-4e7a-8571-36b69b",  // Optional,   (Type: String),           Uuid of the product in WAPI
-                "sku": "sku 1",                            // Optional,   (Type: String),           Product SKU code
-                "id": 117382                               // Optional,   (Type: String),           Product ID in your system
+                },
+                "trackingNumber": "tracking number 1",       // Optional,   (Type: String),           Product tracking number
+                "quantity": 1,                               // Optional,   (Type: Integer),          Product quantity
+                "comment": "Product comment",                // Optional,   (Type: String),           Some comment to this product 
+                "product": 
+                  {
+                    "barcode": "barcode 1",                    // Optional,   (Type: String),           Barcode of the product 
+                    "name": "name 1",                          // Optional,   (Type: String),           Name of the product 
+                    "uuid": "80ea6ff0-a0b1-4e7a-8571-36b69b",  // Optional,   (Type: String),           Uuid of the product in WAPI
+                    "sku": "sku 1",                            // Optional,   (Type: String),           Product SKU code
+                    "id": 117382                               // Optional,   (Type: String),           Product ID in your system
                                                            // At least one of the above fields (product's identifier) is required
-              }
+                  }
             },
             {
-              "order": {
-                "id": 113508,
-                "uuid": "c3d69347-4b25-404a-8310-164414402efd",
-                "wapiTrackingNumber": "WH************",
-                "number": "DE3915",
-                "externalNumber": 2467346
-              },
-              "trackingNumber": "tracking number 2",
-              "quantity": 1,
-              "comment": "Product comment",
-              "product": {
-                "barcode": "barcode 2",
-                "name": "name 2",
-                "uuid": "b2fc40b7-4347-4ea8-b832-5a0a4c5e949e",
-                "sku": "sku 2",
-                "id": 253507
-              }
+              "order": 
+                {
+                  "id": 113508,
+                  "uuid": "c3d69347-4b25-404a-8310-164414402efd",
+                  "wapiTrackingNumber": "WH************",
+                  "number": "DE3915",
+                  "externalNumber": 2467346
+                },
+                "trackingNumber": "tracking number 2",
+                "quantity": 1,
+                "comment": "Product comment",
+                "product": 
+                  {
+                    "barcode": "barcode 2",
+                    "name": "name 2",
+                    "uuid": "b2fc40b7-4347-4ea8-b832-5a0a4c5e949e",
+                    "sku": "sku 2",
+                    "id": 253507
+                  }
             }
           ]
         },
@@ -593,42 +597,46 @@ token: <a guid, provided specially for you>
           "comment": "Box comment",
           "products": [
             {
-              "order": {
-                "id": 247968,
-                "uuid": "628cd288-10de-4feb-88b6-8ba9573dbba9",
-                "wapiTrackingNumber": "WH************",
-                "number": "DE4688",
-                "externalNumber": 8022400
-              },
+              "order": 
+                {
+                  "id": 247968,
+                  "uuid": "628cd288-10de-4feb-88b6-8ba9573dbba9",
+                  "wapiTrackingNumber": "WH************",
+                  "number": "DE4688",
+                  "externalNumber": 8022400
+                },
               "trackingNumber": "tracking number 1",
               "quantity": 1,
               "comment": "Product comment",
-              "product": {
-                "barcode": "barcode 1",
-                "name": "name 1",
-                "uuid": "135fb78f-bb8a-4216-952d-fadea6ec2dbe",
-                "sku": "sku 1",
-                "id": 168486
-              }
+              "product": 
+                {
+                  "barcode": "barcode 1",
+                  "name": "name 1",
+                  "uuid": "135fb78f-bb8a-4216-952d-fadea6ec2dbe",
+                  "sku": "sku 1",
+                  "id": 168486
+                }
             },
             {
-              "order": {
-                "id": 179143,
-                "uuid": "d4c7faf5-4db7-404c-91b0-90c031840469",                
-                "wapiTrackingNumber": "WH************",
-                "number": "DE4544",
-                "externalNumber": 4902100
-              },
+              "order": 
+                {
+                  "id": 179143,
+                  "uuid": "d4c7faf5-4db7-404c-91b0-90c031840469",                
+                  "wapiTrackingNumber": "WH************",
+                  "number": "DE4544",
+                  "externalNumber": 4902100
+                },
               "trackingNumber": "tracking number 2",
               "quantity": 1,
               "comment": "Product comment",
-              "product": {
-                "barcode": "barcode 2",
-                "name": "name 2",
-                "uuid": "83c44620-efba-48fe-90fe-ef0aeca8c874",
-                "sku": "sku 2",
-                "id": 125361
-              }
+              "product": 
+                {
+                  "barcode": "barcode 2",
+                  "name": "name 2",
+                  "uuid": "83c44620-efba-48fe-90fe-ef0aeca8c874",
+                  "sku": "sku 2",
+                  "id": 125361
+                }
             }
           ]
         }
@@ -657,42 +665,46 @@ token: <a guid, provided specially for you>
           "comment": "Box comment",
           "products": [
             {
-              "order": {
-                "id": 156081,
-                "uuid": "9406c17d-4009-4086-a770-e01b07d902ce",
-                "wapiTrackingNumber": "WH************",
-                "number": "DE5936",
-                "externalNumber": 1395811
-              },
+              "order": 
+                {
+                  "id": 156081,
+                  "uuid": "9406c17d-4009-4086-a770-e01b07d902ce",
+                  "wapiTrackingNumber": "WH************",
+                  "number": "DE5936",
+                  "externalNumber": 1395811
+                },
               "trackingNumber": "tracking number 1",
               "quantity": 1,
               "comment": "Product comment",
-              "product": {
-                "barcode": "barcode 1",
-                "name": "name 1",
-                "uuid": "b53df8d6-0d65-4dec-a63d-45f9b1a695de",
-                "sku": "sku 1",
-                "id": 280499
-              }
+              "product": 
+                {
+                  "barcode": "barcode 1",
+                  "name": "name 1",
+                  "uuid": "b53df8d6-0d65-4dec-a63d-45f9b1a695de",
+                  "sku": "sku 1",
+                  "id": 280499
+                }
             },
             {
-              "order": {
-                "id": 70596,
-                "uuid": "94b25130-b1e0-48ae-8724-2415b3f0e177",
-                "wapiTrackingNumber": "WH************",
-                "number": "DE4544",
-                "externalNumber": 5729255
-              },
+              "order": 
+                 {
+                  "id": 70596,
+                  "uuid": "94b25130-b1e0-48ae-8724-2415b3f0e177",
+                  "wapiTrackingNumber": "WH************",
+                  "number": "DE4544",
+                  "externalNumber": 5729255
+                },
               "trackingNumber": "tracking number 2",
               "quantity": 1,
               "comment": "Product comment",
-              "product": {
-                "barcode": "barcode 2",
-                "name": "name 2",
-                "uuid": "bc7dc5f3-d209-40cf-8646-1f2788f90a27",
-                "sku": "sku 2",
-                "id": 276073
-              }
+              "product": 
+                {
+                  "barcode": "barcode 2",
+                  "name": "name 2",
+                  "uuid": "bc7dc5f3-d209-40cf-8646-1f2788f90a27",
+                  "sku": "sku 2",
+                  "id": 276073
+                }
             }
           ]
         },
@@ -708,42 +720,46 @@ token: <a guid, provided specially for you>
           "comment": "Box comment",
           "products": [
             {
-              "order": {
-                "id": 73518,
-                "uuid": "a6e366d9-1567-41a7-a2f4-ab86b17abc06",
-                "wapiTrackingNumber": "WH************",
-                "number": "DE5880",
-                "externalNumber": 3459036
-              },
+              "order": 
+                {
+                  "id": 73518,
+                  "uuid": "a6e366d9-1567-41a7-a2f4-ab86b17abc06",
+                  "wapiTrackingNumber": "WH************",
+                  "number": "DE5880",
+                  "externalNumber": 3459036
+                },
               "trackingNumber": "tracking number 1",
               "quantity": 1,
               "comment": "Product comment",
-              "product": {
-                "barcode": "barcode 1",
-                "name": "name 1",
-                "uuid": "fe5968ca-61d1-47b9-90fc-5256eca431fc",
-                "sku": "sku 1",
-                "id": 207371
-              }
+              "product": 
+                {
+                  "barcode": "barcode 1",
+                  "name": "name 1",
+                  "uuid": "fe5968ca-61d1-47b9-90fc-5256eca431fc",
+                  "sku": "sku 1",
+                  "id": 207371
+                }
             },
             {
-              "order": {
-                "id": 178355,
-                "uuid": "3d9892a0-46fc-4997-a11c-cee24f0a2c90",
-                "wapiTrackingNumber": "WH************",
-                "number": "DE5777",
-                "externalNumber": 4567583
-              },
+              "order": 
+                {
+                  "id": 178355,
+                  "uuid": "3d9892a0-46fc-4997-a11c-cee24f0a2c90",
+                  "wapiTrackingNumber": "WH************",
+                  "number": "DE5777",
+                  "externalNumber": 4567583
+                },
               "trackingNumber": "tracking number 2",
               "quantity": 1,
               "comment": "Product comment",
-              "product": {
-                "barcode": "barcode 2",
-                "name": "name 2",
-                "uuid": "681c502d-b3f8-4816-8ed1-5268a1296911",
-                "sku": "sku 2",
-                "id": 111541
-              }
+              "product": 
+                {
+                  "barcode": "barcode 2",
+                  "name": "name 2",
+                  "uuid": "681c502d-b3f8-4816-8ed1-5268a1296911",
+                  "sku": "sku 2",
+                  "id": 111541
+                }
             }
           ]
         }
