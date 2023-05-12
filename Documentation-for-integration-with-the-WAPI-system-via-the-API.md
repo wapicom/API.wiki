@@ -36,16 +36,16 @@ token: <a guid, provided specially for you>
 {
 "order":
   {
-    "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95",           // Required,  (Type: String, Integer), Order uuid in your system.  If your system hasn't an id, specify your order number here
-    "number":"712838612",                                  // Required,  (Type: String, Integer), Number of the order in your system
+    "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95",           // Required,  (Type: String, Integer),                  Order uuid in your system.  If your system hasn't an id, specify your order number here
+    "number":"712838612",                                  // Required,  (Type: String, Integer),                  Number of the order in your system
     "externalNumber":"982782587RR"                         // Optional,  (Type: String, Integer - By default: ""), External order number from a marketplace or something like that
   },
 
-"date":"2023-04-25T10:54:12",                              // Required,  (Type: Date), Date of the order in UTC
-"taxIncludedInPrice":true,                                 // Optional,  (Type: Boolean - By default: true), Used for the invoices for the orders to the customs zone. If you specify it as "false" - you need to fill "tax" field in the product line section
-"comment":"some comment ",                                 // Optional,  (Type: String - By default: ""),  This comment is not for warehouse or carrier service (comment for warehouse or carrier service see below)
-"currency":"EUR",                                          // Optional,  (Type: String - By default: "EUR"), Used for the invoices for the orders to the customs zone. Code of currency by ISO-(4217). Required for customs zone orders
-"preferredDeliveryDate":"2023-04-27T10:54:12",             // Optional,  (Type: Date - By default: null), The day when the order should be delivered to the buyer. The mechanism calculates approximately when to send the order to the warehouse based on the delivery time statistics. Needs to be discussed with your manager
+"date":"2023-04-25T10:54:12",                              // Required,  (Type: Date),                             Date of the order in UTC
+"taxIncludedInPrice":true,                                 // Optional,  (Type: Boolean - By default: true),       Used for the invoices for the orders to the customs zone. If you specify it as "false" - you need to fill "tax" field in the product line section
+"comment":"some comment ",                                 // Optional,  (Type: String - By default: ""),          This comment is not for warehouse or carrier service (comment for warehouse or carrier service see below)
+"currency":"EUR",                                          // Optional,  (Type: String - By default: "EUR"),       Used for the invoices for the orders to the customs zone. Code of currency by ISO-(4217). Required for customs zone orders
+"preferredDeliveryDate":"2023-04-27T10:54:12",             // Optional,  (Type: Date - By default: null),          The day when the order should be delivered to the buyer. The mechanism calculates approximately when to send the order to the warehouse based on the delivery time statistics. Needs to be discussed with your manager
 ```
 ```js
 "products":
@@ -92,51 +92,51 @@ token: <a guid, provided specially for you>
 ```js
 "warehouse":
   {
-    "code":"ITWH6",                                        // Optional,  (Type: String), Code of the warehouse if you want to choose this warehouse for sending your parcel. Ask your manager for the full list of warehouses' names and codes
-    "name":"Warehouse1",                                   // Optional,  (Type: String), Name of the warehouse
+    "code":"ITWH6",                                        // Optional,  (Type: String),  Code of the warehouse if you want to choose this warehouse for sending your parcel. Ask your manager for the full list of warehouses' names and codes
+    "name":"Warehouse1",                                   // Optional,  (Type: String),  Name of the warehouse
     "mandatory":true,                                      // Optional,  (Type: Boolean), If you specify as true - this warehouse will be considered as priority
-    "comment":"Some comment for the warehouse"             // Optional,  (Type: String), Text that will be received by warehouse like additional info. The option to send comments to the warehouse must be agreed with your manager
+    "comment":"Some comment for the warehouse"             // Optional,  (Type: String),  Text that will be received by warehouse like additional info. The option to send comments to the warehouse must be agreed with your manager
   },
 ```
 
 ```js
 "courierService":
   {
-    "name":"CorreosExpress",                              // Optional,  (Type: String), Name of the courier service. Must be agreed with your manager
-    "mandatory":true,                                     // Optional,  (Type: Boolean), If you specify as true - this courier service will be considered as priority
-    "comment":"Some comment for the carrier"              // Optional,  (Type: String), Text that will be received by the carrier like additional info. Must be agreed with your manager
+    "name":"CorreosExpress",                              // Optional,  (Type: String),   Name of the courier service. Must be agreed with your manager
+    "mandatory":true,                                     // Optional,  (Type: Boolean),  If you specify as true - this courier service will be considered as priority
+    "comment":"Some comment for the carrier"              // Optional,  (Type: String),   Text that will be received by the carrier like additional info. Must be agreed with your manager
   },        
 ```
 
 ```js
 "receiver": 
   {  
-    "fullName":"receiver's name",                         // Required,  (Type: String), Full name of the customer
-    "phone":"123456789",                                  // Required,  (Type: String), Customer's phone number
-    "email":"test@test.com",                              // Optional,  (Type: String), Customer's email address
-    "address":"Via Francesco II di Borbone, 14",          // Required,  (Type: String), Street, building, apartment, etc
-    "city":"Arco, TN",                                    // Required,  (Type: String), Name of the city. For Italy a province must be specified after the city name
-    "country":"IT",                                       // Required,  (Type: String), Code of a country in Alpha-2 code
-    "zipCode":"38062"                                     // Required,  (Type: String), Customer's zipcode
+    "fullName":"receiver's name",                         // Required,  (Type: String),   Full name of the customer
+    "phone":"123456789",                                  // Required,  (Type: String),   Customer's phone number
+    "email":"test@test.com",                              // Optional,  (Type: String),   Customer's email address
+    "address":"Via Francesco II di Borbone, 14",          // Required,  (Type: String),   Street, building, apartment, etc
+    "city":"Arco, TN",                                    // Required,  (Type: String),   Name of the city. For Italy a province must be specified after the city name
+    "country":"IT",                                       // Required,  (Type: String),   Code of a country in Alpha-2 code
+    "zipCode":"38062"                                     // Required,  (Type: String),   Customer's zipcode
   },
 ```
 
 ```js
 "pickUpPoint":                                           // All fields in this section are required if "selfCollect" field is true
   {
-    "id":"NTM07M",                                       // Required,   (Type: String), Сode of a pickup point
-    "description":"Vicino all'ospedale di Arco" ,        // Required,   (Type: String), Some additional information
-    "name":"point NTM07M",                               // Required,   (Type: String), Name of a pickup point
-    "address":"Via Francesco II di Borbone, 12",         // Required,   (Type: String), An address of a pickup point
-    "city":"Arco",                                       // Required,   (Type: String), City of a pickup point
-    "country":"IT",                                      // Required,   (Type: String), Code of a country in Alpha-2 code
-    "zipCode":"38062"                                    // Required,   (Type: String), ZipCode of a pickup point
+    "id":"NTM07M",                                       // Required,   (Type: String),   Сode of a pickup point
+    "description":"Vicino all'ospedale di Arco" ,        // Required,   (Type: String),   Some additional information
+    "name":"point NTM07M",                               // Required,   (Type: String),   Name of a pickup point
+    "address":"Via Francesco II di Borbone, 12",         // Required,   (Type: String),   An address of a pickup point
+    "city":"Arco",                                       // Required,   (Type: String),   City of a pickup point
+    "country":"IT",                                      // Required,   (Type: String),   Code of a country in Alpha-2 code
+    "zipCode":"38062"                                    // Required,   (Type: String),   ZipCode of a pickup point
   },
 ```
 
 ```js
 "selfCollect":true,                                      // Optional,   (Type: Boolean - By default: false), Specify as true if the parcel must be delivered to a pickup point
-"reasonForExport":"sale",                                // Optional,   (Type: String - by default: sale), Free text with the reason for custom service. Required for customs zone orders
+"reasonForExport":"sale",                                // Optional,   (Type: String - by default: sale),   Free text with the reason for custom service. Required for customs zone orders
 ```
 
 ```js
@@ -887,7 +887,7 @@ token: <a guid, provided specially for you>
     "externalNumber":"982782587RR"                         // External order number from a marketplace 
                                                            // At least one of the above fields (order's identifier) is required
   },
-"comment": "",                                             // Optional, (Type: String), Comment to a courier
+"comment": "",                                             // Optional, (Type: String),  Comment to a courier
 "action": "",                                              // Required, (Type: Enum["Redelivery to the same address", "Delivery back to the sender", "Storage at courier agency", "Redelivery to another address"]), 
 "receiver":                                                // Required if action = "Redelivery to another address"
   {  
