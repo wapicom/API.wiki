@@ -53,19 +53,19 @@ token: <a guid, provided specially for you>
     {
       "product":
         {
-           "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95",    // Required,  (Type: String, Integer), Product's uuid in your system
-           "uuid":"4d6991de-87e8-42e9-bfc9-992be1cc7e95",  // Optional,  (Type: String), Product's uuid in the WAPI system
-           "name":"Demo Product-1",                        // Required,  (Type: String), Name of the product
-           "sku":"AA19-55",                                // Required,  (Type: String), SKU or alias of the product
-           "barcode":"123766912311"                        // Optional,  (Type: String), Barcode of the product
+           "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95",    // Required,  (Type: String, Integer),             Product's uuid in your system
+           "uuid":"4d6991de-87e8-42e9-bfc9-992be1cc7e95",  // Optional,  (Type: String),                      Product's uuid in the WAPI system
+           "name":"Demo Product-1",                        // Required,  (Type: String),                      Name of the product
+           "sku":"AA19-55",                                // Required,  (Type: String),                      SKU or alias of the product
+           "barcode":"123766912311"                        // Optional,  (Type: String),                      Barcode of the product
         },
-      "quantity":2,                                        // Required,  (Type: Float), How many items of this product should be sent
-      "price":10.00,                                       // Required,  (Type: Float), The price of this product line. Fur Hungary orders this field must be a multiple of 5. Can be 0 (for example, if the product is free shipping)
-      "discount":2.00,                                     // Optional,  (Type: Float), Amount of discount of this product line
-      "tax":3.00,                                          // Optional,  (Type: Float), Amount of tax for this product line. If tax is not included in "cod" field, you need to specify "taxIncludedInPrice" field as False
-      "total":18.00,                                       // Optional,  (Type: Float), Total amount = (price minus discount plus tax) of this product line. Required for customs zone orders. If this is a COD-order, "total" is equal to "cod" field
-      "cod":18.00,                                         // Optional,  (Type: Float), Amount of cash-on-delivery. Required for cash-on-delivery orders
-      "lineId":"1",                                        // Optional,  (Type: String, Integer), Used when you need to send only specific lines from the order
+      "quantity":2,                                        // Required,  (Type: Float),                       How many items of this product should be sent
+      "price":10.00,                                       // Required,  (Type: Float),                       The price of this product line. Fur Hungary orders this field must be a multiple of 5. Can be 0 (for example, if the product is free shipping)
+      "discount":2.00,                                     // Optional,  (Type: Float),                       Amount of discount of this product line
+      "tax":3.00,                                          // Optional,  (Type: Float),                       Amount of tax for this product line. If tax is not included in "cod" field, you need to specify "taxIncludedInPrice" field as False
+      "total":18.00,                                       // Optional,  (Type: Float),                       Total amount = (price minus discount plus tax) of this product line. Required for customs zone orders. If this is a COD-order, "total" is equal to "cod" field
+      "cod":18.00,                                         // Optional,  (Type: Float),                       Amount of cash-on-delivery. Required for cash-on-delivery orders
+      "lineId":"1",                                        // Optional,  (Type: String, Integer),             Used when you need to send only specific lines from the order
       "additionalService":false                            // Optional,  (Type: Boolean - By default: false), Specify as true if it is an additional service (for example, additional packing material)
     },
     {
