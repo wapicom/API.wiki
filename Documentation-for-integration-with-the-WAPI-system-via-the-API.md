@@ -144,7 +144,7 @@ token: <a guid, provided specially for you>
   [
     {
       "name":"name of a file",                           // Optional,   (Type: String), Name of a file with extension. Required if you want to attach a file
-      "body":"base64 string of byte array",              // Optional,   (Type: String), Binary object of file
+      "body":"base64 string of byte array",              // Optional,   (Type: String), Binary object of file. Required if you want to attach a file
       "type":"Invoice"                                   // Optional,   (Type: String), Can be "Invoice", "Customs invoice", "Delivery note" and other. Required if you want to attach a file
     }
   ]
@@ -506,9 +506,9 @@ token: <a guid, provided specially for you>
 **Body:**
 
 ```js
-// 1st example - if packingListType = pallets
-// If packingListType = boxes then root tag must be "boxes" (you don't need to fill in "pallets" tag)
-// If packingListType = products then root tag must be "products" (you don't need to fill in "pallets" tag and "boxes" tag)
+// 1st example - if "packingListType" = "pallets"
+// If "packingListType" = "boxes" then root tag must be "boxes" (you don't need to fill in "pallets" tag)
+// If "packingListType" = "products" then root tag must be "products" (you don't need to fill in "pallets" tag and "boxes" tag)
 {  
   "packingListType": "pallets",                            // Required,   (Type: String[pallets, boxes, products]), Type of the packing list
   "comment": "some comment",                               // Optional,   (Type: String),          Comment for packing list
