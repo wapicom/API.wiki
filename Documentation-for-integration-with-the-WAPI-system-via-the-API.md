@@ -909,7 +909,7 @@ token: <a guid, provided specially for you>
 ```
 **Response:**
 ```js
-// a response when the order was successfully reloaded
+// a response when the comment was successfully sent
 {
   "success":true,
   "errorMessage":null
