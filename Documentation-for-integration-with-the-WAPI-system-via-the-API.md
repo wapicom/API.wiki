@@ -45,7 +45,7 @@ token: <a guid, provided specially for you>
 "taxIncludedInPrice":true,                                 // Optional,  (Type: Boolean - By default: true), Used for the invoices for the orders to the customs zone. If you specify it as "false" - you need to fill "tax" field in the product line section
 "comment":"some comment ",                                 // Optional,  (Type: String - By default: ""),  This comment is not for warehouse or carrier service (comment for warehouse or carrier service see below)
 "currency":"EUR",                                          // Optional,  (Type: String - By default: "EUR"), Used for the invoices for the orders to the customs zone. Code of currency by ISO-(4217). Required for customs zone orders
-"preferredDeliveryDate":"2023-04-27T10:54:12",             // Optional,  (Type: Date - By default: null), The day when the order should be delivered to the buyer. The mechanism calculates approximately when to send the order to the warehouse based on the delivery time statistics.
+"preferredDeliveryDate":"2023-04-27T10:54:12",             // Optional,  (Type: Date - By default: null), The day when the order should be delivered to the buyer. The mechanism calculates approximately when to send the order to the warehouse based on the delivery time statistics. Needs to be discussed with your manager
 ```
 ```js
 "products":
