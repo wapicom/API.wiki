@@ -243,14 +243,14 @@ token: <a guid, provided specially for you>
 {
 "order":
   {  
-    "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95",         // Order uuid in your system
-    "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0",       // Uuid of the order in the WAPI system
-    "wapiTrackingNumber":"WH0000000024",                 // Wapi tracking number of the order you want to cancel   
-    "number":"712838612",                                // Number of the order in your system
-    "externalNumber":"982782587RR"                       // External order number from a marketplace or something like that
-                                                         // At least one of the above fields (order's identifier) is required
+    "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95",           // Order uuid in your system
+    "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0",         // Uuid of the order in the WAPI system
+    "wapiTrackingNumber":"WH0000000024",                   // Wapi tracking number of the order you want to cancel   
+    "number":"712838612",                                  // Number of the order in your system
+    "externalNumber":"982782587RR"                         // External order number from a marketplace or something like that
+                                                           // At least one of the above fields (order's identifier) is required
   },
-"comment":"test order"                                   // Required,   (Type: String), The reason of cancellation
+"comment":"test order"                                     // Required,   (Type: String), The reason of cancellation
 }
 ```
 **Response:**
@@ -266,7 +266,7 @@ token: <a guid, provided specially for you>
 // a response when the order can't be cancelled
 {
   "success":false,
-  "errorMessage":"Order has already been delivered".     // Can be string or array
+  "errorMessage":"Order has already been delivered".       // Can be string or array
 }
 ```
 
@@ -287,15 +287,15 @@ token: <a guid, provided specially for you>
 {
   "product":
     {
-      "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95",       // Product's uuid in your system
-      "uuid":"4d6991de-87e8-42e9-bfc9-992be1cc7e95",     // Product's uuid in the WAPI system
-      "name":"Demo Product-1",                           // Name of the product
-      "sku":"AA19-55",                                   // SKU or alias of the product  
-      "barcode":"123766912311"                           // Barcode of the product
-                                                         // At least one of the above fields must be specified if you want to check stock levels for special product
+      "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95",         // Product's uuid in your system
+      "uuid":"4d6991de-87e8-42e9-bfc9-992be1cc7e95",       // Product's uuid in the WAPI system
+      "name":"Demo Product-1",                             // Name of the product
+      "sku":"AA19-55",                                     // SKU or alias of the product  
+      "barcode":"123766912311"                             // Barcode of the product
+                                                           // At least one of the above fields must be specified if you want to check stock levels for special product
     },   
-  "country":"IT",                                        // Code of a country in Alpha-2 code
-  "warehouseCode":"ITWH2"                                // Code of the warehouse       
+  "country":"IT",                                          // Code of a country in Alpha-2 code
+  "warehouseCode":"ITWH2"                                  // Code of the warehouse       
 }
 ```
 
@@ -346,7 +346,7 @@ token: <a guid, provided specially for you>
 // unsuccessful response
 {
   "success":false,
-  "errorMessage":"incorrect incoming data",              // Can be string or array
+  "errorMessage":"incorrect incoming data",                // Can be string or array 
   "data":[]
 }
 ```
@@ -366,13 +366,13 @@ token: <a guid, provided specially for you>
 {  
 "orders":
   [
-    {
-      "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95",       // Uuid of the order in your system 
-      "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0",     // Uuid of the order in the WAPI system
-      "wapiTrackingNumber":"WH0000000024",               // Wapi tracking number of the order you want to check
-      "number":"712838612",                              // Number of the order in your system
-      "externalNumber":"982782587RR"                     // External order number from a marketplace or something like that
-                                                         // At least one of the above fields (order's identifier) is required
+    { 
+      "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95",         // Uuid of the order in your system 
+      "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0",       // Uuid of the order in the WAPI system
+      "wapiTrackingNumber":"WH0000000024",                 // Wapi tracking number of the order you want to check
+      "number":"712838612",                                // Number of the order in your system
+      "externalNumber":"982782587RR"                       // External order number from a marketplace or something like that
+                                                           // At least one of the above fields (order's identifier) is required
     },
     {
       "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e92",       
@@ -396,22 +396,22 @@ token: <a guid, provided specially for you>
     {
       "order":
         {
-          "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95",   // Uuid of the order in your system 
-          "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0", // Uuid of the order in the WAPI system
-          "wapiTrackingNumber":"WH0000000024",           // Wapi tracking number of the order 
-          "number":"712838612",                          // Number of the order in your system
-          "externalNumber":"982782587RR"                 // External order number from a marketplace or something like that
+          "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95",     // Uuid of the order in your system 
+          "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0",   // Uuid of the order in the WAPI system
+          "wapiTrackingNumber":"WH0000000024",             // Wapi tracking number of the order 
+          "number":"712838612",                            // Number of the order in your system
+          "externalNumber":"982782587RR"                   // External order number from a marketplace or something like that
         },
       "success":true,
       "errorMessage": null,
       "courierName": "SDA",
-      "status":"InTransit",                              // Current status of the order
+      "status":"InTransit",                                // Current status of the order
       "courierSite": "https://www.sda.it",
       "trackingNumbers":
         [        
           {
-            "status": "InTransit",                       // Current status for a tracking number
-            "statusDate": "2023-01-04T23:41:00",         // Last update date 
+            "status": "InTransit",                         // Current status for a tracking number
+            "statusDate": "2023-01-04T23:41:00",           // Last update date 
             "additionalInfo": "[04.05.2022 20:43:00] Status: 'InTransit'; Comments: 'Disponibile per il ritiro presso il Centro Operativo SDA'",        
             "courierTrackingNumber": "383148H047484",
             "courierTrackingSiteLink": "[https://www.sda.it/wps/portal/Servizi_online/dettaglio-spedizione?locale=it&tracing.letteraVettura=383148H047484"](https://www.sda.it/wps/portal/Servizi_online/dettaglio-spedizione?locale=it&tracing.letteraVettura=383148H047484%22)
@@ -510,54 +510,54 @@ token: <a guid, provided specially for you>
 // If packingListType = boxes then root tag must be "boxes" (you don't need to fill in "pallets" tag)
 // If packingListType = products then root tag must be "products" (you don't need to fill in "pallets" tag and "boxes" tag)
 {  
-  "packingListType": "pallets",                          // Required,   (Type: String[pallets, boxes, products]), Type of the packing list
-  "comment": "some comment",                             // Optional,   (Type: String),          Comment for packing list
-  "date": "2023-05-08T22:03:38",                         // Required,   (Type: Date),            Date of the packing list
-  "number": "00000000125",                               // Required,   (Type: String),          Document number in your system
-  "id": "567657685878",                                  // Required,   (Type: String, Integer), Document ID in your system
+  "packingListType": "pallets",                            // Required,   (Type: String[pallets, boxes, products]), Type of the packing list
+  "comment": "some comment",                               // Optional,   (Type: String),          Comment for packing list
+  "date": "2023-05-08T22:03:38",                           // Required,   (Type: Date),            Date of the packing list
+  "number": "00000000125",                                 // Required,   (Type: String),          Document number in your system
+  "id": "567657685878",                                    // Required,   (Type: String, Integer), Document ID in your system
   "pallets": [
     {
-      "name": "name 1",                                  // Required,   (Type: String),          Pallet name
-      "trackingNumber": "tracking number 1",             // Optional,   (Type: String),          Pallet tracking number
-      "quantity": 1,                                     // Required,   (Type: Integer),         Pallet quantity
-      "length": 120,                                     // Optional,   (Type: Float),           Pallet length in cm
-      "height": 100,                                     // Optional,   (Type: Float),           Pallet height in cm
-      "width": 80,                                       // Optional,   (Type: Float),           Pallet width in cm
-      "volume": 0.96,                                    // Optional,   (Type: Float),           Pallet volume in m3
-      "weight": 500,                                     // Optional,   (Type: Float),           Pallet weight in kg
-      "comment": "Pallet comment",                       // Optional,   (Type: String),          Some comment to this pallet 
+      "name": "name 1",                                    // Required,   (Type: String),          Pallet name
+      "trackingNumber": "tracking number 1",               // Optional,   (Type: String),          Pallet tracking number
+      "quantity": 1,                                       // Required,   (Type: Integer),         Pallet quantity
+      "length": 120,                                       // Optional,   (Type: Float),           Pallet length in cm
+      "height": 100,                                       // Optional,   (Type: Float),           Pallet height in cm
+      "width": 80,                                         // Optional,   (Type: Float),           Pallet width in cm
+      "volume": 0.96,                                      // Optional,   (Type: Float),           Pallet volume in m3
+      "weight": 500,                                       // Optional,   (Type: Float),           Pallet weight in kg
+      "comment": "Pallet comment",                         // Optional,   (Type: String),          Some comment to this pallet 
       "boxes": [
         {
-          "name": "name 1",                              // Required,   (Type: String),          Box name
-          "trackingNumber": "tracking number 1",         // Optional,   (Type: String),          Box tracking number
-          "quantity": 4,                                 // Required,   (Type: Integer),         Box quantity
-          "length": 50,                                  // Optional,   (Type: Float),           Box length in cm
-          "height": 20,                                  // Optional,   (Type: Float),           Box height in cm
-          "width": 100,                                  // Optional,   (Type: Float),           Box width in cm
-          "volume": 0.04,                                // Optional,   (Type: Float),           Box volume in cm
-          "weight": 500,                                 // Optional,   (Type: Float),           Box weight in kg
-          "type": "mixed",                               // Optional,   (Type: String),          Box type (for example, mixed or homogeneous)
-          "comment": "Box comment",                      // Optional,   (Type: String),          Some comment to this box 
+          "name": "name 1",                                // Required,   (Type: String),          Box name
+          "trackingNumber": "tracking number 1",           // Optional,   (Type: String),          Box tracking number
+          "quantity": 4,                                   // Required,   (Type: Integer),         Box quantity
+          "length": 50,                                    // Optional,   (Type: Float),           Box length in cm
+          "height": 20,                                    // Optional,   (Type: Float),           Box height in cm
+          "width": 100,                                    // Optional,   (Type: Float),           Box width in cm
+          "volume": 0.04,                                  // Optional,   (Type: Float),           Box volume in cm
+          "weight": 500,                                   // Optional,   (Type: Float),           Box weight in kg
+          "type": "mixed",                                 // Optional,   (Type: String),          Box type (for example, mixed or homogeneous)
+          "comment": "Box comment",                        // Optional,   (Type: String),          Some comment to this box 
           "products": [
             {
               "order": {
-                "id": 93327,                             // Order uuid in your system
-                "uuid": "55ee6cf2-1b04-4a98-82ea-cb737 ",// Uuid of the order in the WAPI system 
-                "wapiTrackingNumber": "WH************",  // Wapi tracking number of the order
-                "number": "DE4206",                      // Number of the order in your system 
-                "externalNumber": 4246185               // External order number from a marketplace or something like that
-                                                         // At least one of the above fields (order's identifier) is required
+                "id": 93327,                               // Order uuid in your system
+                "uuid": "55ee6cf2-1b04-4a98-82ea-cb737 ",  // Uuid of the order in the WAPI system 
+                "wapiTrackingNumber": "WH************",    // Wapi tracking number of the order
+                "number": "DE4206",                        // Number of the order in your system 
+                "externalNumber": 4246185                 // External order number from a marketplace or something like that
+                                                           // At least one of the above fields (order's identifier) is required
               },
-              "trackingNumber": "tracking number 1",     // Optional,   (Type: String),           Product tracking number
-              "quantity": 1,                             // Optional,   (Type: Integer),          Product quantity
-              "comment": "Product comment",              // Optional,   (Type: String),           Some comment to this product 
+              "trackingNumber": "tracking number 1",       // Optional,   (Type: String),           Product tracking number
+              "quantity": 1,                               // Optional,   (Type: Integer),          Product quantity
+              "comment": "Product comment",                // Optional,   (Type: String),           Some comment to this product 
               "product": {
-                "barcode": "barcode 1",                  // Optional,   (Type: String),           Barcode of the product 
-                "name": "name 1",                        // Optional,   (Type: String),           Name of the product 
-                "uuid": "80ea6ff0-a0b1-4e7a-8571-36b69b",// Optional,   (Type: String),           Uuid of the product in WAPI
-                "sku": "sku 1",                          // Optional,   (Type: String),           Product SKU code
-                "id": 117382                             // Optional,   (Type: String),           Product ID in your system
-                                                         // At least one of the above fields (product's identifier) is required
+                "barcode": "barcode 1",                    // Optional,   (Type: String),           Barcode of the product 
+                "name": "name 1",                          // Optional,   (Type: String),           Name of the product 
+                "uuid": "80ea6ff0-a0b1-4e7a-8571-36b69b",  // Optional,   (Type: String),           Uuid of the product in WAPI
+                "sku": "sku 1",                            // Optional,   (Type: String),           Product SKU code
+                "id": 117382                               // Optional,   (Type: String),           Product ID in your system
+                                                           // At least one of the above fields (product's identifier) is required
               }
             },
             {
@@ -760,7 +760,7 @@ token: <a guid, provided specially for you>
 {
   "success":true,
   "errorMessage":null,
-  "uuid":"681c502d-b3f8-4816-8ed1"                       // uuid of created packing list
+  "uuid":"681c502d-b3f8-4816-8ed1"                         // uuid of created packing list
 }
 ```
 
@@ -786,12 +786,12 @@ token: <a guid, provided specially for you>
 {
 "order":
   {  
-    "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95",         // Order uuid in your system
-    "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0",       // Uuid of the order in the WAPI system
-    "wapiTrackingNumber":"WH0000000024",                 // Wapi tracking number of the order
-    "number":"712838612",                                // Number of the order in your system
-    "externalNumber":"982782587RR"                       // External order number from a marketplace or something like that
-                                                         // At least one of the above fields (order's identifier) is required
+    "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95",           // Order uuid in your system
+    "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0",         // Uuid of the order in the WAPI system
+    "wapiTrackingNumber":"WH0000000024",                   // Wapi tracking number of the order
+    "number":"712838612",                                  // Number of the order in your system
+    "externalNumber":"982782587RR"                         // External order number from a marketplace or something like that
+                                                           // At least one of the above fields (order's identifier) is required
   }
 }
 ```
@@ -808,7 +808,7 @@ token: <a guid, provided specially for you>
 // a response when the label can't be recreated
 {
   "success":false,
-  "errorMessage":"Order has already been shipped"        // Can be string or array
+  "errorMessage":"Order has already been shipped"          // Can be string or array
 }
 ```
 
@@ -825,12 +825,12 @@ token: <a guid, provided specially for you>
 {
 "order":
   {  
-    "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95",         // Order uuid in your system
-    "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0",       // Uuid of the order in the WAPI system
-    "wapiTrackingNumber":"WH0000000024",                 // Wapi tracking number of the order
-    "number":"712838612",                                // Number of the order in your system
-    "externalNumber":"982782587RR"                       // External order number from a marketplace 
-                                                         // At least one of the above fields (order's identifier) is required
+    "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95",           // Order uuid in your system
+    "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0",         // Uuid of the order in the WAPI system
+    "wapiTrackingNumber":"WH0000000024",                   // Wapi tracking number of the order
+    "number":"712838612",                                  // Number of the order in your system
+    "externalNumber":"982782587RR"                         // External order number from a marketplace 
+                                                           // At least one of the above fields (order's identifier) is required
   }
 }
 ```
@@ -847,7 +847,7 @@ token: <a guid, provided specially for you>
 // a response when the order can't be reloaded
 {
   "success":false,
-  "errorMessage":"Order can't be reloaded"               // Can be string or array
+  "errorMessage":"Order can't be reloaded"                 // Can be string or array
 }
 ```
 
@@ -864,30 +864,30 @@ token: <a guid, provided specially for you>
 {
 "order":
   {  
-    "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95",         // Order uuid in your system
-    "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0",       // Uuid of the order in the WAPI system
-    "wapiTrackingNumber":"WH0000000024",                 // Wapi tracking number of the order 
-    "number":"712838612",                                // Number of the order in your system
-    "externalNumber":"982782587RR"                       // External order number from a marketplace 
-                                                         // At least one of the above fields (order's identifier) is required
+    "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95",           // Order uuid in your system
+    "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0",         // Uuid of the order in the WAPI system
+    "wapiTrackingNumber":"WH0000000024",                   // Wapi tracking number of the order 
+    "number":"712838612",                                  // Number of the order in your system
+    "externalNumber":"982782587RR"                         // External order number from a marketplace 
+                                                           // At least one of the above fields (order's identifier) is required
   },
-"comment": "",                                           // Optional, (Type: String), Comment to a courier
-"action": "",                                            // Required, (Type: Enum["Redelivery to the same address", "Delivery back to the sender", "Storage at courier agency", "Redelivery to another address"]), 
-"receiver":                                              // Required if action = "Redelivery to another address"
+"comment": "",                                             // Optional, (Type: String), Comment to a courier
+"action": "",                                              // Required, (Type: Enum["Redelivery to the same address", "Delivery back to the sender", "Storage at courier agency", "Redelivery to another address"]), 
+"receiver":                                                // Required if action = "Redelivery to another address"
   {  
-    "fullName":"John Lennon",                            // Required,  (Type: String), Full name of the customer
-    "phone":"123456789",                                 // Required,  (Type: String), Customer's phone number
-    "email":"test@test.com",                             // Optional,  (Type: String), Customer's email address
-    "address":"Via Francesco II di Borbone, 14",         // Required,  (Type: String), Street, building, apartment, etc
-    "city":"Arco, TN",                                   // Required,  (Type: String), Name of the city. For Italy a province must be specified after the city name
-    "country":"IT",                                      // Required,  (Type: String), Code of a country in Alpha-2 code
-    "zipCode":"38062"                                    // Required,  (Type: String), Customer's zipcode
+    "fullName":"John Lennon",                              // Required,  (Type: String), Full name of the customer
+    "phone":"123456789",                                   // Required,  (Type: String), Customer's phone number
+    "email":"test@test.com",                               // Optional,  (Type: String), Customer's email address
+    "address":"Via Francesco II di Borbone, 14",           // Required,  (Type: String), Street, building, apartment, etc
+    "city":"Arco, TN",                                     // Required,  (Type: String), Name of the city. For Italy a province must be specified after the city name
+    "country":"IT",                                        // Required,  (Type: String), Code of a country in Alpha-2 code
+    "zipCode":"38062"                                      // Required,  (Type: String), Customer's zipcode
   },
-"deliveryDate":                                          // Required if action = "Redelivery to the same address"
+"deliveryDate":                                            // Required if action = "Redelivery to the same address"
   {
-    "date": "",                                          // (Type: Date)
-    "hourFrom": "",                                      // (Type: Time)
-    "hourTo": ""                                         // (Type: Time)
+    "date": "",                                            // (Type: Date)
+    "hourFrom": "",                                        // (Type: Time)
+    "hourTo": ""                                           // (Type: Time)
   }
 }
 ```
@@ -904,7 +904,7 @@ token: <a guid, provided specially for you>
 // a response when the comment can't be sent
 {
   "success":false,
-  "errorMessage":"The comment can't be sent"             // Can be string or array
+  "errorMessage":"The comment can't be sent"               // Can be string or array
 }
 ```
 
@@ -932,9 +932,9 @@ token: <a guid, provided specially for you>
     "fullName": "Full name 1",
     "name": "Name 1",
     "status": "Approved",
-    "uuid": "143f6b97-8048-11ec-b4a7-000d3adb828d",      // Product Uuid in WAPI
+    "uuid": "143f6b97-8048-11ec-b4a7-000d3adb828d",        // Product Uuid in WAPI
     "sku": "SKU 1",                                      
-    "id": 1                                              // Product ID in your system
+    "id": 1                                                // Product ID in your system
   },
   {
     "fullName": "Full name 2",
@@ -952,6 +952,6 @@ token: <a guid, provided specially for you>
 // a response when the product list can't be downloaded 
 {
   "success":false,
-  "errorMessage":"There is no registered products"       // Can be string or array
+  "errorMessage":"There is no registered products"         // Can be string or array
 }
 ```
