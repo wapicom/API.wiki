@@ -542,11 +542,11 @@ token: <a guid, provided specially for you>
             {
               "order": 
                 {
-                "id": 93327,                               // Order uuid in your system
-                "uuid": "55ee6cf2-1b04-4a98-82ea-cb737 ",  // Uuid of the order in the WAPI system 
-                "wapiTrackingNumber": "WH************",    // Wapi tracking number of the order
-                "number": "DE4206",                        // Number of the order in your system 
-                "externalNumber": 4246185                  // External order number from a marketplace or something like that
+                  "id": 93327,                               // Order uuid in your system
+                  "uuid": "55ee6cf2-1b04-4a98-82ea-cb737 ",  // Uuid of the order in the WAPI system 
+                  "wapiTrackingNumber": "WH************",    // Wapi tracking number of the order
+                  "number": "DE4206",                        // Number of the order in your system 
+                  "externalNumber": 4246185                  // External order number from a marketplace or something like that
                                                            // At least one of the above fields (order's identifier) is required
                 },
                 "trackingNumber": "tracking number 1",       // Optional,   (Type: String),           Product tracking number
