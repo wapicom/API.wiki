@@ -942,25 +942,25 @@ token: <a guid, provided specially for you>
 ```js
 // a successful response 
 {
-"success": true,
-"errorMessage": null,
-"products": [
-  {
-    "fullName": "Full name 1",
-    "name": "Name 1",
-    "status": "Approved",
-    "uuid": "143f6b97-8048-11ec-b4a7-000d3adb828d",        // Product Uuid in WAPI
-    "sku": "SKU 1",                                      
-    "id": 1                                                // Product ID in your system
-  },
-  {
-    "fullName": "Full name 2",
-    "name": "Name 1",
-    "status": "Draft",
-    "uuid": "143f6ca8-8048-11ec-b4a7-000d3adb8289",
-    "sku": "SKU 2",
-    "id": 2
-  }
+  "success": true,
+  "errorMessage": null,
+  "products": [
+    {
+      "fullName": "Full name 1",
+      "name": "Name 1",
+      "status": "Approved",
+      "uuid": "143f6b97-8048-11ec-b4a7-000d3adb828d",        // Product Uuid in WAPI
+      "sku": "SKU 1",                                      
+      "id": 1                                                // Product ID in your system
+    },
+    {
+      "fullName": "Full name 2",
+      "name": "Name 1",
+      "status": "Draft",
+      "uuid": "143f6ca8-8048-11ec-b4a7-000d3adb8289",
+      "sku": "SKU 2",
+      "id": 2
+    }
   ]
 }
 ```
@@ -970,5 +970,133 @@ token: <a guid, provided specially for you>
 {
   "success":false,
   "errorMessage":"There is no registered products"         // Can be string or array
+}
+```
+
+## How to create or update product in WAPI
+>`POST /CreateProducts`
+ 
+
+**Headers:**
+```text
+content-type: application/json
+token: <a guid, provided specially for you>
+```
+**Body:**
+```js
+[
+  {
+    "id":"336445",                                             // Required, (Type:String, Integer), ID of the product in your system
+    "description":"some text",                                 // Required, (Type:String), Description of the product
+    "fullDescription":"some text",                             // Required, (Type:String), Full description of the product
+    "sku":"DERM-62",                                           // Required, (Type:String), Product SKU
+    "skuAdditional":"Face care cream",                         // Optional, (Type:String), Additional product SKU
+    "skuExternal":"DERM-62 krem do twarzy",                    // Optional, (Type:String), Additional product SKU, for example, from marketplace
+    "typeOfStorageShelf":"shelf",                              // Required, (Type:Enum ["pallet", "shelf"] - By default: shelf???), Storage type
+    "packingBox":"Bubble wrap"                                 // Optional, (Type:Enum ["Bubble wrap", "Carton boxes", "Plastic bag", "Other"] - By default: null), Packaging of the product itself - how it looks now.
+    "extraPackingMaterial":"Carton box",                       // Optional, (Type:Enum ["Bubble envelope", "Carton box", "Other"] - By default: null), Wishes on packaging, if any. WAPI standard packaging is something simple and cheap, for example, a postal package. If you need to "strengthen" the packaging in some way or choose a package of a specific size or material, you should select it here. If a desired option isn't in the list, please choose "Other" and contact your manager.
+    "whoProvideExtraPacking":"WAPI"                            // Optional, (Type:Enum ["WAPI", "client"] - By default: WAPI???), According to         "extraPackingMaterial" field who will provide extra packing
+    "expiringTerm":"some text",                                // Optional, (Type:String),     Expiration date of the product
+    "specialTemperatureControl":"-5 +12",                      // Optional, (Type:String - By default: null), Temperature conditions
+    "liquid":true,                                             // Required, (Type:Boolean - By default: false), If the product is liquid
+    "fragile":true,                                            // Required, (Type:Boolean - By default: false), If the product is fragile 
+    "glass":true,                                              // Required, (Type:Boolean - By default: false), If the product is glass 
+    "fireproof":true,                                          // Optional, (Type:Boolean - By default: false), If the product is fireproof 
+    "hazmat":true,                                             // Required, (Type:Boolean - By default: false), If the product is hazmat
+    "specialDeliveryOrStorageRequirements":"no",               // Optional, (Type:String - By default: null), Special delivery or storage requests in free form
+    "purchaseValue":100,                                       // Optional, (Type:Float), Product price
+    "insurance":true,                                          // Optional, (Type:Boolean - By default: false), If the product has insurance
+    "countryOfOrigin":"IT",                                    // Required, (Type: String),   Code of a country in Alpha-2 code
+    "hsCode":"5678899",                                        // Required, (Type:Integer), Short for Harmonized Commodity Description and Coding System. Required for customs invoices.
+    "comment":"some text",                                     // Optional, (Type:String),     Some comment
+    "pictures": [                                                // Optional, (Type:???), Picture of the product
+      {
+        "pictureName":"Image_1",
+        "bynaryDataOfImage":"bynaryDataOfImage",
+        "url":"url"
+      },
+      {
+        "pictureName":"Image_2",
+        "bynaryDataOfImage":"bynaryDataOfImage",
+        "url":"url"
+      },
+    ],
+    "barcodes":
+      [
+        "2553464",
+        "86779"
+      ],
+    "aliases":
+      [
+        "2553464",
+        "86779"
+      ],
+    "unitOfMeasure":
+      {
+        "description":"",                                      // Optional, (Type: String), Kg/M/pcs
+        "coefficient":"",                                      // Optional, (Type: Float - By default 1)
+        "imperialMeasureSystem":"",                            // Required, (Type: Boolean), If the measure system is imperial
+        "length":"",                                       // Required, (Type: Float), Length of the product
+        "width":"",                                        // Required, (Type: Float), Width of the product
+        "height":"",                                       // Required, (Type: Float), Height of the product
+        "volume":"",                                           // Required, (Type: Float)
+        "volumeOfStorage":"",                                  // Required, (Type: Float)
+        "volumeWeight":"",                                     // Required, (Type: Float)
+        "VolumeWithPacking":"",                                // Required, (Type: Float)
+        "weightGross":"",                                      // Required, (Type: Float)
+        "weightNet":""                                // Required, (Type: Float)
+      },
+    "boxUnitOfMeasure":
+      {
+        "description":"",                                      // Optional, (Type: String), ???
+        "coefficient":"",                                      // Optional, (Type: Float), ???
+        "imperialMeasureSystem":"",                            // Required, (Type: Integer), ???
+        "length":"",                                       // Required, (Type: Float), Length of the product
+        "width":"",                                        // Required, (Type: Float), Width of the product
+        "height":"",                                       // Required, (Type: Float), Height of the product
+        "volume":"",                                           // Required, (Type: Float), Volume of the product
+        "volumeOfStorage":"",                                  // Required, (Type: Integer), ???
+        "volumeWeight":"",                                     // Required, (Type: Integer), Volume weight of the product
+        "VolumeWithPacking":"",                                // Required, (Type: Integer), Volume of the product with packing
+        "weightGross":"",                                      // Required, (Type: Integer), Weight gross
+        "weightNet":""                                         // Required, (Type: Integer), Weight net
+      },
+  },
+  {
+    ...,
+    ...,
+    ...
+  }
+]
+```
+**Response:**
+```js
+// a successful response 
+{
+  "products": [
+    {
+      "success": true,
+      "errorMessage": null,
+      "action": "Updated",  // Can be "created", "updated" or "cancelled"
+      "uuid": "c977930d-f307-11ed-af77-04421a1aac94",
+      "product":   
+        {
+          // JSON data of your product
+        }
+  }
+  ],
+  "errorMessage": null,
+  "success": true
+}
+```
+
+```js
+// unsuccessful response
+{
+  "success":false,
+  "errorMessage":"Incorrect data"         // Can be string or array
+  "products": 
+    [
+    ]
 }
 ```
