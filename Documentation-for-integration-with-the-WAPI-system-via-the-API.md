@@ -226,7 +226,7 @@ After that WAPI checks stock levels and validates your order and then sends wapi
 }
 ```
 
-You need to send us a response (successfull or not) like:
+You need to send us a response (successful or not) like:
 ```js
 {
   "success":true,
