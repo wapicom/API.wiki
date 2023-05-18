@@ -212,7 +212,6 @@ After that WAPI checks stock levels and validates your order and then sends wapi
 }
 ```
 
-
 ```js
 // 2nd example of a webhook if the order wasn't created in Wapi
 {
@@ -224,6 +223,20 @@ After that WAPI checks stock levels and validates your order and then sends wapi
     },
   "status":"Error",
   "errorMessage":"In requested country COD is not supported"// Can be string or array
+}
+```
+
+You need to send us a response (successfull or not) like:
+```js
+{
+  "success":true,
+  "errorMessage":""
+}
+```
+```js
+{
+  "success":false,
+  "errorMessage":"Not found order"
 }
 ```
 
