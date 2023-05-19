@@ -424,13 +424,17 @@ token: <a guid, provided specially for you>
         [        
           {
             "status": "InTransit",                         // Current status for a tracking number
-            "statusDate": "2023-01-04T23:41:00",           // Last update date 
-            "additionalInfo": "[04.05.2022 20:43:00] Status: 'InTransit'; Comments: 'Disponibile per il ritiro presso il Centro Operativo SDA'",        
+            "troubleStatus": true,                         // If current status is a trouble status
+            "troubleStatusType": "isAbsent",               // Type of trouble status
+            "statusDate": "2023-04-20T23:41:00",           // Last update date 
+            "additionalInfo": "[20.04.2022 20:43:00] Status: 'InTransit'; Comments: 'DESTINATARIO ASSENTE -CONTATTA CALL CENTER'",        
             "courierTrackingNumber": "383148H047484",
             "courierTrackingSiteLink": "[https://www.sda.it/wps/portal/Servizi_online/dettaglio-spedizione?locale=it&tracing.letteraVettura=383148H047484"](https://www.sda.it/wps/portal/Servizi_online/dettaglio-spedizione?locale=it&tracing.letteraVettura=383148H047484%22)
           },    
           {
             "status": "InTransit", 
+            "troubleStatus": false,                        // If current status is a trouble status
+            "troubleStatusType": "",                       // Type of trouble status
             "statusDate": "2023-01-04T23:41:00", 
             "additionalInfo": "[04.05.2022 20:43:00] Status: 'InTransit'; Comments: 'Disponibile per il ritiro presso il Centro Operativo SDA'",        
             "courierTrackingNumber": "383148H047485",
@@ -443,45 +447,59 @@ token: <a guid, provided specially for you>
         [
           {
             "status": "Pending",
+            "troubleStatus": false,           
+            "troubleStatusType": "",  
             "trackingNumber": "",
             "statusDate": "2023-04-18T07:10:52",
             "additionalInfo": ""
           },
           {
             "status": "Assigned to partner",
+            "troubleStatus": false,           
+            "troubleStatusType": "",    
             "trackingNumber": "",
             "statusDate": "2023-04-18T08:00:52",
             "additionalInfo": "[18.04.2023 08:00:49] Status: 'AssignedToPartner'"
           },
           {
             "status": "In transit",
+            "troubleStatus": false,           
+            "troubleStatusType": "", 
             "trackingNumber": "383148H047484",
             "statusDate": "2023-04-19T18:51:06",
             "additionalInfo": "[19.04.2023 18:51:00] Status: 'InTransit'; Comments: 'EN RUTA A LOCALIDAD DE DESTINO. Su envío está en uno de nuestro vehículos siendo transportado a la localidad de destino. Lo recibirá en la fecha de entrega prevista.'; Location: 'VALENCIA'"
           },
           {
             "status": "In transit",
+            "troubleStatus": false,           
+            "troubleStatusType": "", 
             "trackingNumber": "383148H047485",
             "statusDate": "2023-04-19T18:51:06",
             "additionalInfo": "[19.04.2023 18:51:00] Status: 'InTransit'; Comments: 'EN RUTA A LOCALIDAD DE DESTINO. Su envío está en uno de nuestro vehículos siendo transportado a la localidad de destino. Lo recibirá en la fecha de entrega prevista.'; Location: 'VALENCIA'"
           },
           {
             "status": "In transit",
+            "troubleStatus": false,           
+            "troubleStatusType": "", 
             "trackingNumber": "383148H047484",
             "statusDate": "2023-04-19T18:51:07",
             "additionalInfo": "[19.04.2023 18:51:00] Status: 'InTransit'; Comments: 'ADMITIDO'; Location: 'VALENCIA'"
           },
           {
             "status": "In transit",
+            "troubleStatus": false,           
+            "troubleStatusType": "", 
             "trackingNumber": "383148H047485",
             "statusDate": "2023-04-19T18:51:07",
             "additionalInfo": "[20.04.2023 18:51:00] Status: 'InTransit'; Comments: 'ADMITIDO'; Location: 'VALENCIA'"
           },
           {
             "status": "In transit",
+            "troubleStatus": true,           
+            "troubleStatusType": "isAbsent", 
             "trackingNumber": "383148H047484",
             "statusDate": "2023-04-20T08:45:07",
-            "additionalInfo": "[20.04.2023 08:45:00] Status: 'InTransit'; Comments: 'EN REPARTO. Su envío se encuentra en reparto. Lo recibirá en la fecha de entrega prevista.'; Location: 'LEIRIA'"
+            "additionalInfo": "[20.04.2023 08:45:00] Status: 'InTransit'; Comments: 'DESTINATARIO ASSENTE -CONTATTA CALL CENTER'; Location: 'LEIRIA'"
           },
           {
             "status": "Returned to sender",
