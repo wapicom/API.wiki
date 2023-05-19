@@ -419,6 +419,7 @@ token: <a guid, provided specially for you>
       "errorMessage": null,
       "courierName": "SDA",
       "status":"InTransit",                                // Current status of the order
+      "troubleStatus": "isAbsent",                         // If current status is a trouble status and its type
       "courierSite": "https://www.sda.it",
       "trackingNumbers":
         [        
@@ -433,7 +434,6 @@ token: <a guid, provided specially for you>
           {
             "status": "InTransit", 
             "troubleStatus": false,                        // If current status is a trouble status
-            "troubleStatusType": "",                       // Type of trouble status
             "statusDate": "2023-01-04T23:41:00", 
             "additionalInfo": "[04.05.2022 20:43:00] Status: 'InTransit'; Comments: 'Disponibile per il ritiro presso il Centro Operativo SDA'",        
             "courierTrackingNumber": "383148H047485",
@@ -492,12 +492,6 @@ token: <a guid, provided specially for you>
             "trackingNumber": "383148H047484",
             "statusDate": "2023-04-20T08:45:07",
             "additionalInfo": "[20.04.2023 08:45:00] Status: 'InTransit'; Comments: 'DESTINATARIO ASSENTE -CONTATTA CALL CENTER'; Location: 'LEIRIA'"
-          },
-          {
-            "status": "Returned to sender",
-            "trackingNumber": "383148H047484",
-            "statusDate": "2023-04-21T17:03:10",
-            "additionalInfo": "[21.04.2023 17:03:00] Status: 'ReturnedToSender'; Comments: 'DEVUELTO. Su envío no ha podido ser entregado al no haberse hecho efectivo el importe solicitado.'; Location: 'LEIRIA'"
           }
         ]
     },
