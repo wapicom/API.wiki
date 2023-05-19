@@ -368,6 +368,8 @@ token: <a guid, provided specially for you>
 ## How to request status information
 >`GET /GetStatusHistory`
 
+Wapi can send you a webhook when the order contains a trouble status. 
+
 **Headers:**
 ```text
 content-type: application/json
