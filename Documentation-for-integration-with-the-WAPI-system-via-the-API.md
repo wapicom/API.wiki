@@ -431,8 +431,8 @@ token: <a guid, provided specially for you>
             "statusDate": "2023-04-20T23:41:00",           // Last update date 
             "additionalInfo": "[20.04.2022 20:43:00] Status: 'InTransit'; Comments: 'DESTINATARIO ASSENTE -CONTATTA CALL CENTER'",        
             "courierTrackingNumber": "383148H047484",      // First registered tracking number
-            "courierTrackingSiteLink": "[https://www.sda.it/wps/portal/Servizi_online/dettaglio-spedizione?locale=it&tracing.letteraVettura=383148H047484"](https://www.sda.it/wps/portal/Servizi_online/dettaglio-spedizione?locale=it&tracing.letteraVettura=383148H047484%22),
             "currentTrackingNumber": "383148H047485",      // Can be empty. If the first tracking number has changed, here will be a current tracking number
+            "courierTrackingSiteLink": "[https://www.sda.it/wps/portal/Servizi_online/dettaglio-spedizione?locale=it&tracing.letteraVettura=383148H047484"](https://www.sda.it/wps/portal/Servizi_online/dettaglio-spedizione?locale=it&tracing.letteraVettura=383148H047484%22)
           },    
           {
             "status": "InTransit", 
@@ -440,8 +440,8 @@ token: <a guid, provided specially for you>
             "statusDate": "2023-01-04T23:41:00", 
             "additionalInfo": "[04.05.2022 20:43:00] Status: 'InTransit'; Comments: 'Disponibile per il ritiro presso il Centro Operativo SDA'",        
             "courierTrackingNumber": "383148H047485",
-            "courierTrackingSiteLink": "[https://www.sda.it/wps/portal/Servizi_online/dettaglio-spedizione?locale=it&tracing.letteraVettura=383148H047485"](https://www.sda.it/wps/portal/Servizi_online/dettaglio-spedizione?locale=it&tracing.letteraVettura=383148H047485%22),
-            "currentTrackingNumber": "" 
+            "currentTrackingNumber": "",
+            "courierTrackingSiteLink": "[https://www.sda.it/wps/portal/Servizi_online/dettaglio-spedizione?locale=it&tracing.letteraVettura=383148H047485"](https://www.sda.it/wps/portal/Servizi_online/dettaglio-spedizione?locale=it&tracing.letteraVettura=383148H047485%22)
           }    
         ],
 
