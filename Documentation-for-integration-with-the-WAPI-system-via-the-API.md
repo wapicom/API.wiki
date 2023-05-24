@@ -53,11 +53,12 @@ token: <a guid, provided specially for you>
     {
       "product":
         {
-           "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95",    // Required,  (Type: String, Integer),             Product's uuid in your system
+           "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95",    // Optional,  (Type: String, Integer),             Product's uuid in your system
            "uuid":"4d6991de-87e8-42e9-bfc9-992be1cc7e95",  // Optional,  (Type: String),                      Product's uuid in the WAPI system
-           "name":"Demo Product-1",                        // Required,  (Type: String),                      Name of the product
-           "sku":"AA19-55",                                // Required,  (Type: String),                      SKU or alias of the product
+           "name":"Demo Product-1",                        // Optional,  (Type: String),                      Name of the product
+           "sku":"AA19-55",                                // Optional,  (Type: String),                      SKU or alias of the product
            "barcode":"123766912311"                        // Optional,  (Type: String),                      Barcode of the product
+                                                           // At least one of the above fields (product's identifier) is required
         },
       "quantity":2,                                        // Required,  (Type: Float),                       How many items of this product should be sent
       "price":10.00,                                       // Required,  (Type: Float),                       The price of this product line. Fur Hungary orders this field must be a multiple of 5. Can be 0 (for example, if the product is free shipping)
