@@ -24,7 +24,7 @@ Link to the production user interface: https://my.wapi.com/ (please ask your man
 
   
 ## Order statuses in WAPI  
-Pending (when the order was just created in the system)  
+  Pending (when the order was just created in the system)  
 Assigned to partner (when the order was transferred to the warehouse system)  
 Dispatched (when the courier picked up the parcel)  
 In transit (when the parcel is on the way to the customer)  
