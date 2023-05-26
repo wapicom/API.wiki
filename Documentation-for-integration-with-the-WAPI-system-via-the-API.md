@@ -23,19 +23,19 @@ The endpoint is protected by the authentication token. The personalized token mu
 Link to the production user interface: https://my.wapi.com/ (please ask your manager for an access).
 
   
-Order statuses in WAPI:  
-Pending  
-Assigned to partner  
-Dispatched  
-In transit  
-Delivered  
-Returning  
-Returned to sender  
-Error  
-Out of stock  
-Cancelled  
-Damaged  
-Lost 
+## Order statuses in WAPI  
+Pending (when the order was just created in the system)  
+Assigned to partner (when the order was transferred to the warehouse system)  
+Dispatched (when the courier picked up the parcel)  
+In transit (when the parcel is on the way to the customer)  
+Delivered (when the buyer received the parcel)  
+Returning (when the parcel is on the way to the warehouse)  
+Returned to sender (when the parcel is returned to the warehouse)  
+Error (when an order cannot be transferred to the warehouse system due to errors in the order or due to a technical error)  
+Out of stock (when the order is transferred to the warehouse, but it could not be collected due to the lack of goods)  
+Cancelled (when the order is canceled) 
+Damaged (when the package is damaged)  
+Lost (when the package is lost) 
 
 
 ## How to send order to WAPI
