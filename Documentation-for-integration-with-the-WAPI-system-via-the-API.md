@@ -240,8 +240,8 @@ You need to send us a response (successful or not) like:
   "errorMessage":"Not found order"
 }
 ```
-
-Possible statuses of the order in WAPI:  
+  
+Order statuses in WAPI:  
 
 Pending  
 Assigned to partner  
