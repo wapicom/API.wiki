@@ -440,6 +440,7 @@ token: <a guid, provided specially for you>
       "troubleStatus": "isAbsent",                         // If current status is a trouble status and its type
       "courierSite": "https://www.sda.it",                 // Site of the courier service where the parcel was registered
       "trackingNumbers":                                   // If the order is multi-parcel, there will be several tracking numbers
+// In this example we use a multi-parcel case - when one order has two or more tracking numbers. If you have single-parcel order (only one tracking number), there will be one element of an array
         [        
           {
             "status": "InTransit",                         // Current status for a tracking number
@@ -447,12 +448,12 @@ token: <a guid, provided specially for you>
             "statusDate": "2023-04-20T23:41:00",           // Last update date 
             "additionalInfo": "[20.04.2022 20:43:00] Status: 'InTransit'; Comments: 'DESTINATARIO ASSENTE -CONTATTA CALL CENTER'",        
             "courierTrackingNumber": "383148H047484",      // First registered tracking number
-            "currentTrackingNumber": "383148H047485",      // Can be empty. If the first tracking number has changed, here will be a current tracking number
-            "courierTrackingSiteLink": "[https://www.sda.it/wps/portal/Servizi_online/dettaglio-spedizione?locale=it&tracing.letteraVettura=383148H047484"](https://www.sda.it/wps/portal/Servizi_online/dettaglio-spedizione?locale=it&tracing.letteraVettura=383148H047484%22)
+            "currentTrackingNumber": "0000025007612M",      // Can be empty. If the first tracking number has changed, here will be a current tracking number
+            "courierTrackingSiteLink": "[https://www.sda.it/wps/portal/Servizi_online/dettaglio-spedizione?locale=it&tracing.letteraVettura=0000025007612M"](https://www.sda.it/wps/portal/Servizi_online/dettaglio-spedizione?locale=it&tracing.letteraVettura=0000025007612M%22)
           },    
           {
             "status": "InTransit", 
-            "troubleStatus": false,                        // If current status is a trouble status
+            "troubleStatus": false,                         // If current status is a trouble status
             "statusDate": "2023-01-04T23:41:00", 
             "additionalInfo": "[04.05.2022 20:43:00] Status: 'InTransit'; Comments: 'Disponibile per il ritiro presso il Centro Operativo SDA'",        
             "courierTrackingNumber": "383148H047485",
@@ -488,7 +489,7 @@ token: <a guid, provided specially for you>
           {
             "status": "In transit",
             "troubleStatus": "",            
-            "trackingNumber": "383148H047485",
+            "trackingNumber": "383148H047484",
             "statusDate": "2023-04-19T18:51:06",
             "additionalInfo": "[19.04.2023 18:51:00] Status: 'InTransit'; Comments: 'EN RUTA A LOCALIDAD DE DESTINO. Su envío está en uno de nuestro vehículos siendo transportado a la localidad de destino. Lo recibirá en la fecha de entrega prevista.'; Location: 'VALENCIA'"
           },
