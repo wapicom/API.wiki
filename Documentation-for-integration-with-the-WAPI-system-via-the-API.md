@@ -22,6 +22,22 @@ The endpoint is protected by the authentication token. The personalized token mu
 
 Link to the production user interface: https://my.wapi.com/ (please ask your manager for an access).
 
+  
+Order statuses in WAPI:  
+
+Pending  
+Assigned to partner  
+Dispatched  
+In transit  
+Delivered  
+Returning  
+Returned to sender  
+Error  
+Out of stock  
+Cancelled  
+Damaged  
+Lost 
+
 
 ## How to send order to WAPI
 >`POST /CreateOrder`
@@ -239,22 +255,7 @@ You need to send us a response (successful or not) like:
   "success":false,
   "errorMessage":"Not found order"
 }
-```
-  
-Order statuses in WAPI:  
-
-Pending  
-Assigned to partner  
-Dispatched  
-In transit  
-Delivered  
-Returning  
-Returned to sender  
-Error  
-Out of stock  
-Cancelled  
-Damaged  
-Lost  
+``` 
 
 ## How to cancel an order
 >`POST /CancelOrder`
