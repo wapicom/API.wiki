@@ -242,7 +242,7 @@ You need to send us a response (successful or not) like:
 ```
 
 Possible statuses of the order in WAPI:
-```js
+
 Pending
 Assigned to partner
 Dispatched
@@ -255,7 +255,6 @@ Out of stock
 Cancelled
 Damaged
 Lost
-```
 
 ## How to cancel an order
 >`POST /CancelOrder`
