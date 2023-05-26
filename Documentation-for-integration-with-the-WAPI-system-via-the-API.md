@@ -241,20 +241,20 @@ You need to send us a response (successful or not) like:
 }
 ```
 
-Possible statuses of the order in WAPI:
+Possible statuses of the order in WAPI:  
 
-Pending
-Assigned to partner
-Dispatched
-In transit
-Delivered
-Returning
-Returned to sender
-Error
-Out of stock
-Cancelled
-Damaged
-Lost
+Pending  
+Assigned to partner  
+Dispatched  
+In transit  
+Delivered  
+Returning  
+Returned to sender  
+Error  
+Out of stock  
+Cancelled  
+Damaged  
+Lost  
 
 ## How to cancel an order
 >`POST /CancelOrder`
