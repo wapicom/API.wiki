@@ -439,7 +439,7 @@ token: <a guid, provided specially for you>
       "status":"InTransit",                                // Current status of the order
       "troubleStatus": "isAbsent",                         // If current status is a trouble status and its type
       "courierSite": "https://www.sda.it",                 // Site of the courier service where the parcel was registered
-      "trackingNumbers":
+      "trackingNumbers":                                   // If the order is multi-parcel, there will be several tracking numbers
         [        
           {
             "status": "InTransit",                         // Current status for a tracking number
