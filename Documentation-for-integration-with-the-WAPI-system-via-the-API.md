@@ -435,10 +435,10 @@ token: <a guid, provided specially for you>
         },
       "success":true,
       "errorMessage": null,
-      "courierName": "SDA",
+      "courierName": "SDA",                                // Name of the courier service where the parcel was registered
       "status":"InTransit",                                // Current status of the order
       "troubleStatus": "isAbsent",                         // If current status is a trouble status and its type
-      "courierSite": "https://www.sda.it",
+      "courierSite": "https://www.sda.it",                 // Site of the courier service where the parcel was registered
       "trackingNumbers":
         [        
           {
