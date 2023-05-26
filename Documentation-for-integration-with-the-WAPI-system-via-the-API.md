@@ -24,7 +24,6 @@ Link to the production user interface: https://my.wapi.com/ (please ask your man
 
   
 Order statuses in WAPI:  
-
 Pending  
 Assigned to partner  
 Dispatched  
