@@ -1034,19 +1034,19 @@ token: <a guid, provided specially for you>
     "packingBox":"Bubble wrap"                                 // Optional, (Type:Enum ["Bubble wrap", "Carton boxes", "Plastic bag", "Other"] - By default: null), Packaging of the product itself - how it looks now.
     "extraPackingMaterial":"Carton box",                       // Optional, (Type:Enum ["Bubble envelope", "Carton box", "Other"] - By default: null), Wishes on packaging, if any. WAPI standard packaging is something simple and cheap, for example, a postal package. If you need to "strengthen" the packaging in some way or choose a package of a specific size or material, you should select it here. If a desired option isn't in the list, please choose "Other" and contact your manager.
     "whoProvideExtraPacking":"WAPI"                            // Optional, (Type:Enum ["WAPI", "client"] - By default: "WAPI"), According to         "extraPackingMaterial" field who will provide extra packing. Required if "extraPackingMaterial" field is specified.
-    "expiringTerm":"some text",                                // Optional, (Type:String),                     Expiration date of the product
+    "expiringTerm":"some text",                                // Optional, (Type:String),                    Expiration date of the product
     "specialTemperatureControl":"-5 +12",                      // Optional, (Type:String - By default: null), Temperature conditions
-    "liquid":true,                                             // Required, (Type:Boolean),                    If the product is liquid
-    "fragile":true,                                            // Required, (Type:Boolean),                    If the product is fragile 
-    "glass":true,                                              // Required, (Type:Boolean),                    If the product is glass 
-    "hazmat":true,                                             // Required, (Type:Boolean),                    If the product is hazmat
+    "liquid":true,                                             // Required, (Type:Boolean),                   If the product is liquid
+    "fragile":true,                                            // Required, (Type:Boolean),                   If the product is fragile 
+    "glass":true,                                              // Required, (Type:Boolean),                   If the product is glass 
+    "hazmat":true,                                             // Required, (Type:Boolean),                   If the product is hazmat
     "specialDeliveryOrStorageRequirements":"no",               // Optional, (Type:String - By default: null), Special delivery or storage requests in free form
-    "purchaseValue":100,                                       // Optional, (Type:Float),                      Product price
+    "purchaseValue":100,                                       // Optional, (Type:Float),                     Product price
     "insurance":true,                                          // Optional, (Type:Boolean - By default: false), If the product has insurance
-    "countryOfOrigin":"IT",                                    // Required, (Type: String),                    Code of a country in Alpha-2 code
-    "hsCode":"5678899",                                        // Required, (Type:Integer),                    Short for Harmonized Commodity Description and Coding System. Required for customs invoices.
-    "comment":"some text",                                     // Optional, (Type:String),                     Some comment
-    "pictures": [                                              // Optional,                                    Picture of the product
+    "countryOfOrigin":"IT",                                    // Required, (Type: String),                   Code of a country in Alpha-2 code
+    "hsCode":"5678899",                                        // Required, (Type:Integer),                   Short for Harmonized Commodity Description and Coding System. Required for customs invoices.
+    "comment":"some text",                                     // Optional, (Type:String),                    Some comment
+    "pictures": [                                              // Optional,                                   Picture of the product
       {
         "pictureName":"Image_1",
         "bynaryDataOfImage":"bynaryDataOfImage",
