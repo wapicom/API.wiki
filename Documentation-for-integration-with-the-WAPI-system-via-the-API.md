@@ -1029,6 +1029,7 @@ token: <a guid, provided specially for you>
     "sku":"DERM-62",                                           // Required, (Type:String),                   Product SKU
     "skuAdditional":"Face care cream",                         // Optional, (Type:String),                   Additional product SKU
     "skuExternal":"DERM-62 krem do twarzy",                    // Optional, (Type:String),                   Additional product SKU, for example, from marketplace
+    "additionalService":true,                                   // Optional, (Type:Boolean - By default:false),If the product is an additional service
     "typeOfStorageShelf":"shelf",                              // Required, (Type:Enum ["pallet", "shelf"]), Storage type
     "packingBox":"Bubble wrap"                                 // Optional, (Type:Enum ["Bubble wrap", "Carton boxes", "Plastic bag", "Other"] - By default: null), Packaging of the product itself - how it looks now.
     "extraPackingMaterial":"Carton box",                       // Optional, (Type:Enum ["Bubble envelope", "Carton box", "Other"] - By default: null), Wishes on packaging, if any. WAPI standard packaging is something simple and cheap, for example, a postal package. If you need to "strengthen" the packaging in some way or choose a package of a specific size or material, you should select it here. If a desired option isn't in the list, please choose "Other" and contact your manager.
