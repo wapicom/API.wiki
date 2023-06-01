@@ -907,10 +907,13 @@ token: <a guid, provided specially for you>
 ## How to send a comment to courier
 >`POST /SendCommentToCourierService
 
+Currently this option is available in Italy (please ask your manager).
+
 **Headers:**
 ```text
 content-type: application/json
 token: <a guid, provided specially for you>
+
 ```
 **Body:**
 ```js
