@@ -446,13 +446,13 @@ token: <a guid, provided specially for you>
             "troubleStatus": "isAbsent",                   // If current status is a trouble status and its type
             "statusDate": "2023-04-20T23:41:00",           // Last update date 
             "additionalInfo": "[20.04.2022 20:43:00] Status: 'InTransit'; Comments: 'DESTINATARIO ASSENTE -CONTATTA CALL CENTER'",        
-            "trackingNumber": "383148H047484",      // First registered tracking number
+            "trackingNumber": "383148H047484",             // First registered tracking number
             "currentTrackingNumber": "0000025007612M",     // Can be empty. If the first tracking number has changed, here will be a current tracking number
             "trackingLink": "[https://www.sda.it/wps/portal/Servizi_online/dettaglio-spedizione?locale=it&tracing.letteraVettura=0000025007612M"](https://www.sda.it/wps/portal/Servizi_online/dettaglio-spedizione?locale=it&tracing.letteraVettura=0000025007612M%22)
           },    
           {
             "status": "In transit", 
-            "troubleStatus": "",                          // If current status is a trouble status
+            "troubleStatus": "",                           // If current status is a trouble status
             "statusDate": "2023-01-04T23:41:00", 
             "additionalInfo": "[04.05.2022 20:43:00] Status: 'InTransit'; Comments: 'Disponibile per il ritiro presso il Centro Operativo SDA'",        
             "trackingNumber": "383148H047485",
@@ -525,7 +525,7 @@ token: <a guid, provided specially for you>
           "externalNumber":"982782587RR"
         },
       "success":false,
-      "errorMessage": "Order is not found by incoming data"// Can be string or array
+      "errorMessage": "Order is not found by incoming data" // Can be string or array
     }
   ]
 }
@@ -1119,7 +1119,7 @@ token: <a guid, provided specially for you>
 // unsuccessful response
 {
   "success":false,
-  "errorMessage":"Incorrect data"         // Can be string or array
+  "errorMessage":"Incorrect data"                            // Can be string or array
   "products": 
     [
     ]
