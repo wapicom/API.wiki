@@ -341,6 +341,7 @@ token: <a guid, provided specially for you>
     {
       "remainingQuantity": 80,
       "reservedQuantity": 10,
+      "damagedQuantity": 2,
       "availableQuantity": 70,
       "product":
         {
