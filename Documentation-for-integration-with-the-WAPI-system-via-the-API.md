@@ -124,6 +124,9 @@ token: <a guid, provided specially for you>
     "comment":"Some comment for the carrier"              // Optional,  (Type: String),   Text that will be received by the carrier like additional info. Must be agreed with your manager
   },        
 ```
+For orders to Polish warehouse you can specify the following values:
+"DPD PL" - if the parcel must be delivered by DPD carrier. Must be combined with "selfCollect":false (is set by default).
+"InPost" - if the parcel must be delivered by Inpost Paczkomat. Must be combined with "selfCollect":true and filled "pickUpPoint" block.
 
 ```js
 "receiver": 
