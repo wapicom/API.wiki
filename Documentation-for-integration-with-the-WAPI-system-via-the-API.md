@@ -114,6 +114,16 @@ token: <a guid, provided specially for you>
     "mandatory":true,                                      // Optional,  (Type: Boolean), If you specify as true - this warehouse will be considered as priority
     "comment":"Some comment for the warehouse"             // Optional,  (Type: String),  Text that will be received by warehouse like additional info. The option to send comments to the warehouse must be agreed with your manager
   },
+// The order distribution system for more efficient delivery works as follows:
+// -the system checks the stock in all warehouses and sorts those warehouses where there is a stock on the basis of "warehouse country = // recipient country" - in order for the local warehouse to be the priority.
+// -further, among these selected warehouses, the system selects the warehouses which have courier services that fall under the order // condition:
+//  - cash on delivery in the order
+//  - order is selfcollect or not
+//  - local or cross-border delivery
+
+// Further, if several warehouses are chosen after the selection, then the cost of delivery is determined and the optimal one is selected.
+
+// In the future, we plan to add an additional criterion after determining the price - the delivery time. 
 ```
 
 ```js
@@ -134,7 +144,7 @@ token: <a guid, provided specially for you>
 // "CTT" - if the parcel must be delivered by CTT.
 // "SEUR" - if the parcel must be delivered by SEUR.
 
-// For another warehouses WAPI system define a courier service. If you don't specify preferred courier service for Polish and Spanish warehouse, the WAPI system will define a courier service. 
+// For another warehouses WAPI system define a courier service. If you don't specify preferred courier service for Polish and Spanish warehouse, WAPI system will define a courier service. 
 ```
 
 
