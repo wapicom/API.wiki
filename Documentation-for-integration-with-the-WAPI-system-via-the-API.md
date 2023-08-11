@@ -119,13 +119,22 @@ token: <a guid, provided specially for you>
 ```js
 "courierService":
   {
-    "name":"CorreosExpress",                              // Optional,  (Type: String),   Name of the courier service. Must be agreed with your manager
-    "mandatory":true,                                     // Optional,  (Type: Boolean),  If you specify as true - this courier service will be considered as priority
+    "name":"CorreosExpress",                              // Optional,  (Type: String),   Name of preferred courier service. If the parcel can't be shipped by specified courier service, the system will decide which courier service will deliver the parcel. Ask your manager for more details. 
     "comment":"Some comment for the carrier"              // Optional,  (Type: String),   Text that will be received by the carrier like additional info. Must be agreed with your manager
   },      
 // For orders to Polish warehouse you can specify the following values:
 // "DPD PL" - if the parcel must be delivered by DPD carrier. Must be combined with "selfCollect":false (is set by default).
-// "InPost" - if the parcel must be delivered by Inpost Paczkomat. Must be combined with "selfCollect":true and filled "pickUpPoint" block.  
+// "InPost" - if the parcel must be delivered by Inpost Paczkomat. Must be combined with "selfCollect":true and filled "pickUpPoint" block. 
+// "InPost" - if the parcel must be delivered by Inpost Courier. Must be combined with "selfCollect":false. 
+
+// For orders to Spanish warehouse you can specify the following values:
+// "CorreosExpress" - if the parcel must be delivered by CorreosExpress.
+// "Correos" - if the parcel must be delivered by Correos. Must be combined with "selfCollect":true.
+// "MRW" - if the parcel must be delivered by MRW.
+// "CTT" - if the parcel must be delivered by CTT.
+// "SEUR" - if the parcel must be delivered by SEUR.
+
+// For another warehouses WAPI system define a courier service. If you don't specify preferred courier service for Polish and Spanish warehouse, the WAPI system will define a courier service. 
 ```
 
 
