@@ -141,10 +141,8 @@ token: <a guid, provided specially for you>
 // "CorreosExpress" - if the parcel must be delivered by CorreosExpress.
 // "Correos" - if the parcel must be delivered by Correos. Must be combined with "selfCollect":true.
 // "MRW" - if the parcel must be delivered by MRW.
-// "CTT" - if the parcel must be delivered by CTT.
-// "SEUR" - if the parcel must be delivered by SEUR.
 
-// For another warehouses WAPI system define a courier service. If you don't specify preferred courier service for Polish and Spanish warehouse, WAPI system will define a courier service. 
+// For another warehouses WAPI system defines a courier service. If you don't specify preferred courier service for Polish and Spanish warehouse, WAPI system will define a courier service. 
 ```
 
 
