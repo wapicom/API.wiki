@@ -355,6 +355,7 @@ token: <a guid, provided specially for you>
 
 ```js
 // successful response
+// remaining quantity = available quantity + reserved quantity + damaged quantity + expired quantity + without_box quantity + undefined_status quantity
 {
 "success":true,
 "errorMessage":null,
