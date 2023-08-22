@@ -130,7 +130,7 @@ token: <a guid, provided specially for you>
 "courierService":
   {
     "name":"CorreosExpress",                              // Optional,  (Type: String),   Name of preferred courier service. If the parcel can't be shipped by specified courier service, the system will decide which courier service will deliver the parcel. Ask your manager for more details. 
-    "comment":"Some comment for the carrier"              // Optional,  (Type: String),   Text that will be received by the carrier like additional info. Must be agreed with your manager
+    "comment":"Some comment for the carrier"              // Optional,  (Type: String),   Text that can be printed on a shipment label. Must be agreed with your manager
   },      
 // For orders to Polish warehouse you can specify the following values:
 // "DPD PL" - if the parcel must be delivered by DPD carrier. Must be combined with "selfCollect":false (is set by default).
@@ -150,9 +150,9 @@ token: <a guid, provided specially for you>
 ```js
 "receiver": 
   {  
-    "fullName":"receiver's name",                         // Required,  (Type: String),   Full name of the customer
+    "fullName":"receiver's name",                         // Required,  (Type: String),   Full name of the customer, max 40 symbols
     "phone":"123456789",                                  // Required,  (Type: String),   Customer's phone number
-    "email":"test@test.com",                              // Optional,  (Type: String),   Customer's email address
+    "email":"test@test.com",                              // Optional,  (Type: String),   Customer's email address, max 40 symbols
     "address":"Via Francesco II di Borbone, 14",          // Required,  (Type: String),   Street, building, apartment, etc
     "city":"Arco, TN",                                    // Required,  (Type: String),   Name of the city. For Italy a province must be specified after the city name
     "country":"IT",                                       // Required,  (Type: String),   Code of a country in Alpha-2 code
