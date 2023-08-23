@@ -355,22 +355,25 @@ token: <a guid, provided specially for you>
 
 ```js
 // successful response
-// remaining quantity = available quantity + reserved quantity + damaged quantity + expired quantity + without_box quantity + undefined_status quantity
 {
 "success":true,
 "errorMessage":null,
 "data": 
   [
     {
-      "total": 88,
-      "reserved": 10,
-      "damaged": 2,
-      "expired": 4,
+      "total": 100,
+      "reserved": 5,
+      "damaged": 1,
+      "expired": 1,
       "undefinedStatus": 1,
-      "withoutBox": 3,
-      "forPlacement": 5,
-      "available": 70,
-// total = reserved + expired + undefinedStatus + withoutBox + available
+      "withoutBox": 1,
+      "forPlacement": 10,
+      "sellable": 96,
+      "available": 91,
+// total = all stock including all product status
+// sellable = total - damaged - expired - undefinedStatus - withoutBox
+// available = sellable - reserved
+// forPlacement = returned products but not sellable yet (not included in total)
 
       "product":
         {
@@ -384,14 +387,15 @@ token: <a guid, provided specially for you>
       "country": "IT"
       },
     {
-      "total": 134,
-      "reserved": 20,
+      "total": 200,
+      "reserved": 5,
       "damaged": 1,
-      "expired": 3,
-      "undefinedStatus": 5,
-      "withoutBox": 6,
-      "forPlacement": 7,
-      "available": 100,
+      "expired": 1,
+      "undefinedStatus": 1,
+      "withoutBox": 1,
+      "forPlacement": 10,
+      "sellable": 196,
+      "available": 191,
       "product":
         {
           "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95", 
