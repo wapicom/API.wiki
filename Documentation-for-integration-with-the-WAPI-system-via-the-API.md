@@ -362,10 +362,16 @@ token: <a guid, provided specially for you>
 "data": 
   [
     {
-      "remainingQuantity": 80,
-      "reservedQuantity": 10,
-      "damagedQuantity": 2,
-      "availableQuantity": 70,
+      "total": 88,
+      "reserved": 10,
+      "damaged": 2,
+      "expired": 4,
+      "undefinedStatus": 1,
+      "withoutBox": 3,
+      "forPlacement": 5,
+      "available": 70,
+// total = reserved + expired + undefinedStatus + withoutBox + available
+
       "product":
         {
           "id": "2c6991de-87e8-42e9-bfc9-992be1cc7e95",   
@@ -378,10 +384,14 @@ token: <a guid, provided specially for you>
       "country": "IT"
       },
     {
-      "remainingQuantity": 70,
-      "reservedQuantity": 20,
-      "damagedQuantity": 3,
-      "availableQuantity": 50,
+      "total": 134,
+      "reserved": 20,
+      "damaged": 1,
+      "expired": 3,
+      "undefinedStatus": 5,
+      "withoutBox": 6,
+      "forPlacement": 7,
+      "available": 100,
       "product":
         {
           "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95", 
