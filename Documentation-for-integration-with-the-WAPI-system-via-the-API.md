@@ -144,7 +144,14 @@ token: <a guid, provided specially for you>
 // "CTT" - if the parcel must be delivered by CTT.
 // "SEUR" - if the parcel must be delivered by SEUR.
 
-// For another warehouses WAPI system defines a courier service. If you don't specify preferred courier service for Polish and Spanish warehouse, WAPI system will define a courier service. 
+// For orders to Romanian warehouse you can specify the following values:
+// "Ekont" - if the parcel must be delivered by FanCourier (Romania only Bucharest and Bulgaria)
+// "FanCourier" - if the parcel must be delivered by FanCourier (Romania, not Bucharest)
+// "GLS RO" - if the parcel must be delivered by GLS (Romania)
+// "Packeta" - if the parcel must be delivered by Packeta (then Magyar). Only for orders to Hungary.
+
+
+// For other warehouses WAPI system defines a courier service. If you don't specify preferred courier service for Polish and Spanish warehouse, WAPI system will define a courier service. 
 ```
 
 
