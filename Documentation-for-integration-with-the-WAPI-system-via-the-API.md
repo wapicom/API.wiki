@@ -130,6 +130,7 @@ token: <a guid, provided specially for you>
 "courierService":
   {
     "name":"CorreosExpress",                              // Optional,  (Type: String),   Name of preferred courier service. If the parcel can't be shipped by specified courier service, the system will decide which courier service will deliver the parcel. Ask your manager for more details. 
+    "mandatory":true,                                     // Optional,  (Type: Boolean), If you specify as true - this courier service will be considered as priority
     "comment":"Some comment for the carrier"              // Optional,  (Type: String),   Text that can be printed on a shipment label. Must be agreed with your manager
   },      
 // For orders to Polish warehouse you can specify the following values:
