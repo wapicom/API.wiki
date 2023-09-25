@@ -978,6 +978,7 @@ token: <a guid, provided specially for you>
     "number":"712838612",                                  // Number of the order in your system
     "externalNumber":"982782587RR"                         // External order number from a marketplace 
                                                            // At least one of the above fields (order's identifier) is required
+    "trackingNumber":"24568345678"                         // Required, (Type: String), Courier service tracking number
   },
 "comment": "",                                             // Optional, (Type: String),  Comment to a courier
 "action": "",                                              // Required, (Type: Enum["Redelivery to the same address", "Delivery back to the sender", "Storage at courier agency", "Redelivery to another address"]), 
