@@ -165,7 +165,7 @@ token: <a guid, provided specially for you>
     "email":"test@test.com",                              // Optional,  (Type: String),   Customer's email address, max 40 symbols
     "address":"Via Francesco II di Borbone, 14",          // Required,  (Type: String),   Street, building, apartment, etc
     "city":"Arco",                                        // Required,  (Type: String),   Name of the city. 
-    "county":"TN"                                         // Required,  (Type: String),   Province/region. For orders to Italy, the province must be specified in the form of two characters. For orders to USA a state must be specified in the form of two characters.
+    "county":"TN"                                         // Required,  (Type: String),   Province/region. Required for orders to Italy, Romania, Bulgaria, Hungary. For orders to Italy, the province must be specified in the form of two characters. For orders to USA a state must be specified in the form of two characters.
     "country":"IT",                                       // Required,  (Type: String),   Code of a country in Alpha-2 code
     "zipCode":"38062"                                     // Required,  (Type: String),   Customer's zipcode
   },
