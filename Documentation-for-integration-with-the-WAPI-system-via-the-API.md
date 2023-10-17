@@ -484,14 +484,14 @@ token: <a guid, provided specially for you>
           "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0",   // Uuid of the order in the WAPI system
           "wapiTrackingNumber":"WH0000000024",             // Wapi tracking number of the order 
           "number":"712838612",                            // Number of the order in your system
-          "externalNumber":"982782587RR",                  // External order number from a marketplace or something like that
-          "claimExists":true                               // True if order claim exists
+          "externalNumber":"982782587RR"                   // External order number from a marketplace or something like that
         },
       "success":true,
       "errorMessage": null,
       "courierName": "SDA",                                // Name of the courier service where the parcel was registered
       "status":"In transit",                               // Current status of the order
       "courierSite": "https://www.sda.it",                 // Site of the courier service where the parcel was registered
+      "claimExists":true                                   // True if order claim exists
       "trackingNumbers":                                   // If the order is multi-parcel, there will be several tracking numbers
 // In this example we use a multi-parcel case - when one order has two or more tracking numbers. If you have single-parcel order (only one tracking number), there will be one element of an array
         [        
