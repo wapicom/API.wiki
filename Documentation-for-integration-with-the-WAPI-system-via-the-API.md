@@ -484,7 +484,8 @@ token: <a guid, provided specially for you>
           "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0",   // Uuid of the order in the WAPI system
           "wapiTrackingNumber":"WH0000000024",             // Wapi tracking number of the order 
           "number":"712838612",                            // Number of the order in your system
-          "externalNumber":"982782587RR"                   // External order number from a marketplace or something like that
+          "externalNumber":"982782587RR",                  // External order number from a marketplace or something like that
+          "claimExists":true                               // True if order claim exists
         },
       "success":true,
       "errorMessage": null,
