@@ -24,15 +24,18 @@ Link to the production user interface: https://my.wapi.com/ (please ask your man
 
   
 ## Order statuses in WAPI  
-* Pending (when the order was just created in the system)  
+* New (when the order was just created in the system)  
+* Pending (when the order was accepted by WAPI and a warehouse was assigned)  
 * Assigned to partner (when the order was transferred to the warehouse system)  
-* Dispatched (when the courier picked up the parcel)  
+* Tracking number received (when the parcel has received a tracking number)  
+* Shipment created (when the tracking number was registered in a tracking system)  
 * In transit (when the parcel is on the way to the customer)  
 * Delivered (when the customer received the parcel)  
 * Returning (when the parcel is on the way to the warehouse)  
 * Returned to sender (when the parcel is returned to the warehouse)  
+* Return processed (when the parcel was accepted by the warehouse)  
 * Error (when the order cannot be transferred to the warehouse system due to errors in the order or due to a technical error)  
-* Out of stock (when the order is transferred to the warehouse, but it could not be collected due to the lack of goods)  
+* Out of stock (when the order can't be assigned to any warehouse due to: out of stock, financial rules, forbidden country etc.)  
 * Cancelled (when the order is cancelled) 
 * Damaged (when the parcel is damaged)  
 * Lost (when the parcel is lost) 
