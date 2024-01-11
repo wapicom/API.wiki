@@ -114,8 +114,7 @@ token: <a guid, provided specially for you>
   {
     "code":"ITWH6",                                        // Optional,  (Type: String),  Code of the warehouse if you want to choose this warehouse for sending your parcel. Ask your manager for the full list of warehouses' names and codes
     "name":"Warehouse1",                                   // Optional,  (Type: String),  Name of the warehouse
-    "mandatory":true,                                      // Optional,  (Type: Boolean), If you specify as true - this warehouse will be considered as priority
-    "comment":"Some comment for the warehouse"             // Optional,  (Type: String),  Text that will be received by warehouse like additional info. The option to send comments to the warehouse must be agreed with your manager
+    "mandatory":true                                       // Optional,  (Type: Boolean), If you specify as true - this warehouse will be considered as priority
   },
 // The order distribution system for more efficient delivery works as follows:
 // -the system checks the stock in all warehouses and sorts those warehouses where there is a stock on the basis of "warehouse country = // recipient country" - in order for the local warehouse to be the priority.
@@ -133,8 +132,7 @@ token: <a guid, provided specially for you>
 "courierService":
   {
     "name":"CorreosExpress",                              // Optional,  (Type: String),   Name of preferred courier service. If the parcel can't be shipped by specified courier service, the system will decide which courier service will deliver the parcel. Ask your manager for more details. 
-    "mandatory":true,                                     // Optional,  (Type: Boolean), If you specify as true - this courier service will be considered as priority
-    "comment":"Some comment for the carrier"              // Optional,  (Type: String),   Text that can be printed on a shipment label. Must be agreed with your manager
+    "mandatory":true                                      // Optional,  (Type: Boolean), If you specify as true - this courier service will be considered as priority
   },      
 // For orders to Polish warehouse you can specify the following values:
 // "DPD PL" - if the parcel must be delivered by DPD carrier. Must be combined with "selfCollect":false (is set by default).
