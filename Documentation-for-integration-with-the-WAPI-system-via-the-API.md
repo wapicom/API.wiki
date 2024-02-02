@@ -487,6 +487,7 @@ token: <a guid, provided specially for you>
           "number":"712838612",                            // Number of the order in your system
           "externalNumber":"982782587RR"                   // External order number from a marketplace or something like that
         },
+      "lastUpdateDate":"2023-04-25T10:54:12",
       "success":true,
       "errorMessage": null,
       "courierName": "SDA",                                // Name of the courier service where the parcel was registered
