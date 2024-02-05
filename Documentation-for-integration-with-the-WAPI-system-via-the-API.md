@@ -39,6 +39,7 @@ Link to the production user interface: https://my.wapi.com/ (please ask your man
 * Cancelled (when the order is cancelled) 
 * Damaged (when the parcel is damaged)  
 * Lost (when the parcel is lost) 
+* Info event (when a courier service, for example, notify customer by SMS/email) 
 
 
 ## How to send order to WAPI
