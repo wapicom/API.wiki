@@ -41,6 +41,12 @@ Link to the production user interface: https://my.wapi.com/ (please ask your man
 * Lost (when the parcel is lost) 
 * Info event (when a courier service, for example, notify customer by SMS/email) 
 
+## Validation rules
+| Error message | What does it mean |
+| ------------- | ------------- |
+| Cod amount < 0  | COD amount can't be < 0  |
+| Cod exists and Cod currency is empty | If it's a COD parcel, COD currency can't be empty  | 
+
 
 ## How to send order to WAPI
 >`POST /CreateOrder`
