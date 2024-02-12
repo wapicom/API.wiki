@@ -42,7 +42,7 @@ Link to the production user interface: https://my.wapi.com/ (please ask your man
 * Info event (when a courier service, for example, notify customer by SMS/email) 
 
 ## Validation rules
-| Error message | What does it mean |
+| Error message | What this error means |
 | ------------- | ------------- |
 | Cod amount < 0  | COD amount can't be < 0  |
 | Cod exists and Cod currency is empty | If it's a COD parcel, COD currency can't be empty  | 
@@ -55,6 +55,16 @@ Link to the production user interface: https://my.wapi.com/ (please ask your man
 | Wrong zip | Zipcode is empty / Zipcode is considered as Error | 
 | Receiver address is empty | Please fill in "Address" field in "Receiver" section  | 
 | Phone is empty | The order can't be accepted without phone number. We can replace this field with some date by your request | 
+| Pickup point [field] is empty | If "selfCollect" is true - fields in pickup point structure can't be empty | 
+| Wrong pickup point [field] | Same errors like by country, city, zipcode from pickup point structure | 
+| Some pickup point fields are filled,  selfcollect is off | If "selfCollect" is False/not filled and any of fields in pickup point structure is filled | 
+| In line [] product is absent | Product is empty or product is not found in WAPI system | 
+| In line [] Total Amount < 0 | "Total" field in line items can't be < 0 | 
+| In line [] Price <= 0 | "Price" field in line items can't be <= 0 | 
+| In line [] Quantity = 0 | "Quantity" field in line items can't be = 0 | 
+| In line [] Tax >= Total | "Tax" field in line items can't be >= "Total" field | 
+| In line [] Cod < 0 | "Cod" field in line items can't be < 0 | 
+
 
 
 ## How to send order to WAPI
