@@ -46,6 +46,15 @@ Link to the production user interface: https://my.wapi.com/ (please ask your man
 | ------------- | ------------- |
 | Cod amount < 0  | COD amount can't be < 0  |
 | Cod exists and Cod currency is empty | If it's a COD parcel, COD currency can't be empty  | 
+| Cod exists and Cod currency is empty | If it's a COD parcel, COD currency can't be empty  | 
+| Order currency is empty | Please fill in "Currency" field  | 
+| Weight of order > 30 kg | Parcel weight can't be more than 30 kg; please contact your manager  | 
+| Volume weight of order > 30 kg | Parcel volume weight can't be more than 30 kg; please contact your manager  | 
+| Wrong country | Country is empty / Country is not found / Country format is incorrect (must be ISO) | 
+| Wrong city | City is empty / City contains zipcode only  | 
+| Wrong zip | Zipcode is empty / Zipcode is considered as Error | 
+| Receiver address is empty | Please fill in "Address" field in "Receiver" section  | 
+| Phone is empty | The order can't be accepted without phone number. We can replace this field with some date by your request | 
 
 
 ## How to send order to WAPI
