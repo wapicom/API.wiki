@@ -55,6 +55,7 @@ Link to the production user interface: https://my.wapi.com/ (please ask your man
 | Wrong zip | Zipcode is empty / Zipcode is considered as Error | 
 | Receiver address is empty | Please fill in "Address" field in "Receiver" section  | 
 | Phone is empty | The order can't be accepted without phone number. We can replace this field with some date by your request | 
+| Order comment length > 30 symbols | Max length can't be more than 30 symbols | 
 | Pickup point [field] is empty | If "selfCollect" is true - fields in pickup point structure can't be empty | 
 | Wrong pickup point [field] | Same errors like by country, city, zipcode from pickup point structure | 
 | Some pickup point fields are filled,  selfcollect is off | If "selfCollect" is False/not filled and any of fields in pickup point structure is filled | 
