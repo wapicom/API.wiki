@@ -230,7 +230,11 @@ token: <a guid, provided specially for you>
 }
 ```
 **Response:**
- 
+
+You can use two ways of getting response from Wapi - by webhook and by the answer immediately. If you want, the fist webhook can be switched off for you. Please contact WAPI IT team on this issue.
+
+Scheme with webhook:
+
 First, WAPI sends wapiTrackingNumber, uuid and errorMessage as a response. 
 
 First response from WAPI:
@@ -260,7 +264,6 @@ First response from WAPI:
 }
 ```
 
-If you want, the fist webhook can be switched off for you. Please contact WAPI IT team if on this issue.
 
 After that WAPI checks stock levels and validates your order and then sends wapiTrackingNumber, uuid and status (pending/out of stock/error) by webhook. Webhook from WAPI:
 
