@@ -161,25 +161,26 @@ token: <a guid, provided specially for you>
     "name":"CorreosExpress",                              // Optional,  (Type: String),   Name of preferred courier service. If the parcel can't be shipped by specified courier service, the system will decide which courier service will deliver the parcel. Ask your manager for more details. 
     "mandatory":true                                      // Optional,  (Type: Boolean), If you specify as true - this courier service will be considered as priority
   },      
-// For orders to Polish warehouse you can specify the following values:
+
+// For orders to Polish warehouse (PLWH1) you can specify the following values:
 // "DPD PL" - if the parcel must be delivered by DPD carrier. Must be combined with "selfCollect":false (is set by default).
 // "InPost" - if the parcel must be delivered by Inpost Paczkomat. Must be combined with "selfCollect":true and filled "pickUpPoint" block. 
 // "InPost" - if the parcel must be delivered by Inpost Courier. Must be combined with "selfCollect":false. 
 
-// For orders to Spanish warehouse you can specify the following values:
+// For orders to Spanish warehouse (ESWH3) you can specify the following values:
 // "CorreosExpress" - if the parcel must be delivered by CorreosExpress.
 // "Correos" - if the parcel must be delivered by Correos. Must be combined with "selfCollect":true.
 // "MRW" - if the parcel must be delivered by MRW.
 // "CTT" - if the parcel must be delivered by CTT.
 // "SEUR" - if the parcel must be delivered by SEUR.
 
-// For orders to Romanian warehouse you can specify the following values:
+// For orders to Romanian warehouse (BGWH2) you can specify the following values:
 // "Ekont" - if the parcel must be delivered by FanCourier (Romania only Bucharest and Bulgaria)
 // "FanCourier" - if the parcel must be delivered by FanCourier (Romania, not Bucharest)
 // "GLS RO" - if the parcel must be delivered by GLS (Romania)
 // "Packeta" - if the parcel must be delivered by Packeta (then Magyar). Only for orders to Hungary.
 
-// For orders to German (DEWH7( warehouse you can specify the following values:
+// For orders to German (DEWH7) warehouse you can specify the following values:
 // "DHL" - if the parcel must be delivered by DHL
 // "Warenpost" - if the parcel must be delivered by Warenpost
 // "PostAT" - if the parcel must be delivered by PostAT
