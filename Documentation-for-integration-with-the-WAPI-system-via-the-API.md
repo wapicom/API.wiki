@@ -333,7 +333,7 @@ You need to send us a response (successful or not) like:
 ## How to cancel an order
 >`POST /CancelOrder`
 
-You can cancel an order if it is in the "Pending" status. The order is sent to the warehouse system 1 time in half an hour. At this moment, the order status changes from "Pending" to "Assigned to partner". So, you need to keep in mind that you have only 30 minutes to cancel the order. 
+You can cancel an order if it is in the "Pending", "New", "Error", "Out of stock" status. The order is sent to the warehouse system 1 time in half an hour. At this moment, the order status changes from "Pending" to "Assigned to partner". So, you need to keep in mind that you have only 30 minutes to cancel the order. 
 
 
 **Headers:**
@@ -1000,7 +1000,22 @@ token: <a guid, provided specially for you>
 ## How to send a comment to courier
 >`POST /SendCommentToCourierService
 
-Currently this option is available in Italy (please ask your manager).
+Currently this option is available for Italian and Spanish warehouse. For Italian warehouse your comment will be passed to the warehouse and the warehouse will pass the instruction to SDA. For Spanish warehouse your comment will be passed to the courier service CEX (please ask your manager). If you pass the comment for the order from another warehouse (not Italian and Spanish), your comment will be sent to our logistics team (and the team pass your comment to the warehouse) or directly to warehouse email. In the table below you can see available methods and who will receive your instruction:
+
+| WH + CS | Processing way | Available options | 
+| ------------- | ------------- | ------------- |
+| ITWH5 + GLS | To Warehouse by API  | Redelivery to the same address;Redelivery to another address;Storage at courier agency;Delivery back to the sender  |
+| ITWH6 + SDA | To Warehouse by API  | Redelivery to the same address;Redelivery to another address;Storage at courier agency;Delivery back to the sender  |
+| ESWH3 + CEX | To Warehouse by API  | Redelivery to the same address;Redelivery to another address;Storage at courier agency |
+| ESWH3 + CTT  | By email  to Wapi logistics team | Redelivery to the same address;Redelivery to another address;Storage at courier agency;Delivery back to the sender  |
+| ESWH3 + SEUR  | By email  to Wapi logistics team  | Redelivery to the same address;Redelivery to another address;Storage at courier agency;Delivery back to the sender  |
+| BGWH2 + FanCourier/Ekont/Packeta  | By email  to the warehouse  | Redelivery to the same address;Redelivery to another address;Storage at courier agency;Delivery back to the sender  |
+| PLWH1 + DPD  | By email  to the courier service  | Redelivery to the same address;Redelivery to another address;Storage at courier agency;Delivery back to the sender  |
+| PLWH1 + Inpost  | By email  to the courier service  | Redelivery to the same address;Redelivery to another address;Storage at courier agency;Delivery back to the sender  |
+| DEWH7 + GLS DE  | By email  to the warehouse  | Redelivery to the same address;Redelivery to another address;Storage at courier agency;Delivery back to the sender  |
+| DEWH7 + PostAT  | By email  to the warehouse  | Redelivery to the same address;Redelivery to another address;Storage at courier agency;Delivery back to the sender  |
+| USWH1 + UPS US  | By email  to the warehouse  | Redelivery to the same address;Redelivery to another address;Storage at courier agency;Delivery back to the sender  |
+| DEWH7 + PostAT  | By email  to the warehouse  | Redelivery to the same address;Redelivery to another address;Storage at courier agency;Delivery back to the sender  |
 
 **Headers:**
 ```text
