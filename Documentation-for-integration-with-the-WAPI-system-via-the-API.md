@@ -25,6 +25,7 @@ Link to the production user interface: https://my.wapi.com/ (please ask your man
   
 ## Order statuses in WAPI  
 * New (when the order was just created in the system)  
+* On hold (when the order is waiting to be sent to the warehouse system according to preferred delivery date)  
 * Pending (when the order was accepted by WAPI and a warehouse was assigned)  
 * Assigned to partner (when the order was transferred to the warehouse system)  
 * Tracking number received (when the parcel has received a tracking number)  
