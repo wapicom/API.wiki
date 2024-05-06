@@ -604,7 +604,8 @@ token: <a guid, provided specially for you>
           },
           {
             "status": "In transit",
-            "troubleStatus": "isAbsent",           
+            "troubleStatus": "MovedToPickupPoint",       
+            "pickupPointLocation": "Branch Markische Str.172 42881 Wuppertul",  // Pickup point location, If trouble status is MovedToPickupPoint (available only for DHL)         
             "trackingNumber": "383148H047484",
             "statusDate": "2023-04-20T08:45:07",
             "additionalInfo": "[20.04.2023 08:45:00] Status: 'InTransit'; Comments: 'DESTINATARIO ASSENTE -CONTATTA CALL CENTER'; Location: 'LEIRIA'"
