@@ -538,7 +538,8 @@ token: <a guid, provided specially for you>
         [        
           {
             "status": "In transit",                        // Current status for a tracking number
-            "troubleStatus": "isAbsent",                   // If current status is a trouble status and its type
+            "troubleStatus": "MovedToPickupPoint",         // If current status is a trouble status and its type
+            "pickupPointLocation": "Branch Markische Str.172 42881 Wuppertul",  // Pickup point location, If trouble status is MovedToPickupPoint (available only for DHL)
             "statusDate": "2023-04-20T23:41:00",           // Last update date 
             "additionalInfo": "[20.04.2022 20:43:00] Status: 'InTransit'; Comments: 'DESTINATARIO ASSENTE -CONTATTA CALL CENTER'",        
             "trackingNumber": "383148H047484",             // First registered tracking number
