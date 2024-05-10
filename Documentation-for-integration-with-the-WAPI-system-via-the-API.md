@@ -16,7 +16,7 @@ In this document you will find the technical information regarding API work and 
 
 API base URL is:
 
-https://first.wapi.com:4443/API/hs/v1/ExternalAPI/APIIntegration/{method}
+https://api.wapi.com/API/hs/v1/ExternalAPI/APIIntegration/{method}
 
 The endpoint is protected by the authentication token. The personalized token must be specified in a request's header. Please ask WAPI IT team for a token.
 
