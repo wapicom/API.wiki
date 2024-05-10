@@ -532,7 +532,7 @@ token: <a guid, provided specially for you>
       "courierName": "SDA",                                // Name of the courier service where the parcel was registered
       "status":"In transit",                               // Current status of the order
       "courierSite": "https://www.sda.it",                 // Site of the courier service where the parcel was registered
-      "claimExists":true                                   // True if order claim exists
+      "claimExists":true,                                  // True if order claim exists
       "trackingNumbers":                                   // If the order is multi-parcel, there will be several tracking numbers
 // In this example we use a multi-parcel case - when one order has two or more tracking numbers. If you have single-parcel order (only one tracking number), there will be one element of an array
         [        
