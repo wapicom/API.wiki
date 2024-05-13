@@ -258,7 +258,7 @@ WAPI sends wapiTrackingNumber, uuid and errorMessage as a response.
 ```
 
 ```js
-// a response if the order wasn't accepted 
+// a response if the order is out of stock 
 {
   "success": false,
   "errorMessage": null,
@@ -269,6 +269,21 @@ WAPI sends wapiTrackingNumber, uuid and errorMessage as a response.
     "wapiTrackingNumber": "WH0001338999"
 },
 "status": "Out of stock"
+}
+```
+
+```js
+// a response if the order wasn't accepted (some validation error)
+{
+  "success": false,
+  "errorMessage": "Validation error: incorrect zipcode",
+  "warehouse": null,
+  "statusInfo": null,
+  "data": {
+    "uuid": null,
+    "wapiTrackingNumber": null
+},
+"status": null
 }
 ```
 
