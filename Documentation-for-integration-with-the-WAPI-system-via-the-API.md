@@ -240,97 +240,37 @@ token: <a guid, provided specially for you>
 ```
 **Response:**
 
-You can use two ways of getting response from Wapi - by webhook and by the answer immediately. If you want, the fist webhook can be switched off for you. Please contact WAPI IT team on this issue.
+WAPI sends wapiTrackingNumber, uuid and errorMessage as a response. 
 
-Scheme with webhook:
-
-First, WAPI sends wapiTrackingNumber, uuid and errorMessage as a response. 
-
-First response from WAPI:
 ```js
 // a response if the order was accepted 
 {
-  "success":true,
-  "data":
-    {
-      "wapiTrackingNumber":"WH0000000024",
-      "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0"
-    },
-  "errorMessage":null
+  "success": true,
+  "errorMessage": null,
+  "warehouse": "ESWH3",
+  "statusInfo": "Rubiks cube twist",
+  "data": {
+    "uuid": "a8b38af4-110d-11ef-abc3-40b076915bcc",
+    "wapiTrackingNumber": "WH0001338999"
+},
+"status": "Pending"
 }
 ```
 
 ```js
 // a response if the order wasn't accepted 
 {
-  "success":false,
-  "data":
-    {
-      "wapiTrackingNumber":null,
-      "uuid":null
-    },
-  "errorMessage": "error description"                     // Can be string or array
+  "success": false,
+  "errorMessage": null,
+  "warehouse": null,
+  "statusInfo": "Not enough stock",
+  "data": {
+    "uuid": "a8b38af4-110d-11ef-abc3-40b076915bcc",
+    "wapiTrackingNumber": "WH0001338999"
+},
+"status": "Out of stock"
 }
 ```
-
-
-After that WAPI checks stock levels and validates your order and then sends wapiTrackingNumber, uuid and status (pending/out of stock/error) by webhook. Webhook from WAPI:
-
-```js
-// a webhook if the order was successfully created in Wapi
-{
-  "success":true,
-  "data":
-    {
-      "wapiTrackingNumber":"WH0000000024",
-      "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0"
-    },
-  "status": "Pending",
-  "errorMessage":null 
-}
-```
-
-```js
-// 1st example of a webhook if the order wasn't created in Wapi
-{
-  "success":false,
-  "data":
-    {
-      "wapiTrackingNumber":"WH0000000024",
-      "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0"
-    },
-  "status": "Out of stock",
-  "errorMessage":"Product Demo-1 is out of stock"          // Can be string or array
-}
-```
-
-```js
-// 2nd example of a webhook if the order wasn't created in Wapi
-{
-  "success":false,
-  "data":
-    {
-      "wapiTrackingNumber":"WH0000000024",
-      "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0"
-    },
-  "status":"Error",
-  "errorMessage":"In requested country COD is not supported"// Can be string or array
-}
-```
-
-You need to send us a response (successful or not) like:
-```js
-{
-  "success":true,
-  "errorMessage":""
-}
-```
-```js
-{
-  "success":false,
-  "errorMessage":"Not found order"
-}
-``` 
 
 ## How to cancel an order
 >`POST /CancelOrder`
