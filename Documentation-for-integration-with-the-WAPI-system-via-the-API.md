@@ -240,8 +240,6 @@ token: <a guid, provided specially for you>
 ```
 **Response:**
 
-WAPI sends wapiTrackingNumber, uuid and errorMessage as a response. 
-
 ```js
 // a response if the order was accepted 
 {
