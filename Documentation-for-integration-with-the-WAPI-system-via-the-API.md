@@ -329,7 +329,7 @@ token: <a guid, provided specially for you>
 ```
 
 ## How to request a stock
->`GET /GetStock`
+>`GET/POST /GetStock`
 
 **Headers:**
 ```text
@@ -428,7 +428,7 @@ token: <a guid, provided specially for you>
 
 
 ## How to request status information
->`GET /GetStatusHistory`
+>`GET/POST /GetStatusHistory`
 
 Wapi can send you a webhook when the order contains a trouble status. 
 
@@ -1031,7 +1031,7 @@ token: <a guid, provided specially for you>
 ```
 
 ## How to get products from WAPI database
->`GET /GetProductsList`
+>`GET/POST /GetProductsList`
  
 
 **Headers:**
