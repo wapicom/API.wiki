@@ -182,11 +182,17 @@ token: <a guid, provided specially for you>
 // "GLS RO" - if the parcel must be delivered by GLS (Romania)
 // "Packeta" - if the parcel must be delivered by Packeta (then Magyar). Only for orders to Hungary.
 
-// For orders to German (DEWH7) warehouse you can specify the following values:
+// For orders to German warehouse (DEWH7) you can specify the following values:
 // "DHL" - if the parcel must be delivered by DHL
 // "Warenpost" - if the parcel must be delivered by Warenpost
 // "PostAT" - if the parcel must be delivered by PostAT
 // "GLS DE" - if the parcel must be delivered by GLS DE
+
+// For orders to Slovakia warehouse (SKWH1) you can specify the following values:
+// "DPD" - if the parcel must be delivered by DPD
+// "Hermes" - if the parcel must be delivered by Hermes
+// "Packeta" - if the parcel must be delivered by Packeta
+// "PPL" - if the parcel must be delivered by PPL
 
 
 // For other warehouses WAPI system defines a courier service. If you don't specify preferred courier service for Polish and Spanish warehouse, WAPI system will define a courier service. 
