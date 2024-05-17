@@ -82,7 +82,7 @@ token: <a guid, provided specially for you>
 {
 "order":
   {
-    "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95",           // Required,  (Type: String, Integer),                  Order uuid in your system.  If your system hasn't an id, specify your order number here
+    "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95",           // Required,  (Type: String, Integer),                  Order uuid in your system.  If your system hasn't an id, specify your order number here. 
     "number":"712838612",                                  // Required,  (Type: String, Integer),                  Number of the order in your system
     "externalNumber":"982782587RR"                         // Optional,  (Type: String, Integer - By default: ""), External order number from a marketplace or something like that
   },
@@ -100,7 +100,7 @@ token: <a guid, provided specially for you>
     {
       "product":
         {
-           "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95",    // Optional,  (Type: String, Integer),             Product's uuid in your system
+           "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95",    // Optional,  (Type: String, Integer),             Product's uuid in your system. You can pass this field only if you created your products by API (check request CreateProduct).
            "uuid":"4d6991de-87e8-42e9-bfc9-992be1cc7e95",  // Optional,  (Type: String),                      Product's uuid in the WAPI system
            "name":"Demo Product-1",                        // Optional,  (Type: String),                      Name of the product
            "sku":"AA19-55",                                // Optional,  (Type: String),                      SKU or alias of the product
