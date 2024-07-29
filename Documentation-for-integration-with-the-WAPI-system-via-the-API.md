@@ -1116,7 +1116,7 @@ token: <a guid, provided specially for you>
     "glass":true,                                              // Required, (Type:Boolean),                   If the product is glass 
     "hazmat":true,                                             // Required, (Type:Boolean),                   If the product is hazmat
     "specialDeliveryOrStorageRequirements":"no",               // Optional, (Type:String - By default: null), Special delivery or storage requests in free form
-    "purchaseValue":100,                                       // Optional, (Type:Float),                     Product price
+    "purchaseValue":100,                                       // Required, (Type:Float),                     Product price
     "insurance":true,                                          // Optional, (Type:Boolean - By default: false), If the product has insurance
     "countryOfOrigin":"IT",                                    // Required, (Type: String),                   Code of a country in Alpha-2 code
     "hsCode":"5678899",                                        // Required, (Type:Integer),                   Short for Harmonized Commodity Description and Coding System. Required for customs invoices.
@@ -1145,18 +1145,18 @@ token: <a guid, provided specially for you>
       ],
     "unitOfMeasure":
       {
-        "length":"10",                                         // Required, (Type: Float),   Length,mm of the product
-        "width":"20",                                          // Required, (Type: Float),   Width,mm of the product
-        "height":"30",                                         // Required, (Type: Float),   Height,mm of the product
-        "weightGross":"1,1",                                   // Required, (Type: Float),   Weight,kg of one item with primary package
+        "length":10,                                           // Required, (Type: Float),   Length,mm of the product
+        "width":20,                                            // Required, (Type: Float),   Width,mm of the product
+        "height":30,                                           // Required, (Type: Float),   Height,mm of the product
+        "weightGross":1,1,                                     // Required, (Type: Float),   Weight,kg of one item with primary package
       },
     "boxUnitOfMeasure":
       {
-        "qtyOfUnitsPerMasterCarton":"20",                      // Required, (Type: Integer), 
-        "length":"420",                                        // Required, (Type: Float),   Length,mm of master carton
-        "width":"315",                                         // Required, (Type: Float),   Width,mm of master carton
-        "height":"540",                                        // Required, (Type: Float),   Height,mm of master carton
-        "weightGross":"5",                                     // Required, (Type: Integer), Weight,kg of master carton
+        "qtyOfUnitsPerMasterCarton":20,                        // Required, (Type: Integer), 
+        "length":420,                                          // Required, (Type: Float),   Length,mm of master carton
+        "width":315,                                           // Required, (Type: Float),   Width,mm of master carton
+        "height":540,                                          // Required, (Type: Float),   Height,mm of master carton
+        "weightGross":5,                                       // Required, (Type: Integer), Weight,kg of master carton
       },
   },
   {
