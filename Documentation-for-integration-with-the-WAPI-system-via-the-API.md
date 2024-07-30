@@ -383,9 +383,9 @@ token: <a guid, provided specially for you>
       "sellable": 96,
       "available": 91,
 // total = all stock including all product status
-// sellable = total - damaged - expired - undefinedStatus - withoutBox
+// sellable (calculated field) = total - damaged - expired - undefinedStatus - withoutBox
 // reserved = products that were booked for current orders until they are shipped from the warehouse
-// available = sellable - reserved
+// available (calculated field) = sellable - reserved
 // forPlacement = returned products but not sellable yet (not included in total)
 // undefinedStatus = when the status of the product is not defined yet but will be defined during returned processing (app. 72-96 working hours). For example, the product is returned to the warehouse, warehouse didn't put the product back to the stock. After checking the product can be damaged/sellable/without_box and the warehouse put it back to the stock with the status sellable/damaged/without_box.
 
