@@ -1101,8 +1101,8 @@ token: <a guid, provided specially for you>
 [
   {
     "id":"336445",                                             // Required, (Type:String, Integer),           ID of the product in your system
-    "description":"some text",                                 // Required, (Type:String),                    Description of the product
-    "fullDescription":"some text",                             // Required, (Type:String),                    Extra information about the product
+    "description":"some text",                                 // Required, (Type:String),                    Description of the product, only numbers, Latin alphabet and symbols: -+_.,:;!?*'"%&#()[]
+    "fullDescription":"some text",                             // Required, (Type:String),                    Extra information about the product, only numbers, Latin alphabet and symbols: -+_.,:;!?*'"%&#()[]
     "sku":"DERM-62",                                           // Required, (Type:String),                    Product SKU
     "skuAdditional":"Face care cream",                         // Optional, (Type:String),                    Additional product SKU
     "skuExternal":"DERM-62 krem do twarzy",                    // Optional, (Type:String),                    Additional product SKU, for example, from marketplace
