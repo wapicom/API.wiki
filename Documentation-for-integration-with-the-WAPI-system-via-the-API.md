@@ -89,7 +89,7 @@ token: <a guid, provided specially for you>
 
 "date":"2023-04-25T10:54:12",                              // Required,  (Type: Date),                             Date of the order in UTC
 "taxIncludedInPrice":true,                                 // Optional,  (Type: Boolean - By default: true),       Used for the invoices for the orders to the customs zone. If you specify it as "false" - you need to fill "tax" field in the product line section
-"comment":"some comment ",                                 // Optional,  (Type: String - By default: ""),          Shipment label comment, max length is 30 symbols
+"comment":"some comment ",                                 // Optional,  (Type: String - By default: ""),          Shipment label comment, Recommended length - maximum 30 characters (depending on courier service)
 "currency":"EUR",                                          // Optional,  (Type: String - By default: "EUR"),       Used for the invoices for the orders to the customs zone. Code of currency by ISO-(4217). Required for customs zone orders
 "codCurrency":"CZK",                                       // Required for COD orders. The currency that the customer will pay to to the carrier. Code of currency by ISO-(4217). 
 "preferredDeliveryDate":"2023-04-27T10:54:12",             // Optional,  (Type: Date - By default: null),          The day when the order should be delivered to the buyer. The mechanism calculates approximately when to send the order to the warehouse based on the delivery time statistics. Needs to be discussed with your manager
@@ -206,7 +206,7 @@ token: <a guid, provided specially for you>
     "fullName":"receiver's name",                         // Required,  (Type: String),   Full name of the customer, max 40 symbols
     "phone":"123456789",                                  // Required,  (Type: String),   Customer's phone number
     "email":"test@test.com",                              // Optional,  (Type: String),   Customer's email address, max 40 symbols. Required for some courier services.
-    "address":"Via Francesco II di Borbone, 14",          // Required,  (Type: String),   Street, building, apartment, etc
+    "address":"Via Francesco II di Borbone, 14",          // Required,  (Type: String),   Street, building, apartment, etc. Recommended length - maximum 60 characters (depending on courier service)
     "city":"Arco",                                        // Required,  (Type: String),   Name of the city. 
     "county":"TN"                                         // Required,  (Type: String),   Province/region. Required for orders to Italy, Romania, Bulgaria, Hungary. For orders to Italy, the province must be specified in the form of two characters. For orders to USA a state must be specified in the form of two characters.
     "country":"IT",                                       // Required,  (Type: String),   Code of a country in Alpha-2 code
