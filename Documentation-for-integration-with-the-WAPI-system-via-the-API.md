@@ -175,6 +175,7 @@ token: <a guid, provided specially for you>
 // "MRW" - if the parcel must be delivered by MRW.
 // "CTT" - if the parcel must be delivered by CTT.
 // "SEUR" - if the parcel must be delivered by SEUR.
+// "Nacex" - if the parcel must be delivered by Nacex.
 
 // For orders to Romanian warehouse (BGWH2) you can specify the following values:
 // "Ekont" - if the parcel must be delivered by FanCourier (Romania only Bucharest and Bulgaria)
