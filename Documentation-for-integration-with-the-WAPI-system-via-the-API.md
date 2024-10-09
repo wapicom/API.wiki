@@ -1200,3 +1200,45 @@ token: <a guid, provided specially for you>
     ]
 }
 ```
+
+
+## How to get a list of pickup points from WAPI
+>`GET /GetPickupPointsList
+ 
+
+**Headers:**
+```text
+content-type: application/json
+token: <a guid, provided specially for you>
+```
+**Body:**
+```js
+{
+    "courierService" : "Ekont"		// Name of a courier service
+}
+```
+**Response:**
+```js
+[
+  {
+    "name": "София Цар Симеон",
+    "description": "1001",
+    "addressenglish": " Sofia ul. Tsar Simeon №133",
+    "address": " София ул. Цар Симеон №133",
+    "cityenglish": "Sofia",
+    "city": "София",
+    "country": "BG",
+    "id": "1001"
+  },
+  {
+    "name": "София Бизнес Парк",
+    "description": "1003",
+    "addressenglish": " Sofia kv. Mladost-4 блок.438",
+    "address": " София кв. Младост-4 блок.438 партер",
+    "cityenglish": "Sofia",
+    "city": "София",
+    "country": "BG",
+    "id": "1003"
+  }
+]
+```
