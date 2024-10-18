@@ -234,7 +234,7 @@ token: <a guid, provided specially for you>
 ```
 
 ```js
-"attachments":                                           // File attachment must be agreed with your manager
+"attachments":                                           // File attachment must be agreed with your manager. Must be PDF A4
   [
     {
       "name":"name of a file",                           // Optional,   (Type: String),   Name of a file with extension. Required if you want to attach a file
