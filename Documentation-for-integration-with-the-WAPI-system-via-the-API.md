@@ -239,7 +239,7 @@ token: <a guid, provided specially for you>
     {
       "name":"name of a file",                           // Optional,   (Type: String),   Name of a file with extension. Required if you want to attach a file
       "body":"base64 string of byte array",              // Optional,   (Type: String),   Binary object of file. Required if you want to attach a file
-      "type":"Invoice"                                   // Optional,   (Type: String),   Can be "Invoice", "Customs invoice", "Delivery note", "Return form". Required if you want to attach a file
+      "type":"Invoice"                                   // Optional,   (Type: String),   Can be "Invoice", "Customs invoice", "Delivery note", "Return form", "Other". Required if you want to attach a file
     }
   ]
 
