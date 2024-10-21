@@ -87,7 +87,7 @@ token: <a guid, provided specially for you>
     "externalNumber":"982782587RR"                         // Optional,  (Type: String, Integer - By default: ""), External order number from a marketplace or something like that
   },
 
-"date":"2023-04-25T10:54:12",                              // Required,  (Type: Date),                             Date of the order in UTC
+"date":"2023-04-25T10:54:12",                              // Required,  (Type: String),                           Date of the order in UTC
 "taxIncludedInPrice":true,                                 // Optional,  (Type: Boolean - By default: true),       Used for the invoices for the orders to the customs zone. If you specify it as "false" - you need to fill "tax" field in the product line section
 "comment":"some comment ",                                 // Optional,  (Type: String - By default: ""),          Shipment label comment, Recommended length - maximum 30 characters (depending on courier service)
 "currency":"EUR",                                          // Optional,  (Type: String - By default: "EUR"),       Used for the invoices for the orders to the customs zone. Code of currency by ISO-(4217). Required for customs zone orders
