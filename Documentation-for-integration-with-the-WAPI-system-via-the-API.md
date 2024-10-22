@@ -167,7 +167,7 @@ token: <a guid, provided specially for you>
 // "DPD PL" - if the parcel must be delivered by DPD carrier. Must be combined with "selfCollect":false (is set by default).
 // "InPost" - if the parcel must be delivered by Inpost Paczkomat. Must be combined with "selfCollect":true and filled "pickUpPoint" block. 
 // "InPost" - if the parcel must be delivered by Inpost Courier. Must be combined with "selfCollect":false. 
-// "Packeta" - if the parcel must be delivered by Packeta courier (home delivery). For delivery to pickup point must be combined with "selfCollect":true. Delivery to pickup point is available for CZ and SK.
+// "Packeta" - if the parcel must be delivered by Packeta courier (home delivery). For delivery to pickup point must be combined with "selfCollect":true. Delivery to pickup point is available for CZ, SK, LT (Omniva BOX), LV (Lithuanian Post BOX), EE (Omniva BOX)
 
 // For orders to Spanish warehouse (ESWH3) you can specify the following values:
 // "CorreosExpress" - if the parcel must be delivered by CorreosExpress.
