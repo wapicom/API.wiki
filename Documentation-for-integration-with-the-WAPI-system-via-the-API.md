@@ -189,12 +189,16 @@ token: <a guid, provided specially for you>
 // "PostAT" - if the parcel must be delivered by PostAT
 // "GLS DE" - if the parcel must be delivered by GLS DE
 
-// For orders to Slovakia warehouse (SKWH1) you can specify the following values:
+// For orders to Slovakia warehouse1 (SKWH1) you can specify the following values:
 // "DPD" - if the parcel must be delivered by DPD
 // "Hermes" - if the parcel must be delivered by Hermes
 // "Packeta" - if the parcel must be delivered by Packeta
 // "PPL" - if the parcel must be delivered by PPL
 
+// For orders to Slovakia warehouse2 (SKWH2) you can specify the following values:
+// "GLS" - if the parcel must be delivered by GLS
+// "DPD" - if the parcel must be delivered by DPD
+// "Packeta" - if the parcel must be delivered by Packeta
 
 // For other warehouses WAPI system defines a courier service. If you don't specify preferred courier service for Polish and Spanish warehouse, WAPI system will define a courier service. 
 ```
