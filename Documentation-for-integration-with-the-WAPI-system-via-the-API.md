@@ -283,6 +283,21 @@ token: <a guid, provided specially for you>
 ```
 
 ```js
+// a response if the order has preferred delivery date and get on hold status
+{
+  "success": true,
+  "errorMessage": null,
+  "warehouse": "ESWH3",
+  "statusInfo": "Rubiks cube twist",
+  "data": {
+    "uuid": null,
+    "wapiTrackingNumber": null
+},
+"status": "On hold"
+}
+```
+
+```js
 // a response if the order wasn't accepted (some validation error)
 {
   "success": false,
@@ -296,6 +311,8 @@ token: <a guid, provided specially for you>
 "status": null
 }
 ```
+
+If you need to get a webhook when order status is changed, please contact Wapi IT department.
 
 ## How to cancel an order
 >`POST /CancelOrder`
