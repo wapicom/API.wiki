@@ -43,6 +43,26 @@ Link to the production user interface: https://ui.wapi.com/ (please ask your man
 * Lost (when the parcel is lost) 
 * Info event (when a courier service, for example, notify customer by SMS/email) 
 
+## Codes of warehouses
+| Country | Code |
+| ------------- | ------------- |
+| Cyprus   | CYWH1 |
+| Greece    | GRWH1 |
+| Germany   | DEWH4 |
+| Germany   | DEWH7 |
+| ITWH2   | Italy |
+| ITWH6   | Italy |
+| ITWH7   | Italy  |
+| PLWH1   | Poland |
+| BGWH2   | Romania |
+| SKWH1   | Slovakia |
+| SKWH2   | Slovakia |
+| ESWH3   | Spain |
+| ESWH4   | Spain |
+| UKWH1   | United Kingdom |
+| USWH1   | USA |
+  
+
 ## Validation rules
 | Error message | What this error means |
 | ------------- | ------------- |
