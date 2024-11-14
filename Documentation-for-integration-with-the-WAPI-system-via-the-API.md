@@ -46,10 +46,10 @@ Link to the production user interface: https://ui.wapi.com/ (please ask your man
 ## Codes of warehouses
 | Country | Code |
 | ------------- | ------------- |
-| Cyprus   | CYWH1 |
-| Greece    | GRWH1 |
-| Germany   | DEWH4 |
-| Germany   | DEWH7 |
+|  CYWH1 | Cyprus |
+| GRWH1    | Greece|
+| DEWH4   | Germany|
+| DEWH7   | Germany|
 | ITWH2   | Italy |
 | ITWH6   | Italy |
 | ITWH7   | Italy  |
