@@ -27,6 +27,7 @@ Link to the production user interface: https://ui.wapi.com/ (please ask your man
 * New (when the order was just created in the system)  
 * On hold (when the order is waiting to be sent to the warehouse system according to preferred delivery date)  
 * Pending (when the order was accepted by WAPI and a warehouse was assigned)  
+* Updated (when the order was updated by the user in UI - for example, after some validation errors) 
 * Assigned to partner (when the order was transferred to the warehouse system)  
 * Tracking number received (when the parcel has received a tracking number)  
 * Shipment created (when the tracking number was registered in a tracking system)  
