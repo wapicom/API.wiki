@@ -311,12 +311,13 @@ If you need to get a webhook when order status is changed, please contact Wapi I
 ## Validation rules
 
 Wapi has 3-level validation. This means that the order is validated by three sources: 
-- validation on the wapi side (occurs at the moment of receiving the order before the order is assigned a specific warehouse or courier service)
+- validation on the Wapi side (occurs at the moment of receiving the order before the order is assigned a specific warehouse or courier service)
 - validation based on warehouse rules (occurs after the order is assigned a specific warehouse)
 - validation based on courier service rules (occurs after the order is assigned a specific courier service)
 
 The validation rules at each level are listed below (will be updated over time).
-###Wapi validation
+
+### Wapi validation
 | Error message | What this error means |
 | ------------- | ------------- |
 | Cod amount < 0  | COD amount can't be < 0  |
