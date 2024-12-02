@@ -63,33 +63,6 @@ Link to the production user interface: https://ui.wapi.com/ (please ask your man
 | USWH1   | USA |
   
 
-## Validation rules
-| Error message | What this error means |
-| ------------- | ------------- |
-| Cod amount < 0  | COD amount can't be < 0  |
-| Cod exists and Cod currency is empty | If it's a COD parcel, COD currency can't be empty  | 
-| Order currency is empty | Please fill in "Currency" field  | 
-| Weight of order > 30 kg | Parcel weight can't be more than 30 kg; please contact your manager  | 
-| Volume weight of order > 30 kg | Parcel volume weight can't be more than 30 kg; please contact your manager  | 
-| Wrong country | Country is empty / Country is not found / Country format is incorrect (must be ISO) | 
-| Wrong city | City is empty / City contains zipcode only  | 
-| Wrong zip | Zipcode is empty / Zipcode is considered as Error | 
-| Receiver address is empty | Please fill in "Address" field in "Receiver" section  | 
-| Phone is empty | The order can't be accepted without phone number. We can replace this field with some date by your request | 
-| Receiver's phone is incorrect | If the phone number has a code of a specified country - it is checked for the format. if the phone number code is for another country - the check is ignored and the phone is considered ok | 
-| Order comment length > 30 symbols | Max length can't be more than 30 symbols | 
-| Pickup point [field] is empty | If "selfCollect" is true - fields "id", "name" and "address" in pickup point structure can't be empty | 
-| Wrong pickup point [field] | Same errors like by country, city, zipcode from pickup point structure | 
-| Some pickup point fields are filled,  selfcollect is off | If "selfCollect" is False/not filled and any of fields in pickup point structure is filled | 
-| In line [] product is absent | Product is empty or product is not found in WAPI system | 
-| In line [] Total Amount < 0 | "Total" field in line items can't be < 0 | 
-| In line [] Price <= 0 | "Price" field in line items can't be <= 0 | 
-| In line [] Quantity = 0 | "Quantity" field in line items can't be = 0 | 
-| In line [] Tax >= Total | "Tax" field in line items can't be >= "Total" field | 
-| In line [] Cod < 0 | "Cod" field in line items can't be < 0 | 
-
-
-
 ## How to send order to WAPI
 >`POST /CreateOrder`
 
@@ -333,6 +306,40 @@ token: <a guid, provided specially for you>
 ```
 
 If you need to get a webhook when order status is changed, please contact Wapi IT department.
+
+
+## Validation rules
+
+Wapi has 3-level validation. This means that the order is validated by three sources: 
+-validation on the wapi side (occurs at the moment of receiving the order before the order is assigned a specific warehouse or courier service)
+-validation based on warehouse rules (occurs after the order is assigned a specific warehouse)
+-validation based on courier service rules (occurs after the order is assigned a specific courier service)
+
+The validation rules at each level are listed below (will be updated over time).
+###Wapi validation
+| Error message | What this error means |
+| ------------- | ------------- |
+| Cod amount < 0  | COD amount can't be < 0  |
+| Cod exists and Cod currency is empty | If it's a COD parcel, COD currency can't be empty  | 
+| Order currency is empty | Please fill in "Currency" field  | 
+| Weight of order > 30 kg | Parcel weight can't be more than 30 kg; please contact your manager  | 
+| Volume weight of order > 30 kg | Parcel volume weight can't be more than 30 kg; please contact your manager  | 
+| Wrong country | Country is empty / Country is not found / Country format is incorrect (must be ISO) | 
+| Wrong city | City is empty / City contains zipcode only  | 
+| Wrong zip | Zipcode is empty / Zipcode is considered as Error | 
+| Receiver address is empty | Please fill in "Address" field in "Receiver" section  | 
+| Phone is empty | The order can't be accepted without phone number. We can replace this field with some date by your request | 
+| Receiver's phone is incorrect | If the phone number has a code of a specified country - it is checked for the format. if the phone number code is for another country - the check is ignored and the phone is considered ok | 
+| Order comment length > 30 symbols | Max length can't be more than 30 symbols | 
+| Pickup point [field] is empty | If "selfCollect" is true - fields "id", "name" and "address" in pickup point structure can't be empty | 
+| Wrong pickup point [field] | Same errors like by country, city, zipcode from pickup point structure | 
+| Some pickup point fields are filled,  selfcollect is off | If "selfCollect" is False/not filled and any of fields in pickup point structure is filled | 
+| In line [] product is absent | Product is empty or product is not found in WAPI system | 
+| In line [] Total Amount < 0 | "Total" field in line items can't be < 0 | 
+| In line [] Price <= 0 | "Price" field in line items can't be <= 0 | 
+| In line [] Quantity = 0 | "Quantity" field in line items can't be = 0 | 
+| In line [] Tax >= Total | "Tax" field in line items can't be >= "Total" field | 
+| In line [] Cod < 0 | "Cod" field in line items can't be < 0 | 
 
 ## How to cancel an order
 >`POST /CancelOrder`
