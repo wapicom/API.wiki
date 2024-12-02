@@ -348,17 +348,17 @@ The validation rules at each level are listed below (will be updated over time).
 ###  Warehouse validation
 
 | Warehouse code | Field | Requirements for this field | Error message |
-| ------------- | ------------- |
+| ----- | ------------- | ---------------------------------- | ---------------------------------- |
 | SKWH2  | Email  |  Must be filled in  |  Email is empty  |
-| SKWH2  | Receiver full name  |  Must be no longer than 40 characters  |  Full name exceeds 40 symbols  |
-| ESWH4  | Receiver full name  |  Must be no longer than 40 characters  |  Full name exceeds 40 symbols  | 
+| SKWH2  | Receiver name  |  Must be no longer than 40 characters  |  Full name exceeds 40 symbols  |
+| ESWH4  | Receiver name  |  Must be no longer than 40 characters  |  Full name exceeds 40 symbols  | 
 
 ### Courier service validation
 | Courier service name | Field | Requirements for this field | Error message | 
-| ------------- | ------------- |
+| ----- | ------------- | ---------------------------------- | ---------------------------------- |
 | Nacex  | Address  |  Must be no longer than 60 characters  |  Address exceeds 60 symbols  |
 | Nacex  | Address  |  Shouldn't contain cyrillic symbols  |  Address contains cyrillic symbols  |
-| Nacex  | Receiver full name  |  Shouldn't contain cyrillic symbols  |  Full name contains cyrillic symbols |
+| Nacex  | Receiver name  |  Shouldn't contain cyrillic symbols  |  Full name contains cyrillic symbols |
 | Nacex  | Comment  |  Shouldn't contain cyrillic symbols  |  Comment contains cyrillic symbols  |
 | Nacex  | City  |  Shouldn't contain cyrillic symbols  |  City contains cyrillic symbols  |
 
