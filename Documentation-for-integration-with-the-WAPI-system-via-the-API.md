@@ -346,7 +346,7 @@ The validation rules at each level are listed below (will be updated over time).
 | In line [] Cod < 0 | "Cod" field in line items can't be < 0 | 
 
 ###  Warehouse validation
-| Warehouse code | Field | Requirements for this field | Error message | 
+| Warehouse code | Field | Requirements for this field | Error message |
 | ------------- | ------------- |
 | SKWH2  | Email  |  Must be filled in  |  Email is empty  |
 | SKWH2  | Receiver full name  |  Must be no longer than 40 characters  |  Full name exceeds 40 symbols  |
