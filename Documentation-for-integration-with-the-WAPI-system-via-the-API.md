@@ -18,7 +18,9 @@ API base URL is:
 
 https://api.wapi.com/API/hs/v1/ExternalAPI/APIIntegration/{method}
 
-The endpoint is protected by the authentication token. The personalized token must be specified in a request's header. Please ask WAPI IT team for a token.
+The endpoint is protected by the authentication token. The personalized token must be specified in a request's header. Please ask WAPI IT team for a token. 
+
+On testing step you need to create test orders (with correct contact data), after that if everything is ok and it's approved by Wapi IT, you can send real orders. 
 
 Link to the production user interface: https://ui.wapi.com/ (please ask your manager for an access).
 
