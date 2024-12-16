@@ -366,6 +366,7 @@ The validation rules at each level are listed below (will be updated over time).
 | Nacex  | Receiver name  |  Shouldn't contain cyrillic symbols  |  Full name contains cyrillic symbols |
 | Nacex  | Comment  |  Shouldn't contain cyrillic symbols  |  Comment contains cyrillic symbols  |
 | Nacex  | City  |  Shouldn't contain cyrillic symbols  |  City contains cyrillic symbols  |
+| Ekont  | Pickup point description  |  Shouldn't contain any characters except numbers and @ |  PickupPoint Description contents incorrect value  |
 
 ## How to cancel an order
 >`POST /CancelOrder`
