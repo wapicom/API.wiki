@@ -1117,6 +1117,7 @@ In the table below you can see available methods and who will receive your instr
 | WH + CS | Processing way | Available options | 
 | ------------- | ------------- | ------------- |
 | GRWH1 + ACS/BIZCourier/CityCourier/Elta GR/Green Courier/Pack-man courier/One Courier/BoxNow | By email to Wapi logistics team  | Redelivery to the same address;Redelivery to another address;Storage at courier agency;Delivery back to the sender  |
+| CYWH1 + ACS | By email to Wapi logistics team  | Redelivery to the same address;Redelivery to another address;Storage at courier agency;Delivery back to the sender  |
 | ITWH2 + PostAT/GLS/BRT | By email to Wapi logistics team  | Redelivery to the same address;Redelivery to another address;Storage at courier agency;Delivery back to the sender  |
 | ITWH5 + GLS | To Warehouse by API  | Redelivery to the same address;Redelivery to another address;Storage at courier agency;Delivery back to the sender  |
 | ITWH6 + SDA | To Warehouse by API  | Redelivery to the same address;Redelivery to another address;Storage at courier agency;Delivery back to the sender  |
