@@ -66,6 +66,67 @@ Link to the production user interface: https://ui.wapi.com/ (please ask your man
 | ESWH4   | Spain |
 | UKWH1   | United Kingdom |
 | USWH1   | USA |
+
+## List of courier services
+| ------------- | ------------- | ------------- |
+|  CYWH1 | Cyprus | ACS |
+| GRWH1    | Greece| ACS |
+| GRWH1    | Greece| BIZCourier |
+| GRWH1    | Greece| CityCourier |
+| GRWH1    | Greece| Elta GR |
+| GRWH1    | Greece| Green Courier |
+| GRWH1    | Greece| Pack-man courier |
+| GRWH1    | Greece| One Courier |
+| GRWH1    | Greece| BoxNow |
+| DEWH4   | Germany| DHL |
+| DEWH4   | Germany| UPS |
+| DEWH7   | Germany| Warenpost |
+| DEWH7   | Germany| DHL |
+| DEWH7   | Germany| GLS |
+| DEWH7   | Germany| PostAT |
+| DEWH7   | Germany| DPD |
+| ITWH2   | Italy | PostAT |
+| ITWH2   | Italy | GLS |
+| ITWH2   | Italy | BRT |
+| ITWH6   | Italy | SDA |
+| ITWH7   | Italy  | GLS |
+| PLWH1   | Poland | DPD PL |
+| PLWH1   | Poland | InPost |
+| PLWH1   | Poland | Allegro |
+| PLWH1   | Poland | Packeta |
+| BGWH2   | Romania | FanCourier |
+| BGWH2   | Romania | Ekont |
+| BGWH2   | Romania | Packeta |
+| BGWH2   | Romania | Speedy |
+| BGWH2   | Romania | GLS |
+| SKWH1   | Slovakia | Hermes |
+| SKWH1   | Slovakia | Croatia Post |
+| SKWH1   | Slovakia | Packeta |
+| SKWH1   | Slovakia | DPD |
+| SKWH1   | Slovakia | GLS |
+| SKWH1   | Slovakia | PostAT |
+| SKWH1   | Slovakia | Slovenian Post |
+| SKWH1   | Slovakia | PPL |
+| SKWH1   | Slovakia | DHL |
+| SKWH1   | Slovakia | BRT |
+| SKWH1   | Slovakia | Speedy |
+| SKWH1   | Slovakia | Sameday |
+| SKWH1   | Slovakia | Cargus |
+| SKWH1   | Slovakia | Colis Prive |
+| SKWH2   | Slovakia | Packeta |
+| SKWH2   | Slovakia | DPD |
+| SKWH2   | Slovakia | GLS |
+| ESWH3   | Spain | CorreosExpress |
+| ESWH3   | Spain | MRW |
+| ESWH3   | Spain | SEUR |
+| ESWH3   | Spain | CTT |
+| ESWH3   | Spain | Nacex |
+| ESWH4   | Spain | CorreosExpress |
+| ESWH4   | Spain | CTT |
+| ESWH4   | Spain | Nacex |
+| UKWH1   | United Kingdom | DPD |
+| UKWH1   | United Kingdom | Evri |
+| USWH1   | USA | UPS |
   
 
 ## How to send order to WAPI
