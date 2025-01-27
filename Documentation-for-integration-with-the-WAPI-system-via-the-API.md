@@ -49,7 +49,7 @@ Link to the production user interface: https://ui.wapi.com/ (please ask your man
 * Info event (when a courier service, for example, notify customer by SMS/email) 
 
 ## Codes of warehouses
-| Country | Code |
+| Code | Country |
 | ------------- | ------------- |
 |  CYWH1 | Cyprus |
 | GRWH1    | Greece|
@@ -68,6 +68,7 @@ Link to the production user interface: https://ui.wapi.com/ (please ask your man
 | USWH1   | USA |
 
 ## List of courier services
+| Code | Country | Courier service |
 | ------------- | ------------- | ------------- |
 |  CYWH1 | Cyprus | ACS |
 | GRWH1    | Greece| ACS |
