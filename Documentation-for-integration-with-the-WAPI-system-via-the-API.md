@@ -224,46 +224,13 @@ token: <a guid, provided specially for you>
     "mandatory":true                                      // Optional,  (Type: Boolean), If you specify as true - this courier service will be considered as priority
   },      
 
-// For orders to Polish warehouse (PLWH1) you can specify the following values:
-// "DPD PL" - if the parcel must be delivered by DPD carrier. Must be combined with "selfCollect":false (is set by default).
-// "InPost" - if the parcel must be delivered by Inpost Paczkomat. Must be combined with "selfCollect":true and filled "pickUpPoint" block. 
-// "InPost" - if the parcel must be delivered by Inpost Courier. Must be combined with "selfCollect":false. 
-// "Packeta" - if the parcel must be delivered by Packeta courier (home delivery). For delivery to pickup point must be combined with "selfCollect":true. Delivery to pickup point is available for CZ, SK, LT (Omniva BOX), LV (Lithuanian Post BOX), EE (Omniva BOX)
 
-// For orders to Spanish warehouse (ESWH3) you can specify the following values:
-// "CorreosExpress" - if the parcel must be delivered by CorreosExpress.
-// "Correos" - if the parcel must be delivered by Correos. Must be combined with "selfCollect":true.
-// "MRW" - if the parcel must be delivered by MRW.
-// "CTT" - if the parcel must be delivered by CTT.
-// "SEUR" - if the parcel must be delivered by SEUR.
-// "Nacex" - if the parcel must be delivered by Nacex.
 
-// For orders to Romanian warehouse (BGWH2) you can specify the following values:
-// "Ekont" - if the parcel must be delivered by FanCourier (Romania only Bucharest and Bulgaria)
-// "FanCourier" - if the parcel must be delivered by FanCourier (Romania, not Bucharest)
-// "GLS RO" - if the parcel must be delivered by GLS (Romania)
-// "Packeta" - if the parcel must be delivered by Packeta (then Magyar). Only for orders to Hungary.
+// The list of courier services can be found in the [table](https://github.com/wapicom/API/wiki/Documentation-for-integration-with-the-WAPI-system-via-the-API#list-of-courier-services) above.
+// Please make sure that the courier service you specify is agreed with your manager and is included in your price lists.
+ 
 
-// For orders to German warehouse (DEWH7) you can specify the following values:
-// "DHL" - if the parcel must be delivered by DHL
-// "Warenpost" - if the parcel must be delivered by Warenpost
-// "PostAT" - if the parcel must be delivered by PostAT
-// "GLS DE" - if the parcel must be delivered by GLS DE
-
-// For orders to Slovakia warehouse1 (SKWH1) you can specify the following values:
-// "DPD" - if the parcel must be delivered by DPD
-// "Hermes" - if the parcel must be delivered by Hermes
-// "Packeta" - if the parcel must be delivered by Packeta
-// "PPL" - if the parcel must be delivered by PPL
-
-// For orders to Slovakia warehouse2 (SKWH2) you can specify the following values:
-// "GLS" - if the parcel must be delivered by GLS
-// "DPD" - if the parcel must be delivered by DPD
-// "Packeta" - if the parcel must be delivered by Packeta
-
-// For other warehouses WAPI system defines a courier service. If you don't specify preferred courier service for Polish and Spanish warehouse, WAPI system will define a courier service. 
 ```
-
 
 
 ```js
@@ -588,7 +555,8 @@ token: <a guid, provided specially for you>
 
 **Body:**
 ```js
-{  
+{
+"requestType":"full history",				   // Optional,   (Type: String),   Can be "full history" or "current status". 
 "orders":
   [
     { 
@@ -613,6 +581,7 @@ token: <a guid, provided specially for you>
 **Response:**
 
 ```js
+// a response if you request full status history ("requestType":"full history")
 {
 "success":true,
 "errorMessage": null,
@@ -728,6 +697,58 @@ token: <a guid, provided specially for you>
   ]
 }
 ```
+
+
+```js
+// a response if you request current status ("requestType":"current status")
+{
+"success":true,
+"errorMessage": null,
+"orders":
+  [
+    {
+      "order":
+        {
+          "id":"2c6991de-87e8-42e9-bfc9-992be1cc7e95",     // Uuid of the order in your system 
+          "uuid":"4cbfacf0-e07c-11ed-9b50-5bad0f6899d0",   // Uuid of the order in the WAPI system
+          "wapiTrackingNumber":"WH0000000024",             // Wapi tracking number of the order 
+          "number":"712838612",                            // Number of the order in your system
+          "externalNumber":"982782587RR"                   // External order number from a marketplace or something like that
+        },
+      "lastUpdateDate":"2023-04-25T10:54:12",
+      "success":true,
+      "errorMessage": null,
+      "courierName": "SDA",                                // Name of the courier service where the parcel was registered
+      "status":"In transit",                               // Current status of the order
+      "courierSite": "https://www.sda.it",                 // Site of the courier service where the parcel was registered
+      "claimExists":true,                                  // True if order claim exists
+      "trackingNumbers":                                   // If the order is multi-parcel, there will be several tracking numbers
+// In this example we use a multi-parcel case - when one order has two or more tracking numbers. If you have single-parcel order (only one tracking number), there will be one element of an array
+        [        
+          {
+            "status": "In transit",                        // Current status for a tracking number
+            "troubleStatus": "MovedToPickupPoint",         // If current status is a trouble status and its type
+            "pickupPointLocation": "Branch Markische Str.172 42881 Wuppertul",  // Pickup point location, If trouble status is MovedToPickupPoint (available only for DHL)
+            "statusDate": "2023-04-20T23:41:00",           // Last update date 
+            "additionalInfo": "[20.04.2022 20:43:00] Status: 'InTransit'; Comments: 'DESTINATARIO ASSENTE -CONTATTA CALL CENTER'",        
+            "trackingNumber": "383148H047484",             // First registered tracking number
+            "currentTrackingNumber": "0000025007612M",     // Can be empty. If the first tracking number has changed, here will be a current tracking number
+            "trackingLink": "[https://www.sda.it/wps/portal/Servizi_online/dettaglio-spedizione?locale=it&tracing.letteraVettura=0000025007612M"](https://www.sda.it/wps/portal/Servizi_online/dettaglio-spedizione?locale=it&tracing.letteraVettura=0000025007612M%22)
+          },    
+          {
+            "status": "In transit", 
+            "troubleStatus": "",                           // If current status is a trouble status
+            "statusDate": "2023-01-04T23:41:00", 
+            "additionalInfo": "[04.05.2022 20:43:00] Status: 'InTransit'; Comments: 'Disponibile per il ritiro presso il Centro Operativo SDA'",        
+            "trackingNumber": "383148H047485",
+            "currentTrackingNumber": "",
+            "trackingLink": "[https://www.sda.it/wps/portal/Servizi_online/dettaglio-spedizione?locale=it&tracing.letteraVettura=383148H047485"](https://www.sda.it/wps/portal/Servizi_online/dettaglio-spedizione?locale=it&tracing.letteraVettura=383148H047485%22)
+          }    
+        ]
+    }
+  ]
+}
+
 
 ## How to create or update a packing list
 >`POST /CreatePackingList`
