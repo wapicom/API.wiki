@@ -226,7 +226,7 @@ token: <a guid, provided specially for you>
 
 
 
-// The list of courier services can be found in the [table](https://github.com/wapicom/API/wiki/Documentation-for-integration-with-the-WAPI-system-via-the-API#list-of-courier-services) above.
+// The list of courier services can be found in the [table](#list-of-courier-services) above.
 // Please make sure that the courier service you specify is agreed with your manager and is included in your price lists.
  
 
