@@ -557,7 +557,7 @@ token: <a guid, provided specially for you>
 **Body:**
 ```js
 {
-"requestType":"full history",				   // Optional,   (Type: String),   Can be "full history" or "current status". 
+"requestType":"full history",				   // Optional,   (Type: String),   Can be "full history" or "current status" 
 "orders":
   [
     { 
@@ -751,6 +751,7 @@ token: <a guid, provided specially for you>
 }
 
 
+```
 ## How to create or update a packing list
 >`POST /CreatePackingList`
 
