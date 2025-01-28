@@ -205,6 +205,7 @@ token: <a guid, provided specially for you>
     "name":"Warehouse1",                                   // Optional,  (Type: String),  Name of the warehouse
     "mandatory":true                                       // Optional,  (Type: Boolean), If you specify as true - this warehouse will be considered as priority
   },
+// The list of warehouses can be found in the table above https://github.com/wapicom/API/wiki/Documentation-for-integration-with-the-WAPI-system-via-the-API#codes-of-warehouses
 // The order distribution system for more efficient delivery works as follows:
 // -the system checks the stock in all warehouses and sorts those warehouses where there is a stock on the basis of "warehouse country = // recipient country" - in order for the local warehouse to be the priority.
 // -further, among these selected warehouses, the system selects the warehouses which have courier services that fall under the order // condition:
