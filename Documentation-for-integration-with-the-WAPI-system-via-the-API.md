@@ -1403,24 +1403,30 @@ token: <a guid, provided specially for you>
 ```js
 [
   {
-    "name": "София Цар Симеон",
-    "description": "1001",
-    "addressenglish": " Sofia ul. Tsar Simeon №133",
-    "address": " София ул. Цар Симеон №133",
-    "cityenglish": "Sofia",
-    "city": "София",
+    "ZipCode": "8800",
+    "name": "Сливен Аксаков",
+    "description": "8801",
+    "addressenglish": " Sliven ul. General Dragomirov №10",
+    "address": " Сливен ул. Генерал Драгомиров №10 К-с Париж вътрешна страна",
+    "cityenglish": "Sliven",
+    "city": "Сливен",
+    "longitude": "26.325332762",
+    "latitude": "42.666715391",
     "country": "BG",
-    "id": "1001"
+    "id": "100"
   },
   {
-    "name": "София Бизнес Парк",
-    "description": "1003",
-    "addressenglish": " Sofia kv. Mladost-4 блок.438",
-    "address": " София кв. Младост-4 блок.438 партер",
-    "cityenglish": "Sofia",
-    "city": "София",
+    "ZipCode": "7000",
+    "name": "Русе",
+    "description": "7029",
+    "addressenglish": " Ruse kv. Pristanishte Iztok bul. Tutrakan №44Б",
+    "address": " Русе кв. Пристанище Изток бул. Тутракан №44Б",
+    "cityenglish": "Ruse",
+    "city": "Русе",
+    "longitude": "26.009383107",
+    "latitude": "43.871852535",
     "country": "BG",
-    "id": "1003"
+    "id": "1000"
   }
 ]
 ```
