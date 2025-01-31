@@ -26,27 +26,27 @@ Link to the production user interface: https://ui.wapi.com/ (please ask your man
 
   
 ## Order statuses in WAPI  
-* New (when the order was just created in the system)  
-* On hold (when the order is waiting to be sent to the warehouse system according to preferred delivery date)  
-* Pending (when the order was accepted by WAPI and a warehouse was assigned)  
-* Updated (when the order was updated by the user in UI - for example, after some validation errors) 
-* Assigned to partner (when the order was transferred to the warehouse system)  
-* Tracking number received (when the parcel has received a tracking number)
+* New - when the order was just created in the system  
+* On hold - when the order is waiting to be sent to the warehouse system according to preferred delivery date  
+* Pending - when the order was accepted by WAPI and a warehouse was assigned  
+* Updated - when the order was updated by the user in UI - for example, after some validation errors 
+* Assigned to partner - when the order was transferred to the warehouse system  
+* Tracking number received - when the parcel has received a tracking number
 * Label created – when shipment label is created on Wapi side (not warehouse side) 
 * Label to send – when shipment label was registered for sending (needed in some cases) 
 * Label sent – when shipment label is sent to the client system (needed in some cases) 
-* Shipment created (when the tracking number was registered in a tracking system)  
-* In transit (when the parcel is on the way to the customer)  
-* Delivered (when the customer received the parcel)  
-* Returning (when the parcel is on the way to the warehouse)  
-* Returned to sender (when the parcel is returned to the warehouse)  
-* Return processed (when the parcel was accepted by the warehouse, internal tech status)  
-* Error (when the order cannot be transferred to the warehouse system due to errors in the order or due to a technical error)  
-* Out of stock (when the order can't be assigned to any warehouse due to: out of stock, financial rules, forbidden country etc.)  
-* Cancelled (when the order is cancelled) 
-* Damaged (when the parcel is damaged)  
-* Lost (when the parcel is lost) 
-* Info event (when a courier service, for example, notify customer by SMS/email) 
+* Shipment created - when the tracking number was registered in a tracking system  
+* In transit - when the parcel is on the way to the customer  
+* Delivered - when the customer received the parcel  
+* Returning - when the parcel is on the way to the warehouse  
+* Returned to sender - when the parcel is returned to the warehouse  
+* Return processed - when the parcel was accepted by the warehouse, internal tech status  
+* Error - when the order cannot be transferred to the warehouse system due to errors in the order or due to a technical error  
+* Out of stock - when the order can't be assigned to any warehouse due to: out of stock, financial rules, forbidden country etc.  
+* Cancelled - when the order is cancelled 
+* Damaged - when the parcel is damaged  
+* Lost - when the parcel is lost 
+* Info event - when a courier service, for example, notify customer by SMS/email 
 
 ## Codes of warehouses
 | Code | Country |
