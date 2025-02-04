@@ -1410,7 +1410,7 @@ token: <a guid, provided specially for you>
     "address": " Сливен ул. Генерал Драгомиров №10 К-с Париж вътрешна страна",
     "cityenglish": "Sliven",
     "city": "Сливен",
-    "longitude": "26.325332762",
+    "longitude": "26.325332762", // longitude and latitude are available for the following CS: BoxNow, DPD, Ekont, Nacex, Packeta (from SKWH2), Speedy
     "latitude": "42.666715391",
     "country": "BG",
     "id": "100"
