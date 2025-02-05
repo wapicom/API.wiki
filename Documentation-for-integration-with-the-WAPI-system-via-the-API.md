@@ -611,7 +611,8 @@ token: <a guid, provided specially for you>
             "status": "In transit",                        // Current status for a tracking number
             "troubleStatus": "MovedToPickupPoint",         // If current status is a trouble status and its type
             "pickupPointLocation": "Branch Markische Str.172 42881 Wuppertul",  // Pickup point location, If trouble status is MovedToPickupPoint (available only for DHL)
-            "statusDate": "2023-04-20T23:41:00",           // Last update date 
+            "statusDate": "2023-04-20T23:41:00",           // Last update date in UTC 0
+            "offset": "+01:00",                            // Offset in hours, max = 14 hours, min = -12 hours
             "additionalInfo": "[20.04.2022 20:43:00] Status: 'InTransit'; Comments: 'DESTINATARIO ASSENTE -CONTATTA CALL CENTER'",        
             "trackingNumber": "383148H047484",             // First registered tracking number
             "currentTrackingNumber": "0000025007612M",     // Can be empty. If the first tracking number has changed, here will be a current tracking number
@@ -620,7 +621,8 @@ token: <a guid, provided specially for you>
           {
             "status": "In transit", 
             "troubleStatus": "",                           // If current status is a trouble status
-            "statusDate": "2023-01-04T23:41:00", 
+            "statusDate": "2023-01-04T23:41:00",           
+            "offset": "+01:00",                            
             "additionalInfo": "[04.05.2022 20:43:00] Status: 'InTransit'; Comments: 'Disponibile per il ritiro presso il Centro Operativo SDA'",        
             "trackingNumber": "383148H047485",
             "currentTrackingNumber": "",
@@ -636,6 +638,7 @@ token: <a guid, provided specially for you>
             "troubleStatus": "",            
             "trackingNumber": "",
             "statusDate": "2023-04-18T07:10:52",
+            "offset": "+01:00",
             "additionalInfo": ""
           },
           {
@@ -643,6 +646,7 @@ token: <a guid, provided specially for you>
             "troubleStatus": "",             
             "trackingNumber": "",
             "statusDate": "2023-04-18T08:00:52",
+            "offset": "+01:00",
             "additionalInfo": "[18.04.2023 08:00:49] Status: 'AssignedToPartner'"
           },
           {
@@ -650,6 +654,7 @@ token: <a guid, provided specially for you>
             "troubleStatus": "",           
             "trackingNumber": "383148H047484",
             "statusDate": "2023-04-19T18:51:06",
+            "offset": "+01:00",
             "additionalInfo": "[19.04.2023 18:51:00] Status: 'InTransit'; Comments: 'EN RUTA A LOCALIDAD DE DESTINO. Su envío está en uno de nuestro vehículos siendo transportado a la localidad de destino. Lo recibirá en la fecha de entrega prevista.'; Location: 'VALENCIA'"
           },
           {
@@ -657,6 +662,7 @@ token: <a guid, provided specially for you>
             "troubleStatus": "",            
             "trackingNumber": "383148H047484",
             "statusDate": "2023-04-19T18:51:06",
+            "offset": "+01:00",
             "additionalInfo": "[19.04.2023 18:51:00] Status: 'InTransit'; Comments: 'EN RUTA A LOCALIDAD DE DESTINO. Su envío está en uno de nuestro vehículos siendo transportado a la localidad de destino. Lo recibirá en la fecha de entrega prevista.'; Location: 'VALENCIA'"
           },
           {
@@ -664,6 +670,7 @@ token: <a guid, provided specially for you>
             "troubleStatus": "",           
             "trackingNumber": "383148H047484",
             "statusDate": "2023-04-19T18:51:07",
+            "offset": "+01:00",
             "additionalInfo": "[19.04.2023 18:51:00] Status: 'InTransit'; Comments: 'ADMITIDO'; Location: 'VALENCIA'"
           },
           {
@@ -671,6 +678,7 @@ token: <a guid, provided specially for you>
             "troubleStatus": "",           
             "trackingNumber": "383148H047485",
             "statusDate": "2023-04-19T18:51:07",
+            "offset": "+01:00",
             "additionalInfo": "[20.04.2023 18:51:00] Status: 'InTransit'; Comments: 'ADMITIDO'; Location: 'VALENCIA'"
           },
           {
@@ -679,6 +687,7 @@ token: <a guid, provided specially for you>
             "pickupPointLocation": "Branch Markische Str.172 42881 Wuppertul",  // Pickup point location, If trouble status is MovedToPickupPoint (available only for DHL)         
             "trackingNumber": "383148H047484",
             "statusDate": "2023-04-20T08:45:07",
+            "offset": "+01:00",
             "additionalInfo": "[20.04.2023 08:45:00] Status: 'InTransit'; Comments: 'DESTINATARIO ASSENTE -CONTATTA CALL CENTER'; Location: 'LEIRIA'"
           }
         ]
@@ -730,7 +739,8 @@ token: <a guid, provided specially for you>
             "status": "In transit",                        // Current status for a tracking number
             "troubleStatus": "MovedToPickupPoint",         // If current status is a trouble status and its type
             "pickupPointLocation": "Branch Markische Str.172 42881 Wuppertul",  // Pickup point location, If trouble status is MovedToPickupPoint (available only for DHL)
-            "statusDate": "2023-04-20T23:41:00",           // Last update date 
+            "statusDate": "2023-04-20T23:41:00",
+            "offset": "+01:00",
             "additionalInfo": "[20.04.2022 20:43:00] Status: 'InTransit'; Comments: 'DESTINATARIO ASSENTE -CONTATTA CALL CENTER'",        
             "trackingNumber": "383148H047484",             // First registered tracking number
             "currentTrackingNumber": "0000025007612M",     // Can be empty. If the first tracking number has changed, here will be a current tracking number
@@ -739,7 +749,8 @@ token: <a guid, provided specially for you>
           {
             "status": "In transit", 
             "troubleStatus": "",                           // If current status is a trouble status
-            "statusDate": "2023-01-04T23:41:00", 
+            "statusDate": "2023-01-04T23:41:00",
+            "offset": "+01:00",
             "additionalInfo": "[04.05.2022 20:43:00] Status: 'InTransit'; Comments: 'Disponibile per il ritiro presso il Centro Operativo SDA'",        
             "trackingNumber": "383148H047485",
             "currentTrackingNumber": "",
