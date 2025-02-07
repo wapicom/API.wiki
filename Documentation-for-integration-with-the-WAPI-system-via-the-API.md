@@ -368,7 +368,7 @@ The validation rules at each level are listed below (will be updated over time).
 | Receiver name length exceeds 50 symbols | Please correct the length of the receiver name  |
 | Phone is empty | The order can't be accepted without phone number. We can replace this field with some date by your request | 
 | Receiver's phone is incorrect | If the phone number has a code of a specified country - it is checked for the format. if the phone number code is for another country - the check is ignored and the phone is considered ok | 
-| Order comment length > 250 symbols | Max length can't be more than 30 symbols | 
+| Order comment length > 250 symbols | Max length can't be more than 250 symbols | 
 | Pickup point [field] is empty | If "selfCollect" is true - fields "id", "name" and "address" in pickup point structure can't be empty | 
 | Wrong pickup point [field] | Same errors like by country, city, zipcode from pickup point structure | 
 | Some pickup point fields are filled,  selfcollect is off | If "selfCollect" is False/not filled and any of fields in pickup point structure is filled | 
