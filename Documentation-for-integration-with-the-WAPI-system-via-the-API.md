@@ -259,6 +259,9 @@ token: <a guid, provided specially for you>
     "city":"Arco",                                       // Required,   (Type: String),   City of a pickup point
     "address":"Via Francesco II di Borbone, 12"          // Required,   (Type: String),   An address of a pickup point
   },
+
+
+// Please note that for Greece warehouse for ACS/Elta self-collect orders you don't need to pass pickup point data - you need to pass only receiver address and "selfCollect":true, then warehouse will choose pickup point by themselsevles.
 ```
 
 ```js
