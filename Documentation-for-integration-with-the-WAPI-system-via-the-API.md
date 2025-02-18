@@ -48,6 +48,23 @@ Link to the production user interface: https://ui.wapi.com/ (please ask your man
 * Lost - when the parcel is lost 
 * Info event - when a courier service, for example, notified customer by SMS/email 
 
+**List of orders trouble statuses**
+* IncorrectAddress
+* IsAbsent
+* IsRefused
+* RecipientDidNotPay
+* CannotLocateConsignee
+* Moved to pickup point
+* OtherIncident
+* Is shipped
+* IncorrectAddress
+* Will be delivered today
+* Comment to courier service
+* Courier service email notification
+* Courier service SMS notification
+* Email to customer was sent
+* SMS to customer was sent
+
 ## Codes of warehouses
 | Code | Country |
 | ------------- | ------------- |
@@ -549,7 +566,7 @@ token: <a guid, provided specially for you>
 ## How to request status information
 >`GET/POST /GetStatusHistory`
 
-Wapi can send you a webhook when the order contains a trouble status. 
+Wapi can send you a webhook when the order contains a trouble status. If you need to get a webhook when trouble status occurs, please contact Wapi IT department. 
 
 **Headers:**
 ```text
