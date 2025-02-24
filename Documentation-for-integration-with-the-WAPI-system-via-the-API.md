@@ -1419,6 +1419,45 @@ token: <a guid, provided specially for you>
 >`GET /GetPickupPointsList
 
 Available courier services to get pick-up points via API and perform deliveries to pick-up points is listed below.  
+| Courier service      | Delivery to pick-up points | Pickup points list by API |
+|----------------------|--------------------------|---------------------------|
+| ACS                 | yes                      | no                        |
+| Allegro             | yes                      | no                        |
+| BIZCourier          | no                       | no                        |
+| BoxNow              | yes                      | yes                       |
+| BRT                 | no                       | no                        |
+| Cargus              | no                       | no                        |
+| CityCourier         | no                       | no                        |
+| Colis Prive         | no                       | no                        |
+| CorreosExpress      | no                       | no                        |
+| Croatia Post        | no                       | no                        |
+| CTT                 | no                       | no                        |
+| DHL                 | no                       | no                        |
+| DPD                 | yes                      | yes                       |
+| DPD PL              | yes                      | no                        |
+| Ekont               | yes                      | yes                       |
+| Elta GR             | yes                      | no                        |
+| Evri                | no                       | no                        |
+| FanCourier          | yes                      | yes                       |
+| GLS                 | yes                      | yes                       |
+| Green Courier       | no                       | no                        |
+| Hermes              | no                       | no                        |
+| InPost              | yes                      | no                        |
+| MRW                 | no                       | no                        |
+| Nacex               | yes                      | yes                       |
+| One Courier         | no                       | no                        |
+| Pack-man courier    | no                       | no                        |
+| Packeta             | yes                      | yes                       |
+| PostAT              | no                       | no                        |
+| PPL                 | no                       | no                        |
+| Sameday             | no                       | no                        |
+| SDA                 | yes                      | yes                       |
+| SEUR                | no                       | no                        |
+| Slovenian Post      | no                       | no                        |
+| Speedy              | yes                      | yes                       |
+| UPS                 | no                       | no                        |
+| Warenpost           | no                       | no                        |
+
 
 **Headers:**
 ```text
