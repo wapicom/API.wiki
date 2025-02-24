@@ -1417,7 +1417,8 @@ token: <a guid, provided specially for you>
 
 ## How to get a list of pickup points from WAPI
 >`GET /GetPickupPointsList
- 
+
+Available courier services to get pick-up points via API and perform deliveries to pick-up points is listed below.  
 
 **Headers:**
 ```text
