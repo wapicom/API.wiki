@@ -48,7 +48,7 @@ Link to the production user interface: https://ui.wapi.com/ (please ask your man
 * Lost - when the parcel is lost 
 * Info event - when a courier service, for example, notified customer by SMS/email 
 
-**List of orders trouble statuses**
+### List of orders trouble statuses
 * IncorrectAddress
 * IsAbsent
 * IsRefused
