@@ -418,6 +418,7 @@ The validation rules at each level are listed below (will be updated over time).
 | Nacex  | City  |  Shouldn't contain cyrillic symbols  |  City contains cyrillic symbols  |
 | Ekont  | Pickup point description  |  Shouldn't contain any characters except numbers and @ |  PickupPoint Description contents incorrect value  |
 | SDA  | Address |  Must be no longer than 32 characters |  Address exceeds 32 symbols  |
+| Nacex  | Zip-code |  ZIP must be like XXXX-XXX (for Portugal) |  ZIP must be like XXXX-XXX  |
 
 ## How to cancel an order
 >`POST /CancelOrder`
