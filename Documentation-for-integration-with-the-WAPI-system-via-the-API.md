@@ -1191,7 +1191,6 @@ In the table below you can see available methods and who will receive your instr
 | DEWH7 + PostAT  | Forbidden  | Forbidden  |
 | DEWH7 + DHL  | Forbidden  | Forbidden  |
 | USWH1 + UPS US  | By email  to the warehouse  | Redelivery to the same address;Redelivery to another address;Storage at courier agency;Delivery back to the sender  |
-| DEWH7 + PostAT  | By email  to the warehouse  | Redelivery to the same address;Redelivery to another address;Storage at courier agency;Delivery back to the sender  |
 | SKWH2 + Packeta  | By email  to the courier service  | Redelivery to the same address;Redelivery to another address;Storage at courier agency;Delivery back to the sender  |
 | SKWH2 + DPD  | By email  to the courier service  | Redelivery to the same address;Redelivery to another address;Storage at courier agency;Delivery back to the sender  |
 | SKWH2 + GLS  | By email  to the courier service  | Redelivery to the same address;Redelivery to another address;Storage at courier agency;Delivery back to the sender  |
