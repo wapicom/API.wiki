@@ -1181,6 +1181,7 @@ In the table below you can see available methods and who will receive your instr
 | ESWH3 + SEUR  | By email  to Wapi logistics team | Redelivery to the same address;Redelivery to another address;Storage at courier agency;Delivery back to the sender  |
 | ESWH3 + CTT  | By email  to Wapi logistics team | Redelivery to the same address;Redelivery to another address;Storage at courier agency;Delivery back to the sender  |
 | ESWH3 + SEUR  | By email  to Wapi logistics team  | Redelivery to the same address;Redelivery to another address;Storage at courier agency;Delivery back to the sender  |
+| ESWH4  | Forbidden  | Forbidden  |
 | BGWH2 + FanCourier/Ekont/Packeta/Speedy/GLS  | By email  to the warehouse  | Redelivery to the same address;Redelivery to another address;Storage at courier agency;Delivery back to the sender  |
 | DEWH4 + UPS | By email to the warehouse  | Redelivery to the same address;Redelivery to another address;Storage at courier agency;Delivery back to the sender  |
 | DEWH4 + DHL | Forbidden  | Forbidden  |
