@@ -361,6 +361,7 @@ token: <a guid, provided specially for you>
 ```
 
 If you need to get a webhook when order status is changed, please contact Wapi IT department.
+If we receive status code 200 in response, then we consider it accepted.
 
 
 ## Validation rules
@@ -567,7 +568,7 @@ token: <a guid, provided specially for you>
 ## How to request status information
 >`GET/POST /GetStatusHistory`
 
-Wapi can send you a webhook when the order contains a trouble status. If you need to get a webhook when trouble status occurs, please contact Wapi IT department. 
+Wapi can send you a webhook when the order contains a trouble status. If you need to get a webhook when trouble status occurs, please contact Wapi IT department. If we receive status code 200 in response, then we consider it accepted.
 
 **Headers:**
 ```text
