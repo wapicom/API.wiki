@@ -422,8 +422,8 @@ The validation rules at each level are listed below (will be updated over time).
 | Nacex  | Zip-code |  ZIP must be like XXXX-XXX (for Portugal) |  ZIP must be like XXXX-XXX  |
 | BRT  | Address |  Must be no longer than 35 characters |  Address exceeds 35 symbols  |
 | BRT  | Address |  Shouldn't contain cyrillic symbols | Address contains cyrillic symbols  |
-| BRT  | Comment |  Must be no longer than 15 characters |   Address exceeds 15 symbols  |
-| BRT  | Comment |  Shouldn't contain cyrillic symbols |  Address contains cyrillic symbols |
+| BRT  | Comment |  Must be no longer than 15 characters |   Comment exceeds 15 symbols  |
+| BRT  | Comment |  Shouldn't contain cyrillic symbols |  Comment contains cyrillic symbols |
 
 ## How to cancel an order
 >`POST /CancelOrder`
