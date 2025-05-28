@@ -409,6 +409,8 @@ The validation rules at each level are listed below (will be updated over time).
 | SKWH2  | Receiver name  |  Must be no longer than 40 characters  |  Full name exceeds 40 symbols  |
 | ESWH4  | Receiver name  |  Must be no longer than 40 characters  |  Full name exceeds 40 symbols  | 
 | PLWH1  | Email  |  Must be filled in  |  Email is empty  |
+| DEWH4  | City  |  Must be no longer than 35 characters   |  City exceeds 35 symbols  |
+
 
 ### Courier service validation
 | CS name | Field | Requirements for this field | Error message | 
