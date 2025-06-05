@@ -360,8 +360,6 @@ token: <a guid, provided specially for you>
 }
 ```
 
-If you need to get a webhook when order status is changed, please contact Wapi IT department.
-If we receive status code 200 in response, then we consider it accepted.
 
 
 ## Validation rules
@@ -791,6 +789,53 @@ token: <a guid, provided specially for you>
   ]
 }
 
+```
+
+### How to receive status updates via webhooks 
+
+
+If you need to get a webhook when order status is changed, please contact Wapi IT department.  You will need to provide us with the URL where we should send the them.
+
+We send webhooks when statuses change (to Error, In Transit, Returning, Delivered, Returned to Sender) and when Trouble statuses occur (the list of Trouble statuses is separate and can also be found in the documentation).
+If we receive status code 200 in response, then we consider it accepted.
+
+>`/NotificateByWebHook`
+
+**Body:**
+```js
+// Status change notifications are sent only when a status appears for the first time. For example, if the 'In Transit' status occurs multiple times in the status history, only its first occurrence will trigger a notification.
+{
+"success": true,
+"errorMessage": null,
+"statusInfo": "511901 Parcel delivered",
+"status": "Delivered",
+"data": {
+"clientOrderID": 1234567,
+"uuid": "a8aa948f-be44-4ef2-a875-06c93403cefb",
+"wapiTrackingNumber": "WH***********"
+}
+}
+```
+
+>`/ReportOrderTroubleStatusByWebHook`
+
+
+**Body:**
+```js
+// Trouble status
+{
+"troubleStatus": true,
+"period": "2025-02-14T12:46:51",
+"troubleStatusDescription": "IsAbsent",
+"data": {
+"wapiTrackingNumber": "WH*********",
+"uuid": "143f6b97-8048-11ec-b4a7-000d3adb828d",
+"clientOrderID": 123456
+},
+"event": "IsAbsent",
+"statusInfo": "{T}Status: 'Incidencia'; Comments: 'AUSENTE CON AVISO'; Location: AUSENTE CON AVISO;",
+"status": "In transit"
+}
 
 ```
 ## How to create or update a packing list
