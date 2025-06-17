@@ -48,7 +48,11 @@ Link to the production user interface: https://ui.wapi.com/ (please ask your man
 * Lost - when the parcel is lost 
 * Info event - when a courier service, for example, notified customer by SMS/email 
 
-![IT Processes Board](https://github.com/wapicom/API/raw/main/IT%20processes%20board_page-0001.jpg)
+
+<a href="https://github.com/wapicom/API/raw/main/IT%20processes%20board_page-0001.jpg" target="_blank">
+  <img src="https://github.com/wapicom/API/raw/main/IT%20processes%20board_page-0001.jpg" alt="IT Processes Board" width="600"/>
+</a>
+
 
 ### List of orders trouble statuses
 * IncorrectAddress
