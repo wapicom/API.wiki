@@ -137,6 +137,7 @@ Link to the production user interface: https://ui.wapi.com/ (please ask your man
 | SKWH1   | Slovakia | Sameday |
 | SKWH1   | Slovakia | Cargus |
 | SKWH1   | Slovakia | Colis Prive |
+| SKWH1   | Slovakia | Overseas Express |
 | SKWH2   | Slovakia | Packeta |
 | SKWH2   | Slovakia | DPD |
 | SKWH2   | Slovakia | GLS |
@@ -432,6 +433,7 @@ The validation rules at each level are listed below (will be updated over time).
 | BRT  | Comment |  Must be no longer than 15 characters |   Comment exceeds 15 symbols  |
 | BRT  | Comment |  Shouldn't contain cyrillic symbols |  Comment contains cyrillic symbols |
 | Packeta  | City  |  Must be no longer than 32 characters   |  City exceeds 32 symbols  |
+| Overseas Express  | Address  |  Must be no longer than 70 characters   |  Address exceeds 70 symbols |
 
 ## How to cancel an order
 >`POST /CancelOrder`
