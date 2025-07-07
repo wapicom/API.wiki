@@ -426,7 +426,8 @@ The validation rules at each level are listed below (will be updated over time).
 | Nacex  | Comment  |  Shouldn't contain cyrillic symbols  |  Comment contains cyrillic symbols  |
 | Nacex  | City  |  Shouldn't contain cyrillic symbols  |  City contains cyrillic symbols  |
 | Ekont  | Pickup point description  |  Shouldn't contain any characters except numbers and @ |  PickupPoint Description contents incorrect value  |
-| SDA  | Address |  Must be no longer than 32 characters |  Address exceeds 32 symbols  |
+| SDA  | Address |  Must be no longer than 30 characters |  Address exceeds 30 symbols  |
+| SDA  | Comment |  Must be no longer than 30 characters |  Comment exceeds 30 symbols  |
 | Nacex  | Zip-code |  ZIP must be like XXXX-XXX (for Portugal) |  ZIP must be like XXXX-XXX  |
 | BRT  | Address |  Must be no longer than 35 characters |  Address exceeds 35 symbols  |
 | BRT  | Address |  Shouldn't contain cyrillic symbols | Address contains cyrillic symbols  |
