@@ -435,6 +435,7 @@ The validation rules at each level are listed below (will be updated over time).
 | BRT  | Comment |  Shouldn't contain cyrillic symbols |  Comment contains cyrillic symbols |
 | Packeta  | City  |  Must be no longer than 32 characters   |  City exceeds 32 symbols  |
 | Overseas Express  | Address  |  Must be no longer than 70 characters   |  Address exceeds 70 symbols |
+| DHL  | Address |  Must be no longer than 50 characters |  Address exceeds 50 symbols  |
 
 ## How to cancel an order
 >`POST /CancelOrder`
