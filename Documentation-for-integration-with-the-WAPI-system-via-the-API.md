@@ -1371,6 +1371,9 @@ token: <a guid, provided specially for you>
 >`POST /CreateProducts`
  
 
+Products created will be in Draft status.
+After creation, products must be approved by our logistics team. You need to submit the product for approval via our UI.
+
 **Headers:**
 ```text
 content-type: application/json
