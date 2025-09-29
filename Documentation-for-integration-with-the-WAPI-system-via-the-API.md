@@ -440,6 +440,8 @@ The validation rules at each level are listed below (will be updated over time).
 | Packeta  | City  |  Must be no longer than 32 characters   |  City exceeds 32 symbols  |
 | Overseas Express  | Address  |  Must be no longer than 70 characters   |  Address exceeds 70 symbols |
 | DHL  | Address |  Must be no longer than 50 characters |  Address exceeds 50 symbols  |
+| TIPSA  | Address |  Must be no longer than 45 characters |  Address exceeds 45 symbols  |
+| TIPSA  | Full name |  Must be no longer than 45 characters |  Full name exceeds 45 symbols  |
 
 ## How to cancel an order
 >`POST /CancelOrder`
