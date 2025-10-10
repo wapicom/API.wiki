@@ -442,6 +442,7 @@ The validation rules at each level are listed below (will be updated over time).
 | DHL  | Address |  Must be no longer than 50 characters |  Address exceeds 50 symbols  |
 | TIPSA  | Address |  Must be no longer than 45 characters |  Address exceeds 45 symbols  |
 | TIPSA  | Full name |  Must be no longer than 45 characters |  Full name exceeds 45 symbols  |
+| CorreosExpress  | Full name |  Must be no longer than 40 characters |  Full name exceeds 40 symbols  |
 
 ## How to cancel an order
 >`POST /CancelOrder`
