@@ -443,6 +443,8 @@ The validation rules at each level are listed below (will be updated over time).
 | TIPSA  | Address |  Must be no longer than 45 characters |  Address exceeds 45 symbols  |
 | TIPSA  | Full name |  Must be no longer than 45 characters |  Full name exceeds 45 symbols  |
 | CorreosExpress  | Full name |  Must be no longer than 40 characters |  Full name exceeds 40 symbols  |
+| CorreosExpress  | Email |  Must be no longer than 75 characters |  Full name exceeds 75 symbols  |
+
 
 ## How to cancel an order
 >`POST /CancelOrder`
