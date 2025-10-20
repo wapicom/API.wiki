@@ -371,7 +371,14 @@ token: <a guid, provided specially for you>
 }
 ```
 
+## How to edit order to WAPI
 
+You can make changes to your order using the method described above if the order has one of the following statuses:
+
+* Draft
+* New
+* Error
+* Out of stock
 
 ## Validation rules
 
