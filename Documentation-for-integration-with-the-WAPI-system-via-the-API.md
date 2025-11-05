@@ -451,6 +451,7 @@ The validation rules at each level are listed below (will be updated over time).
 | TIPSA  | Full name |  Must be no longer than 45 characters |  Full name exceeds 45 symbols  |
 | CorreosExpress  | Full name |  Must be no longer than 40 characters |  Full name exceeds 40 symbols  |
 | CorreosExpress  | Email |  Must be no longer than 75 characters |  Email exceeds 75 symbols  |
+| Evri  | Shipment label comment |  Not accepted |  -  |
 
 
 ## How to cancel an order
