@@ -825,7 +825,7 @@ token: <a guid, provided specially for you>
 
 If you need to get a webhook when order status is changed, please contact Wapi IT department.  You will need to provide us with the URL where we should send the them.
 
-We send webhooks when statuses change (to Error, In Transit, Returning, Delivered, Returned to Sender) and when Trouble statuses occur (the list of Trouble statuses is separate and can also be found in the documentation).
+We send webhooks when statuses change (to New, Out of Stock, Error, In Transit, Returning, Delivered, Returned to Sender) and when Trouble statuses occur (the list of Trouble statuses is separate and can also be found in the documentation).
 If we receive status code 200 in response, then we consider it accepted.
 
 >`/NotificateByWebHook`
