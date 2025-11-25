@@ -458,6 +458,8 @@ The validation rules at each level are listed below (will be updated over time).
 | CorreosExpress  | Full name |  Must be no longer than 40 characters |  Full name exceeds 40 symbols  |
 | CorreosExpress  | Email |  Must be no longer than 75 characters |  Email exceeds 75 symbols  |
 | Evri  | Shipment label comment |  Not accepted |  -  |
+| SPS  | Address |  Must be no longer than 70 characters |  Address exceeds 70 symbols  |
+| SPS  | Full name |  Must be no longer than 35 characters |  Full name exceeds 35 symbols  |
 
 
 ## How to cancel an order
