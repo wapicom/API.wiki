@@ -161,6 +161,12 @@ Link to the production user interface: https://ui.wapi.com/ (please ask your man
 ## How to send order to WAPI
 >`POST /CreateOrder`
 
+**Please note:**
+
+We do not recommend uploading orders between 23:30 and 01:15 (Riga time).
+During this period, scheduled system maintenance and routine data-processing tasks may occur. Uploading orders within this window can lead to delays, incomplete processing, or temporary data inconsistencies.
+For the most reliable performance, please schedule order uploads outside the 23:30–01:15 timeframe.
+
 **Headers:**
 ```text
 content-type: application/json
