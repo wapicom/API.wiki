@@ -156,6 +156,8 @@ Link to the production user interface: https://ui.wapi.com/ (please ask your man
 | UKWH1   | United Kingdom | DPD |
 | UKWH1   | United Kingdom | Evri |
 | USWH1   | USA | UPS |
+| SKWH2   | Slovakia | SPS |
+| SKWH2   | Austria | SPS |
   
 
 ## How to send order to WAPI
