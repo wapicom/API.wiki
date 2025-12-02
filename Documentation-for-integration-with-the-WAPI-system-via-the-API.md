@@ -1260,36 +1260,17 @@ Currently this option works like this:
 
 Note: some courier service provide personal account where a seller can manage parcels. Usually personal accounts are created for big sellers with a large number of orders. In this case for such clients and such courier service the function of passing instructions to Wapi system is forbidden. 
 
-In the table below you can see available methods and who will receive your instruction:
+In the table below, you can see the methods that are not available for sending comments:
 
 | WH + CS | Processing way | Available options | 
 | ------------- | ------------- | ------------- |
-| GRWH1 + ACS/BIZCourier/CityCourier/Elta GR/Green Courier/Pack-man courier/One Courier/BoxNow | By email to Wapi logistics team  | Redelivery to the same address;Redelivery to another address;Storage at courier agency;Delivery back to the sender  |
-| CYWH1 + ACS | By email to Wapi logistics team  | Redelivery to the same address;Redelivery to another address;Storage at courier agency;Delivery back to the sender  |
-| ITWH2 + PostAT/GLS/BRT | By email to Wapi logistics team  | Redelivery to the same address;Redelivery to another address;Storage at courier agency;Delivery back to the sender  |
-| ITWH5 + GLS | To Warehouse by API  | Redelivery to the same address;Redelivery to another address;Storage at courier agency;Delivery back to the sender  |
-| ITWH6 + SDA | To Warehouse by API  | Redelivery to the same address;Redelivery to another address;Storage at courier agency;Delivery back to the sender  |
-| ITWH6 + BRT | By email  to Wapi logistics team  | Redelivery to the same address;Redelivery to another address;Storage at courier agency;Delivery back to the sender  |
-| ESWH3 + CEX | To Warehouse by API  | Redelivery to the same address;Redelivery to another address;Storage at courier agency |
-| ESWH3 + Nacex  | By email  to Wapi logistics team | Redelivery to the same address;Redelivery to another address;Storage at courier agency;Delivery back to the sender  |
-| ESWH3 + SEUR  | By email  to Wapi logistics team | Redelivery to the same address;Redelivery to another address;Storage at courier agency;Delivery back to the sender  |
-| ESWH3 + CTT  | By email  to Wapi logistics team | Redelivery to the same address;Redelivery to another address;Storage at courier agency;Delivery back to the sender  |
-| ESWH3 + SEUR  | By email  to Wapi logistics team  | Redelivery to the same address;Redelivery to another address;Storage at courier agency;Delivery back to the sender  |
-| ESWH4  | Forbidden  | Forbidden  |
-| BGWH2 + FanCourier/Ekont/Packeta/Speedy/GLS  | By email  to the warehouse  | Redelivery to the same address;Redelivery to another address;Storage at courier agency;Delivery back to the sender  |
-| DEWH4 + UPS | By email to the warehouse  | Redelivery to the same address;Redelivery to another address;Storage at courier agency;Delivery back to the sender  |
 | DEWH4 + DHL | Forbidden  | Forbidden  |
-| PLWH1 + Packeta  | By email  to the courier service  | Redelivery to the same address;Redelivery to another address;Storage at courier agency;Delivery back to the sender  |
-| PLWH1 + DPD PL  | By email  to the courier service  | Redelivery to the same address;Redelivery to another address;Storage at courier agency;Delivery back to the sender  |
-| PLWH1 + Inpost | By email  to the courier service  | Redelivery to the same address;Redelivery to another address;Storage at courier agency;Delivery back to the sender  |
 | DEWH7 + GLS  | Forbidden  | Forbidden  |
 | DEWH7 + PostAT  | Forbidden  | Forbidden  |
 | DEWH7 + DHL  | Forbidden  | Forbidden  |
-| USWH1 + UPS US  | By email  to the warehouse  | Redelivery to the same address;Redelivery to another address;Storage at courier agency;Delivery back to the sender  |
-| SKWH2 + Packeta  | By email  to the courier service  | Redelivery to the same address;Redelivery to another address;Storage at courier agency;Delivery back to the sender  |
-| SKWH2 + DPD  | By email  to the courier service  | Redelivery to the same address;Redelivery to another address;Storage at courier agency;Delivery back to the sender  |
-| SKWH2 + GLS  | By email  to the courier service  | Redelivery to the same address;Redelivery to another address;Storage at courier agency;Delivery back to the sender  |
-| USWH1 + UPS  | By email  to the warehouse  | Redelivery to the same address;Redelivery to another address;Storage at courier agency;Delivery back to the sender  |
+| SKWH2 + SPS  | Forbidden  | Forbidden  |
+| SKWH2 + DHL  | Forbidden  | Forbidden  |
+
 
 **Headers:**
 ```text
