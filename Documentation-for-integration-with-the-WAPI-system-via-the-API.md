@@ -1266,6 +1266,9 @@ Here is a list of warehouse–courier service combinations where submitting comm
 | DEWH7 + DHL  | Forbidden  |
 | SKWH2 + SPS  | Forbidden  |
 | SKWH2 + DHL  | Forbidden  |
+| SKWH2 + SPS  | Forbidden  |
+| MXWH1 + TIUI  | Forbidden  |
+| MXWH1 + Merq  | Forbidden  |
 
 Note: some courier service provide personal account where a seller can manage parcels. Usually personal accounts are created for big sellers with a large number of orders. In this case for such clients and such courier service the function of passing instructions to Wapi system is forbidden. 
 
