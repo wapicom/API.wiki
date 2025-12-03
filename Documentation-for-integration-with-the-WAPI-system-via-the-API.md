@@ -1256,7 +1256,7 @@ token: <a guid, provided specially for you>
 You can send a comment using this method via the API or in your account’s UI for all warehouses and courier services.
 Please note that the exceptions listed below indicate cases where submitting a comment is not possible.
 
-In the table below, you can see the methods that are not available for sending comments:
+Here is a list of warehouse–courier service combinations where submitting comments is not available via the API or through the UI:
 
 | WH + CS | Available options | 
 | ------------- | ------------- |
