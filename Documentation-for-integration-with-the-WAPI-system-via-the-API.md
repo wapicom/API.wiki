@@ -1253,23 +1253,31 @@ token: <a guid, provided specially for you>
 ## How to send a comment to courier
 >`POST /SendCommentToCourierService
 
-Currently this option works like this: 
-- some of the warehouses/courier services allow to pass the instruction by API; your comment will be passed directly to warehouse/courier service by API
-- some of the warehouses/courier services are ready to receive instructions by email; your comment will be passed directly to warehouse/courier service email
-- if the warehouse/courier service doesn't allow to get instructions by API or by email, your comment will be sent to our logistics team (and the team pass your comment to the warehouse).
-
-Note: some courier service provide personal account where a seller can manage parcels. Usually personal accounts are created for big sellers with a large number of orders. In this case for such clients and such courier service the function of passing instructions to Wapi system is forbidden. 
+You can send a comment using this method via the API or in your account’s UI for all warehouses and courier services.
+Please note that the exceptions listed below indicate cases where submitting a comment is not possible.
 
 In the table below, you can see the methods that are not available for sending comments:
 
-| WH + CS | Processing way | Available options | 
-| ------------- | ------------- | ------------- |
-| DEWH4 + DHL | Forbidden  | Forbidden  |
-| DEWH7 + GLS  | Forbidden  | Forbidden  |
-| DEWH7 + PostAT  | Forbidden  | Forbidden  |
-| DEWH7 + DHL  | Forbidden  | Forbidden  |
-| SKWH2 + SPS  | Forbidden  | Forbidden  |
-| SKWH2 + DHL  | Forbidden  | Forbidden  |
+| WH + CS | Available options | 
+| ------------- | ------------- |
+| DEWH4 + DHL | Forbidden  |
+| DEWH7 + GLS  | Forbidden  |
+| DEWH7 + PostAT  | Forbidden  |
+| DEWH7 + DHL  | Forbidden  |
+| SKWH2 + SPS  | Forbidden  |
+| SKWH2 + DHL  | Forbidden  |
+
+Note: some courier service provide personal account where a seller can manage parcels. Usually personal accounts are created for big sellers with a large number of orders. In this case for such clients and such courier service the function of passing instructions to Wapi system is forbidden. 
+
+If you have a personal account with the courier service from the table for managing parcels, then for the following warehouse–courier combinations, submitting a comment via the API is also not possible.
+
+| WH + CS | Available options | 
+| ------------- | ------------- |
+| ESWH3 + CorreosExpress | Forbidden  |
+| ESWH3 + CTT  | Forbidden  |
+| ESWH4 + CorreosExpress  | Forbidden  |
+| ESWH4 + CTT  | Forbidden  |
+
 
 
 **Headers:**
