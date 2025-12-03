@@ -439,7 +439,7 @@ The validation rules at each level are listed below (will be updated over time).
 ### Courier service validation
 | CS name | Field | Requirements for this field | Error message | 
 | ----- | ------------- | ------------------------ | --------------------- |
-| Merq   | Address, FullName, County City |  Must be no longer than 50 characters  |  Address exceeds 50 symbols  |
+| Merq   | Address, FullName, County, City |  Must be no longer than 50 characters  |  Address exceeds 50 symbols  |
 | Nacex  | Address  |  Must be no longer than 60 characters  |  Address exceeds 60 symbols  |
 | Nacex  | Address  |  Shouldn't contain cyrillic symbols  |  Address contains cyrillic symbols  |
 | Nacex  | Receiver name  |  Shouldn't contain cyrillic symbols  |  Full name contains cyrillic symbols |
