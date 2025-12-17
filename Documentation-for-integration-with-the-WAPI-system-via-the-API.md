@@ -1564,22 +1564,22 @@ token: <a guid, provided specially for you>
 **Response:**
 ```js
 [
- {
-"latitude": "42.6951706",
-"ZipCode": "1000",
-"AdditionalInformation": {
-"locker": false
-},
-"name": "София Редута",
-"description": "1207",
-"addressenglish": " Sofia kv. Reduta ul. Blaga Dimitrova №23",
-"address": " София кв. Редута ул. Блага Димитрова №23",
-"cityenglish": "Sofia",
-"city": "София",
-"longitude": "23.3603415",
-"country": "BG",
-"id": "39811"
-},
+  {
+    "latitude": "42.6951706",
+    "ZipCode": "1000",
+    "AdditionalInformation": {
+      "locker": false
+    },
+    "name": "София Редута",
+    "description": "1207",
+    "addressenglish": "Sofia kv. Reduta ul. Blaga Dimitrova №23",
+    "address": "София кв. Редута ул. Блага Димитрова №23",
+    "cityenglish": "Sofia",
+    "city": "София",
+    "longitude": "23.3603415",
+    "country": "BG",
+    "id": "39811"
+  },
   {
     "ZipCode": "7000",
     "name": "Русе",
