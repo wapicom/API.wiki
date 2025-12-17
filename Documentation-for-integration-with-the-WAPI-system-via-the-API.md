@@ -1564,19 +1564,22 @@ token: <a guid, provided specially for you>
 **Response:**
 ```js
 [
-  {
-    "ZipCode": "8800",
-    "name": "Сливен Аксаков",
-    "description": "8801",
-    "addressenglish": " Sliven ul. General Dragomirov №10",
-    "address": " Сливен ул. Генерал Драгомиров №10 К-с Париж вътрешна страна",
-    "cityenglish": "Sliven",
-    "city": "Сливен",
-    "longitude": "26.325332762", // longitude and latitude are available for the following CS: BoxNow, DPD, Ekont, Nacex, Packeta (from SKWH2), Speedy
-    "latitude": "42.666715391",
-    "country": "BG",
-    "id": "100"
-  },
+ {
+"latitude": "42.6951706",
+"ZipCode": "1000",
+"AdditionalInformation": {
+"locker": false
+},
+"name": "София Редута",
+"description": "1207",
+"addressenglish": " Sofia kv. Reduta ul. Blaga Dimitrova №23",
+"address": " София кв. Редута ул. Блага Димитрова №23",
+"cityenglish": "Sofia",
+"city": "София",
+"longitude": "23.3603415",
+"country": "BG",
+"id": "39811"
+},
   {
     "ZipCode": "7000",
     "name": "Русе",
