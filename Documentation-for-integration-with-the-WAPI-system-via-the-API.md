@@ -158,7 +158,8 @@ Link to the production user interface: https://ui.wapi.com/ (please ask your man
 | USWH1   | USA | UPS |
 | SKWH2   | Slovakia | SPS |
 | SKWH2   | Austria | SPS |
-  
+| MXWH1   | Mexico | Merq | 
+| MXWH1   | Mexico | TIUI |
 
 ## How to send order to WAPI
 >`POST /CreateOrder`
