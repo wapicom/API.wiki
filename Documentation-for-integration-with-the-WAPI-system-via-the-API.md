@@ -1550,8 +1550,6 @@ Available courier services to get pick-up points via API and perform deliveries 
 | Speedy              | yes                      | yes                       |
 | UPS                 | no                       | no                        |
 | Warenpost           | no                       | no                        |
-| TIUI                | yes                      | yes                       |
-| Merq                | yes                      | yes                       |
 
 
 **Headers:**
