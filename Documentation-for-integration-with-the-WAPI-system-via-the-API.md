@@ -90,6 +90,7 @@ Link to the production user interface: https://ui.wapi.com/ (please ask your man
 | ESWH5   | Spain |
 | UKWH1   | United Kingdom |
 | USWH1   | USA |
+| MXWH1   | Mexico |
 
 ## List of courier services
 | Code | Country | Courier service |
