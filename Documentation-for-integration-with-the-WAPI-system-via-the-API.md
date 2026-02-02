@@ -615,10 +615,6 @@ token: <a guid, provided specially for you>
 >`GET/POST /GetStatusHistory`
 
 Wapi can send you a webhook when the order contains a trouble status. If you need to get a webhook when trouble status occurs, please contact Wapi IT department. If we receive status code 200 in response, then we consider it accepted.
-• Only HTTP status code 200 considered successful
-• For any other status codes request is marked as failed, response body is not parsed
-
-After several consecutive unsuccessful attempts your IP address will be marked as invalid, permanently banned from the service
 
 
 **Headers:**
@@ -845,6 +841,11 @@ If you need to get a webhook when order status is changed, please contact Wapi I
 
 We send webhooks when statuses change (to New, Out of Stock, Error, In Transit, Returning, Delivered, Returned to Sender) and when Trouble statuses occur (the list of Trouble statuses is separate and can also be found in the documentation).
 If we receive status code 200 in response, then we consider it accepted.
+*  Only HTTP status code 200 considered successful
+*  For any other status codes request is marked as failed, response body is not parsed
+
+After several consecutive unsuccessful attempts your IP address will be marked as invalid, permanently banned from the service
+
 
 >`/NotificateByWebHook`
 
