@@ -287,6 +287,35 @@ token: <a guid, provided specially for you>
 ```
 
 ```js
+For Mexico:
+ "receiver": 
+{
+   "fullName": "Museo Maya de Cancún",
+   "address": "Benito Juárez, Zona Hotelera, Boulevard Kukulcán, Km 16.5",
+   "phone": "",
+   "email": "",
+   "country": "MX",
+   "zipCode": "77500",
+   "state_region": "Quintana Roo",
+   "county": "Benito Juárez",
+   "county_district": "Benito Juárez",
+   "city": "Cancún",
+   "city_subdivision": "Zona Hotelera",
+   "locality": "",
+   "street": "Boulevard Kukulcán",
+   "street_number": "Km 16.5",
+   "block_lot": "",
+   "building": "",
+   "unit": "",
+   "landmark": "",
+   "details": "",
+   "coordinates": {
+     "latitude": 21.07383,
+     "longitude": -86.77717
+  },
+```
+
+```js
 "pickUpPoint":                                           // All fields in this section are required if "selfCollect" field is true
   {
     "id":"NTM07M",                                       // Required,   (Type: String),   Сode of a pickup point
