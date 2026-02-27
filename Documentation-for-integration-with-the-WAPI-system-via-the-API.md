@@ -286,7 +286,7 @@ token: <a guid, provided specially for you>
   },
 ```
 
-For Mexico:
+_Please requests for Mexico orders in this format:_
 
 ```js
  "receiver": 
