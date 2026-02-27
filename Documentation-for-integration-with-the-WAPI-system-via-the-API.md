@@ -286,8 +286,9 @@ token: <a guid, provided specially for you>
   },
 ```
 
-```js
 For Mexico:
+
+```js
  "receiver": 
 {
    "fullName": "Museo Maya de Cancún",
