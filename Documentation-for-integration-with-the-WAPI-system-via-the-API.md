@@ -211,7 +211,7 @@ token: <a guid, provided specially for you>
       "discount":2.00,                                     // Optional,  (Type: Float),                       Amount of discount of this product line
       "tax":3.00,                                          // Optional,  (Type: Float),                       Amount of tax for this product line. If tax is not included in "cod" field, you need to specify "taxIncludedInPrice" field as False
       "total":18.00,                                       // Required,,  (Type: Float),                       Total amount = (price multiple quantity minus discount plus tax) of this product line. Required for customs zone orders. If this is a COD-order, "total" is equal to "cod" field
-      "cod":18.00,                                         // Optional,  (Type: Float),                       Amount of cash-on-delivery. Required for cash-on-delivery orders
+      "cod":18.00,                                         // Required for COD orders,  (Type: Float),                       Amount of cash-on-delivery. Required for cash-on-delivery orders
       "lineId":"1",                                        // Optional,  (Type: String, Integer),             Used when you need to send only specific lines from the order
       "additionalService":false                            // Optional,  (Type: Boolean - By default: false), Specify as true if it is an additional service (for example, additional packing material)
     },
@@ -496,6 +496,76 @@ The validation rules at each level are listed below (will be updated over time).
 | SPS  | Address |  Must be no longer than 70 characters |  Address exceeds 70 symbols  |
 | SPS  | Full name |  Must be no longer than 35 characters |  Full name exceeds 35 symbols  |
 
+### Comments on label
+<details>
+  <summary>Expand table</summary>
+  
+| Warehouse | CS name | Comment on label | Symbol limit | Additional |
+| --------- | ------- | ---------------- | ------------ | ---------- |
+| SKWH2 | DHL |  No  |    |    |
+| SKWH2 | Packeta | Yes |    |    |
+| SKWH2 | DPD |  Yes |    |    |
+| SKWH2 | GLS |  Yes |    |    |
+| SKWH2 | SPS |  No  |    |    |
+| ESWH5 | CorreosExpress |  Yes |  25  |    |
+| ESWH5 | TIPSA |  Yes |    |    |
+| ESWH5 | Nacex |  Yes |    |    |
+| DEWH4 | UPS |  No  |    |    |
+| DEWH4 | DHL |  No  |    |    |
+| SKWH1 | Hermes |  No  |    |  Ticket: Label comment  |
+| SKWH1 | Croatia Post |  No  |    |    |
+| SKWH1 | Packeta |  No  |    |    |
+| SKWH1 | DPD |  No  |    |    |
+| SKWH1 | GLS |  No  |    |    |
+| SKWH1 | PostAT |  No  |    |    |
+| SKWH1 | Slovenian Post |  No  |    |    |
+| SKWH1 | PPL |  No  |    |    |
+| SKWH1 | DHL |  No  |    |    |
+| SKWH1 | BRT |  No  |    |    |
+| SKWH1 | Speedy |  No  |    |    |
+| SKWH1 | Sameday |  No  |    |    |
+| SKWH1 | Cargus |  No  |    |    |
+| SKWH1 | Overseas Express |  No  |    |    |
+| SKWH1 | Colis Prive |  No  |    |    |
+| PLWH1 | DPD PL |  No  |    |    |
+| PLWH1 | InPost |  Yes |  min 107  |    |
+| PLWH1 | Packeta |  No  |    |    |
+| ESWH3 | CorreosExpress |  Yes |    |    |
+| ESWH3 | CTT |  Yes |  31  |    |
+| ESWH3 | Nacex |  Yes |  38  |    |
+| ESWH4 | CorreosExpress |  No  |    |  Ticket  |
+| ESWH4 | CTT |  No  |    |  WAPI Labels  |
+| ESWH4 | Nacex |  No  |    |    |
+| CYWH1 | ACS |  Yes |  150  |  Any comments entered in the comments/notes section of a shipment are visible to the carriers. You have approx. 150 characters for the delivery note. It is recommended to keep it short and concise, including only the essentials.  |
+| GRWH1 | ACS |  Yes |  150  |    |
+| GRWH1 | BIZCourier|  Yes |  150  |    |
+| GRWH1 | CityCourier |  Yes |  150  |    |
+| GRWH1 | Elta GR |  Yes |  150  |    |
+| GRWH1 | Green Courier |  Yes |  150  |    |
+| GRWH1 | Pack-man courier |  Yes |  150  |    |
+| GRWH1 | One Courier |  Yes |  150  |    |
+| GRWH1 | BoxNow |  Yes |  150  |    |
+| ITWH2 | PostAT|  Yes |  150  |    |
+| ITWH2 | GLS |  Yes |  150  |    |
+| ITWH2 | BRT |  Yes |  150  |    |
+| BGWH2 | Packeta |  Yes |  25 |    |
+| BGWH2 | FanCourier |  No |   |    |
+| BGWH2 | Ekont |  No |   |    |
+| BGWH2 | Speedy |  No |   |    |
+| BGWH2 | GLS |  -  |    |    |
+| DEWH7 | PostAt |  Yes  |   |  Usually, courier service is specified on the shipping label. Whether it is DPD, Warenpost, or Paket AT.  |
+| DEWH7 | Warenpost |  Yes  |   |    |
+| DEWH7 | DHL |  No |   |    |
+| DEWH7 | DPD |  Yes |   |    |
+| DEWH7 | GLS |  - |   |    |
+| ITWH6 | SDA |  Yes |  30  |    |
+| ITWH6 | BRT |  No |   |    |
+| UKWH1 | DPD |  No |    |    |
+| UKWH1 | Evri |  No |   |    |
+| MXWH1 | MERQ |  No |    |    |
+| MXWH1 | TIUI |  No |    |    |
+
+</details>
 
 ## How to cancel an order
 >`POST /CancelOrder`
