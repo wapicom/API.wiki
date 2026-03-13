@@ -291,26 +291,26 @@ _Please "receiver" for Mexico orders in this format:_
 ```js
  "receiver": 
 {
-   "fullName": "Museo Maya de Cancún",
-   "address": "Benito Juárez, Zona Hotelera, Boulevard Kukulcán, Km 16.5",
-   "phone": "",
-   "email": "",
-   "country": "MX",
-   "zipCode": "77500",
-   "state_region": "Quintana Roo",
-   "county": "Benito Juárez",
-   "county_district": "Benito Juárez",
-   "city": "Cancún",
-   "city_subdivision": "Zona Hotelera",
-   "locality": "",
-   "street": "Boulevard Kukulcán",
-   "street_number": "Km 16.5",
-   "block_lot": "",
-   "building": "",
-   "unit": "",                                           // Optional, (Type: String), Apartment, office, suite, room, or floor
-   "landmark": "",
-   "details": "",
-   "coordinates": {
+   "fullName": "Museo Maya de Cancún",                    // Required,  (Type: String).   Full name of the customer, max 40 symbols        
+   "address": "Benito Juárez, Zona Hotelera, Boulevard Kukulcán, Km 16.5", // Required.  (Type: String),   Street, building, apartment, etc. Recommended length - maximum 60 characters (depending on courier service)
+   "phone": "",                                           // Required,  (Type: String).   Customer's phone number
+   "email": "",                                           // Optional,  (Type: String).   Customer's email address, max 40 symbols. Required
+   "country": "MX",                                       // Required,  (Type: String).   Code of a country in Alpha-2 code
+   "zipCode": "77500",                                    // Required,  (Type: String).   Customer's zipcode
+   "state_region": "Quintana Roo",                        // Required for many countries. (Type: String), State / region / province / prefecture / territory.
+   "county": "Benito Juárez",                             // Optional but often required depending on country. (Type: String), County / district / municipio / prefecture-level area
+   "county_district": "Benito Juárez",                    // Optional but often required depending on country. (Type: String), County / district / municipio / prefecture-level area
+   "city": "Cancún",                                      // Required,  (Type: String). Name of the city. 
+   "city_subdivision": "Zona Hotelera",                   // Optional, (Type: String). Borough / sector / delegación / ward.
+   "locality": "",                                        // Optional, (Type: String). Smaller neighborhood or local administrative unit.
+   "street": "Boulevard Kukulcán",                        // Required, (Type: String). Street, avenue, block, or road name.
+   "street_number": "Km 16.5",                            // Required for most countries. House/building number.
+   "block_lot": "",                                       // Optional, (Type: String). Block, lot, land parcel, sub-block.
+   "building": "",                                        // Optional, (Type: String). Building, tower, complex, corporate building, section.
+   "unit": "",                                            // Optional, (Type: String). Apartment, office, suite, room, or floor
+   "landmark": "",                                        // Optional, (Type: String). Useful in regions with poor addressing systems.
+   "details": "",                                         // Optional, (Type: String). Additional instructions: entrance details, delivery notes, references, company name, etc.
+   "coordinates": {                                       // Optional, (Type: Object). GPS coordinates of the exact delivery point.
      "latitude": 21.07383,
      "longitude": -86.77717
   },
