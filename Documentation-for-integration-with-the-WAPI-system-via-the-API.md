@@ -307,7 +307,7 @@ _Please "receiver" for Mexico orders in this format:_
    "street_number": "Km 16.5",
    "block_lot": "",
    "building": "",
-   "unit": "",
+   "unit": "",                                            // Optional, (Type: String), Apartment, office, suite, room, or floor
    "landmark": "",
    "details": "",
    "coordinates": {
