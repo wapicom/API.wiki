@@ -495,7 +495,7 @@ The validation rules at each level are listed below (will be updated over time).
 | Evri  | Shipment label comment |  Not accepted |  -  |
 | SPS  | Address |  Must be no longer than 70 characters |  Address exceeds 70 symbols  |
 | SPS  | Full name |  Must be no longer than 35 characters |  Full name exceeds 35 symbols  |
-
+| GLS  | Comment |  Must be no longer than 58 characters |    |
 ### Comments on label
 <details>
   <summary>Expand table</summary>
