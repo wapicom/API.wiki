@@ -305,7 +305,7 @@ _Please fill in "Receiver" for Mexico orders in this format:_
    "city_subdivision": "Zona Hotelera",                   // Optional, (Type: String). Borough / sector / delegación / ward.
    "locality": "",                                        // Optional, (Type: String). Smaller neighborhood or local administrative unit.
    "street": "Boulevard Kukulcán",                        // Required, (Type: String). Street, avenue, block, or road name.
-   "street_number": "Km 16.5",                            // Required for most countries. House/building number.
+   "house_number": "Km 16.5",                             // Required for most countries. House/building number.
    "block_lot": "",                                       // Optional, (Type: String). Block, lot, land parcel, sub-block.
    "building": "",                                        // Optional, (Type: String). Building, tower, complex, corporate building, section.
    "unit": "",                                            // Optional, (Type: String). Apartment, office, suite, room, or floor
