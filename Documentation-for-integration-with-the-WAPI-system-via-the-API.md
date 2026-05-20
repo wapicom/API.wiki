@@ -299,7 +299,6 @@ _Please fill in "Receiver" for Mexico orders in this format:_
    "country": "MX",                                       // Required,  (Type: String).   Code of a country in Alpha-2 code
    "zipCode": "77500",                                    // Required,  (Type: String).   Customer's zipcode
    "state_region": "Quintana Roo",                        // Required for many countries. (Type: String), State / region / province / prefecture / territory.
-   "county": "Benito Juárez",                             // Optional but often required depending on country. (Type: String), County / district / municipio / prefecture-level area
    "county_district": "Benito Juárez",                    // Optional but often required depending on country. (Type: String), County / district / municipio / prefecture-level area
    "city": "Cancún",                                      // Required,  (Type: String). Name of the city. 
    "city_subdivision": "Zona Hotelera",                   // Optional, (Type: String). Borough / sector / delegación / ward.
