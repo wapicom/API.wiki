@@ -278,7 +278,11 @@ token: <a guid, provided specially for you>
     "fullName":"receiver's name",                         // Required,  (Type: String),   Full name of the customer, max 40 symbols
     "phone":"123456789",                                  // Required,  (Type: String),   Customer's phone number
     "email":"test@test.com",                              // Optional,  (Type: String),   Customer's email address, max 40 symbols. Required for some courier services.
-    "address":"Via Francesco II di Borbone, 14",          // Required,  (Type: String),   Street, building, apartment, etc. Recommended length - maximum 60 characters (depending on courier service)
+    "address":"Boulevard Kukulcán, 14",                   // Required,  (Type: String),   Street, building, apartment, etc. Recommended length - maximum 60 characters (depending on courier service)
+    "street": "Boulevard Kukulcán",                       // Required, (Type: String). Street, avenue, block, or road name.
+    "house_number": "14",                                 // Required, House number.
+    "building": "",                                       // Optional, (Type: String). Building, tower, complex, corporate building, section.
+    "unit": "",                                           // Optional, (Type: String). Apartment, office, suite, room, or floor
     "city":"Arco",                                        // Required,  (Type: String),   Name of the city. 
     "county":"TN",                                        // Required,  (Type: String),   Province/region. Required for orders to Italy, Romania, Bulgaria, Hungary. For orders to Italy, the province must be specified in the form of two characters. For orders to USA a state must be specified in the form of two characters.
     "country":"IT",                                       // Required,  (Type: String),   Code of a country in Alpha-2 code
