@@ -313,7 +313,7 @@ _Please fill in "Receiver" for Mexico orders in this format:_
    "building": "",                                        // Optional, (Type: String). Building, tower, complex, corporate building, section.
    "unit": "",                                            // Optional, (Type: String). Apartment, office, suite, room, or floor
    "landmark": "",                                        // Optional, (Type: String). Useful in regions with poor addressing systems.
-   "details": "",                                         // Optional, (Type: String). Additional instructions: entrance details, delivery notes, references, company name, etc.
+   "comment": "some comment ",                            // Optional, (Type: String - By default: ""), Recommended length - maximum 30 characters (depending on courier service), - Shipment label comment, for additional instructions: entrance details, delivery notes, references, company name, etc
    "coordinates": {                                       // Optional, (Type: Object). GPS coordinates of the exact delivery point.
      "latitude": 21.07383,
      "longitude": -86.77717
