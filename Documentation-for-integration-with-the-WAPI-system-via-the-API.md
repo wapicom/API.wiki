@@ -261,7 +261,7 @@ token: <a guid, provided specially for you>
 {
     "name":"CorreosExpress",                             // Optional, (Type: String), Name of preferred courier service. If the parcel can't be shipped by specified courier service, the system will decide which courier service will deliver the parcel. Ask your manager for more details.
     "mandatory":true,                                    // Optional, (Type: Boolean), If set to true - this courier service will be considered as priority
-    "lastMileService":"CEX-24"                           // Optional, (Type: String), If name of courierService is filled - Name of name of the agreed delivery method. Ask your manager for more details. Ignore this field if you have not agreed upon it
+    "lastMileService":"CEX-24"                           // Optional, (Type: String), This option is unavailable if courierService name is empty. Ignore this field if you have not agreed upon it. Ask your manager for more details.
 },  
 
 
