@@ -368,7 +368,7 @@ _Please fill in "Receiver" for Mexico orders in this format:_
   "success": true,
   "errorMessage": null,
   "warehouse": "ESWH3",
-  "antiFraudResult": {}                          // This is returned when the WAPIChecker type is set to "All orders", or when it is set to "Required by order" and "antiFraud": true is included in the order creation request.
+  "antiFraudResult": {}                          // Depends on the subscription type (described below). This is returned when the WAPIChecker type is set to "All orders", or when it is set to "Required by order" and "antiFraud": true is included in the order creation request.
   "statusInfo": "Rubiks cube twist",
   "data": {
     "uuid": "a8b38af4-110d-11ef-abc3-40b076915bcc",
@@ -384,7 +384,7 @@ _Please fill in "Receiver" for Mexico orders in this format:_
   "success": false,
   "errorMessage": null,
   "warehouse": null,
-  "antiFraudResult": {}                          // Depends on the subscription type (described below)
+  "antiFraudResult": {}                          // Depends on the subscription type (described below). This is returned when the WAPIChecker type is set to "All orders", or when it is set to "Required by order" and "antiFraud": true is included in the order creation request.
   "statusInfo": "Not enough stock",
   "data": {
     "uuid": "a8b38af4-110d-11ef-abc3-40b076915bcc",
@@ -400,7 +400,7 @@ _Please fill in "Receiver" for Mexico orders in this format:_
   "success": true,
   "errorMessage": null,
   "warehouse": "ESWH3",
-  "antiFraudResult": {}                          // Depends on the subscription type (described below)
+  "antiFraudResult": {}                          // Depends on the subscription type (described below). This is returned when the WAPIChecker type is set to "All orders", or when it is set to "Required by order" and "antiFraud": true is included in the order creation request.
   "statusInfo": "Rubiks cube twist",
   "data": {
     "uuid": null,
@@ -415,7 +415,7 @@ _Please fill in "Receiver" for Mexico orders in this format:_
 {
   "success": false,
   "errorMessage": "Validation error: incorrect zipcode",
-  "antiFraudResult": {}                          // Depends on the subscription type (described below)
+  "antiFraudResult": {}                          // Depends on the subscription type (described below). This is returned when the WAPIChecker type is set to "All orders", or when it is set to "Required by order" and "antiFraud": true is included in the order creation request.
   "warehouse": null,
   "statusInfo": null,
   "data": {
