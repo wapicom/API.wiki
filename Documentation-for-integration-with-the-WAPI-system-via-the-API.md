@@ -191,7 +191,7 @@ token: <a guid, provided specially for you>
     "externalNumber":"982782587RR"                         // Optional,  (Type: String, Integer - By default: ""), External order number from a marketplace or something like that
   },
 
-"antiFraud":true                                           // Optional, (Type: Boolean), Activate WAPIChecker for this order. Use only if type of WAPIChecker is 'Required by order' (should be managed in subscribtion settings) 
+"antiFraud":true                                           // Optional, (Type: Boolean), Activate WAPIChecker for this order. Use it only if the WAPIChecker type is set to "Required by order" (this should be managed in the subscription settings).
 "date":"2023-04-25T10:54:12",                              // Required,  (Type: String),                           String with a date of the order in UTC
 "taxIncludedInPrice":true,                                 // Optional,  (Type: Boolean - By default: true),       Used for the invoices for the orders to the customs zone. If you specify it as "false" - you need to fill "tax" field in the product line section
 "comment":"some comment ",                                 // Optional,  (Type: String - By default: ""),          Shipment label comment, Recommended length - maximum 30 characters (depending on courier service)
@@ -368,7 +368,7 @@ _Please fill in "Receiver" for Mexico orders in this format:_
   "success": true,
   "errorMessage": null,
   "warehouse": "ESWH3",
-  "antiFraudResult":depends on subscription type (described below)
+  "antiFraudResult": {}                          // depends on the subscription type (described below)
   "statusInfo": "Rubiks cube twist",
   "data": {
     "uuid": "a8b38af4-110d-11ef-abc3-40b076915bcc",
@@ -384,6 +384,7 @@ _Please fill in "Receiver" for Mexico orders in this format:_
   "success": false,
   "errorMessage": null,
   "warehouse": null,
+  "antiFraudResult": {}                          // depends on the subscription type (described below)
   "statusInfo": "Not enough stock",
   "data": {
     "uuid": "a8b38af4-110d-11ef-abc3-40b076915bcc",
@@ -399,6 +400,7 @@ _Please fill in "Receiver" for Mexico orders in this format:_
   "success": true,
   "errorMessage": null,
   "warehouse": "ESWH3",
+  "antiFraudResult": {}                          // depends on the subscription type (described below)
   "statusInfo": "Rubiks cube twist",
   "data": {
     "uuid": null,
@@ -413,6 +415,7 @@ _Please fill in "Receiver" for Mexico orders in this format:_
 {
   "success": false,
   "errorMessage": "Validation error: incorrect zipcode",
+  "antiFraudResult": {}                          // depends on the subscription type (described below)
   "warehouse": null,
   "statusInfo": null,
   "data": {
@@ -422,18 +425,19 @@ _Please fill in "Receiver" for Mexico orders in this format:_
 "status": null
 }
 ```
-
-If AntiFraud subsription type is "Detailed Scoring & Recommendation Check", then answer for antiFraudResult is:
+### WAPIChecker result
+```js
+//If the AntiFraud subscription type is "Detailed Scoring & Recommendation Check", then the response for antiFraudResult is:
 {
 "subscription": "Detailed Scoring & Recommendation Check",
-"zone": "Red",        // possible "Grey", "Yellow", "Green", "Red" 
-"action": "Allow",    // possible "Allow", "Block"
-"status": "Red zone", // info about current zone (can be managed in your subscription settings)
+"zone": "Red",                    // "Grey", "Yellow", "Green", "Red" 
+"action": "Allow",                //  "Allow", "Block"
+"status": "Red zone",             // Information about the current zone (can be managed in your subscription settings)
 "antiFraudResult": {
-"ordersCount": 5,     // orders count by the phone number
-"succesfull": 1,      // delivered orders
-"failure": 4,         // returned orders
-"ransom": 20,         // buyout in %
+"ordersCount": 5,                 // Orders count by the phone number
+"succesfull": 1,                  // Delivered orders
+"failure": 4,                     // Returned orders
+"ransom": 20,                     // Buyout in %
 "averageCheck": 82.4, 
 "averageProductsCount": 2.8, 
 "productsTypes": {
@@ -458,8 +462,11 @@ If AntiFraud subsription type is "Detailed Scoring & Recommendation Check", then
 }
 }
 }
+```
 
-If AntiFraud subsription type is "Advanced Сheck", then answer for antiFraudResult is:
+
+```js
+//If AntiFraud subsription type is "Advanced Сheck", then answer for antiFraudResult is:
 {
 "subscription": "Advanced Сheck",
 "zone": "Red",
@@ -483,8 +490,9 @@ If AntiFraud subsription type is "Advanced Сheck", then answer for antiFraudRes
 "averageProductsCount": 4.29
 }
 }
-
-If AntiFraud subsription type is "Standard Check", then answer for antiFraudResult is:
+```
+```js
+//If AntiFraud subsription type is "Standard Check", then answer for antiFraudResult is:
 
 {
 "subscription": "Standard Check",
@@ -492,7 +500,7 @@ If AntiFraud subsription type is "Standard Check", then answer for antiFraudResu
 "action": "Allow",
 "status": "Red zone"
 }
-
+```
 
 ## How to edit order to WAPI
 
