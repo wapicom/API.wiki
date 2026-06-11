@@ -144,21 +144,26 @@ Link to the production user interface: https://ui.wapi.com/ (please ask your man
 | SKWH2   | Slovakia | DPD |
 | SKWH2   | Slovakia | GLS |
 | SKWH2   | Slovakia | DHL |
+| SKWH2   | Slovakia | SPS |
+| SKWH2   | Austria | SPS |
 | ESWH3   | Spain | CorreosExpress |
 | ESWH3   | Spain | MRW |
 | ESWH3   | Spain | SEUR |
 | ESWH3   | Spain | CTT |
 | ESWH3   | Spain | Nacex |
+| ESWH3   | Spain | GLS |
 | ESWH4   | Spain | CorreosExpress |
 | ESWH4   | Spain | CTT |
 | ESWH4   | Spain | Nacex |
+| ESWH4   | Spain | GLS |
 | ESWH5   | Spain |  TIPSA |
 | ESWH5   | Spain | CorreosExpress |
+| ESWH5   | Spain | Nacex |
+| ESWH5   | Spain | CTT |
 | UKWH1   | United Kingdom | DPD |
 | UKWH1   | United Kingdom | Evri |
+| UKWH1   | United Kingdom | Royal Mail |
 | USWH1   | USA | UPS |
-| SKWH2   | Slovakia | SPS |
-| SKWH2   | Austria | SPS |
 | MXWH1   | Mexico | Merq | 
 | MXWH1   | Mexico | TIUI |
 
