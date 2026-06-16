@@ -435,7 +435,7 @@ _Please fill in "Receiver" for Mexico orders in this format:_
 "status": "Red zone",             // Information about the current zone (can be managed in your subscription settings)
 "antiFraudResult": {
 "ordersCount": 5,                 // Orders count by the phone number
-"succesfull": 1,                  // Delivered orders
+"successfull": 1,                  // Delivered orders
 "failure": 4,                     // Returned orders
 "ransom": 20,                     // Buyout in %
 "averageCheck": 82.4, 
@@ -443,7 +443,7 @@ _Please fill in "Receiver" for Mexico orders in this format:_
 "productsTypes": {
 "Supplements & Vitamins ": {
 "ordersCount": 1,
-"succesfull": 0,
+"successfull": 0,
 "failure": 1,
 "ransom": 0,
 "averageCheck": 0,
@@ -452,7 +452,7 @@ _Please fill in "Receiver" for Mexico orders in this format:_
 },
 "Potency": {
 "ordersCount": 5,
-"succesfull": 1,
+"successfull": 1,
 "failure": 4,
 "ransom": 20,
 "averageCheck": 82.4,
@@ -474,7 +474,7 @@ _Please fill in "Receiver" for Mexico orders in this format:_
 "status": "Red zone",
 "antiFraudResult": {
 "ordersCount": 34,
-"succesfull": 1,
+"successfull": 1,
 "failure": 33,
 "ransom": 3,
 "productsTypes": [
