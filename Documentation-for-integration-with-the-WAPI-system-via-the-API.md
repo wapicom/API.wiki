@@ -1804,3 +1804,23 @@ token: <a guid, provided specially for you>
   }
 ]
 ```
+
+## How to check phone number by WAPIChecker
+>`POST /AntiFraudByPhoneNumber
+
+**Headers:**
+```text
+content-type: application/json
+token: <a guid, provided specially for you>
+```
+**Body:**
+```js
+{
+    "phoneNumber":"+351XXXXXXXXX", /// Phone number
+    "country": "PT"                /// Country code
+}
+```
+**Response:**
+see WAPIChecker result
+
+
