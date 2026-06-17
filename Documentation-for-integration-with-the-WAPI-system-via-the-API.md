@@ -1821,6 +1821,6 @@ token: <a guid, provided specially for you>
 }
 ```
 **Response:**
-see WAPIChecker result
+see [WAPIChecker result](https://github.com/wapicom/API/wiki/Documentation-for-integration-with-the-WAPI-system-via-the-API#wapichecker-result)
 
 
