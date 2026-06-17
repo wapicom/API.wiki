@@ -403,7 +403,7 @@ _Please fill in "Receiver" for Mexico orders in this format:_
   "antiFraudResult": {}                          // Depends on the subscription type (described below). This is returned when the WAPIChecker type is set to "All orders", or when it is set to "Required by order" and "antiFraud": true is included in the order creation request.
   "statusInfo": "Rubiks cube twist",
   "data": {
-    "uuid": null,
+    "uuid": "a8b38af4-110d-11ef-abc3-40b076915bcc",
     "wapiTrackingNumber": "WH0001338999"
 },
 "status": "On hold"
