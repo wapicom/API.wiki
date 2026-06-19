@@ -72,6 +72,9 @@ Link to the production user interface: https://ui.wapi.com/ (please ask your man
 * SMS to customer was sent
 
 ## Codes of warehouses
+<details>
+  <summary>Expand table</summary>
+
 | Code | Country |
 | ------------- | ------------- |
 |  CYWH1 | Cyprus |
@@ -92,7 +95,12 @@ Link to the production user interface: https://ui.wapi.com/ (please ask your man
 | USWH1   | USA |
 | MXWH1   | Mexico |
 
+</details>
+
 ## List of courier services
+<details>
+  <summary>Expand table</summary>
+
 | Code | Country | Courier service |
 | ------------- | ------------- | ------------- |
 |  CYWH1 | Cyprus | ACS |
@@ -166,6 +174,8 @@ Link to the production user interface: https://ui.wapi.com/ (please ask your man
 | USWH1   | USA | UPS |
 | MXWH1   | Mexico | Merq | 
 | MXWH1   | Mexico | TIUI |
+
+</details>
 
 ## How to send order to WAPI
 >`POST /CreateOrder`
@@ -510,6 +520,65 @@ _Please fill in "Receiver" for Mexico orders in this format:_
 }
 ```
 
+### Payment by Link
+**1.** The POST request is executed in the same way with the data you transfer to our database.
+[API access guide](https://github.com/wapicom/API/wiki/Documentation-for-integration-with-the-WAPI-system-via-the-API#api-access)
+The project_id and token (sent separately) are changed after launch.
+Header methods:
+- CreatePaymentLink is needed to obtain the link
+- RefundPayment is needed to refund money (we proceed to this after a successful payment test)
+                  
+**2. Body request:**
+```js
+{
+"operation_type": "charge",           // two options: "charge" and "refund"
+"project_id": "ХХХХХ",                // provided by WAPI and is separate for each direction (e.g., different currencies or the need to separate by certain criteria)
+"order_id": "CP2077"                  // your unique order number for client payment (within the project)
+"paymentSystem": "Exactly",
+"external_id": "123456",
+"amount": 99.99,
+"currency": "EUR",
+"language": "es",                     // 2 characters, e.g.: "es", "en", "de". Available languages as of ​​today: cs, de, el, en, es, et, fr, he, it, lt, lv, pl, pt, ru, sk, th, tr, ro
+"description": "Order #123456",
+"country": "ES",                      // 2 characters
+"customer": {
+     "phone": "+1234567890",
+     "name": "John Connor"
+            "email": "wq@wjj.com"
+},                                    // customer: In some countries and systems an email address is required. The test phone number must be valid and in the correct format (the system will not accept "+1234567890")
+"expire_at": "2025-06-19T20:00:00Z",  // Link expiration time - 30 min by default if not specified. Two options: lifetime (number in seconds) and expire_at (date of expiration)
+"test_mode":true                      // for testing; a special set of credentials and identifiers is also used
+}
+```
+
+**3. Request response**
+400 - error (with error text)
+200 - success:
+```js
+{
+"ReturnURL": "https://checkout.exactly.com/payment/9f674cdd-1afc-4df4-aad2-3d59e857f564",
+"StatusCode": 200,
+"transaction_id": "9f674cdd-1afc-4df4-aad3-3d59e857f562"
+}
+```
+
+**4.** Before starting the tests, we require your webhook address.
+Webhook sample:
+```js
+{
+"additionalInfo": "success",
+"reference": "123456",
+"Status": "Paid",
+"Period": "2025-07-19T09:40:54",
+"ClientSettingsID": "9f48e887-39d6-4361-99de-1ae2bfe51337",
+"transactionId": "9f6d4dc1-d529-458a-ad9c-81e2a3700f01"
+}
+```
+
+**reference** = your **external_id**
+The webhook response code should always be "200". If not "200" - there may be issues with your server and we will try sending the webhook again. **We do not analyze webhook responses**: if you send something like "Order not found" or "incorrect amount," it will be ignored. If an order was not found, do not send a response with a code other than "200" when you receive a webhook. The webhook's purpose is to inform you and if there is an issue with the data, please contact support.
+
+
 ## How to edit order to WAPI
 
 You can make changes to your order using the method described above if the order has one of the following statuses:
@@ -529,6 +598,9 @@ Wapi has 3-level validation. This means that the order is validated by three sou
 The validation rules at each level are listed below (will be updated over time).
 
 ### Wapi validation
+<details>
+  <summary>Expand table</summary>
+
 | Error message | What this error means |
 | ------------- | ------------- |
 | Cod amount < 0  | COD amount can't be < 0  |
@@ -556,7 +628,11 @@ The validation rules at each level are listed below (will be updated over time).
 | In line [] Cod < 0 | "Cod" field in line items can't be < 0 | 
 | In line [] Cod < 0 | "Cod" field in line items can't be < 0 | 
 
+</details>
+
 ###  Warehouse validation
+<details>
+  <summary>Expand table</summary>
 
 | Warehouse code | Field | Requirements for this field | Error message |
 | ----- | ------------- | ------------------------ | --------------------- |
@@ -567,7 +643,12 @@ The validation rules at each level are listed below (will be updated over time).
 | DEWH4  | City  |  Must be no longer than 35 characters   |  City exceeds 35 symbols  |
 | GRWH1  | Receiver name  |  Shouldn't contain cyrillic symbols  |  Full name contains cyrillic symbols |
 
+</details>
+
 ### Courier service validation
+<details>
+  <summary>Expand table</summary>
+
 | CS name | Field | Requirements for this field | Error message | 
 | ----- | ------------- | ------------------------ | --------------------- |
 | Merq   | Address, FullName, County, City |  Must be no longer than 250 characters  |  Address exceeds 250 symbols  |
@@ -595,6 +676,9 @@ The validation rules at each level are listed below (will be updated over time).
 | SPS  | Address |  Must be no longer than 70 characters |  Address exceeds 70 symbols  |
 | SPS  | Full name |  Must be no longer than 35 characters |  Full name exceeds 35 symbols  |
 | GLS  | Comment |  Must be no longer than 58 characters |    |
+
+</details>
+
 ### Comments on label
 <details>
   <summary>Expand table</summary>
@@ -1716,7 +1800,10 @@ token: <a guid, provided specially for you>
 ## How to get a list of pickup points from WAPI
 >`GET /GetPickupPointsList
 
-Available courier services to get pick-up points via API and perform deliveries to pick-up points is listed below.  
+Available courier services to get pick-up points via API and perform deliveries to pick-up points is listed below.
+<details>
+  <summary>Expand table</summary>
+
 | Courier service      | Delivery to pick-up points | Pickup points list by API |
 |----------------------|--------------------------|---------------------------|
 | ACS                 | yes                      | no                        |
@@ -1758,6 +1845,7 @@ Available courier services to get pick-up points via API and perform deliveries 
 | TIUI                | no                       | no                        |
 | Merq                | no                       | no                        |
 
+</details>
 
 **Headers:**
 ```text
