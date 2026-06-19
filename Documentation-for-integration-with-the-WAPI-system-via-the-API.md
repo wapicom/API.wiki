@@ -578,6 +578,16 @@ Webhook sample:
 **reference** = your **external_id**
 The webhook response code should always be "200". If not "200" - there may be issues with your server and we will try sending the webhook again. **We do not analyze webhook responses**: if you send something like "Order not found" or "incorrect amount," it will be ignored. If an order was not found, do not send a response with a code other than "200" when you receive a webhook. The webhook's purpose is to inform you and if there is an issue with the data, please contact support.
 
+List of payment statuses:
+* Cancelled
+* Chargeback
+* Expired
+* Failed
+* Paid
+* Partially_refunded
+* Pending
+* Processing
+* Refunded
 
 ## How to edit order to WAPI
 
