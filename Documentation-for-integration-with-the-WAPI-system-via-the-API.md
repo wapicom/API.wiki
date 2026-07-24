@@ -294,7 +294,9 @@ token: <a guid, provided specially for you>
  
 
 ```
+
 **Note:** The address field must continue to be populated as before — as a single string containing the complete address, including the street name, house/building number, apartment/unit (if applicable), and any other relevant address details. This field remains mandatory and is used as the primary aggregated address field.
+
 
 ```js
 "receiver": 
