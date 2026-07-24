@@ -297,6 +297,8 @@ token: <a guid, provided specially for you>
 
 
 ```js
+**Note:** The address field must continue to be populated as before — as a single string containing the complete address, including the street name, house/building number, apartment/unit (if applicable), and any other relevant address details. This field remains mandatory and is used as the primary aggregated address field.
+
 "receiver": 
   {  
     "fullName":"receiver's name",                         // Required,  (Type: String),   Full name of the customer, max 40 symbols
