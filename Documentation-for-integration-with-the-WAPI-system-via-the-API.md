@@ -93,7 +93,7 @@ Link to the production user interface: https://ui.wapi.com/ (please ask your man
 | ITWH7   | Italy  |
 | PLWH1   | Poland |
 | BGWH2   | Romania |
-| ROWH01  | Romania |
+| ROWH1   | Romania |
 | BGWH4   | Bulgaria |
 | SKWH1   | Slovakia |
 | SKWH2   | Slovakia |
