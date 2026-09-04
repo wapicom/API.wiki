@@ -88,9 +88,7 @@ Link to the production user interface: https://ui.wapi.com/ (please ask your man
 | GRWH1    | Greece|
 | DEWH4   | Germany|
 | DEWH7   | Germany|
-| ITWH2   | Italy |
 | ITWH6   | Italy |
-| ITWH7   | Italy  |
 | PLWH1   | Poland |
 | ROWH1   | Romania |
 | BGWH2   | Romania |
@@ -101,7 +99,6 @@ Link to the production user interface: https://ui.wapi.com/ (please ask your man
 | ESWH4   | Spain |
 | ESWH5   | Spain |
 | UKWH1   | United Kingdom |
-| USWH1   | USA |
 | MXWH1   | Mexico |
 
 </details>
@@ -137,11 +134,28 @@ Link to the production user interface: https://ui.wapi.com/ (please ask your man
 | PLWH1   | Poland | InPost |
 | PLWH1   | Poland | Allegro |
 | PLWH1   | Poland | Packeta |
+| ROWH1   | Romania| Cargus  |
+| ROWH1   | Romania| Sameday |
+| ROWH1   | Romania| GLS     |
+| ROWH1   | Romania| FanCourier |
+| ROWH1   | Romania| Pigeon Express |
+| ROWH1   | Romania| Speedy  |
+| ROWH1   | Romania| ExpressOne |
+| ROWH1   | Romania| ACS     |
+| ROWH1   | Romania| Elta GR |
+| ROWH1   | Romania| Geniki  |
 | BGWH2   | Romania | FanCourier |
 | BGWH2   | Romania | Ekont |
 | BGWH2   | Romania | Packeta |
 | BGWH2   | Romania | Speedy |
 | BGWH2   | Romania | GLS |
+| BGWH4   | Bulgaria | Cargus  |
+| BGWH4   | Bulgaria | Sameday |
+| BGWH4   | Bulgaria | GLS     |
+| BGWH4   | Bulgaria | FanCourier |
+| BGWH4   | Bulgaria | Pigeon Express |
+| BGWH4   | Bulgaria | Speedy  |
+| BGWH4   | Bulgaria | ExpressOne |
 | SKWH1   | Slovakia | Hermes |
 | SKWH1   | Slovakia | Croatia Post |
 | SKWH1   | Slovakia | Packeta |
