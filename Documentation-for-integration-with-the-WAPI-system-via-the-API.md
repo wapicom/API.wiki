@@ -120,16 +120,11 @@ Link to the production user interface: https://ui.wapi.com/ (please ask your man
 | GRWH1    | Greece| BoxNow |
 | DEWH4   | Germany| DHL |
 | DEWH4   | Germany| UPS |
-| DEWH7   | Germany| Warenpost |
 | DEWH7   | Germany| DHL |
-| DEWH7   | Germany| GLS |
 | DEWH7   | Germany| PostAT |
 | DEWH7   | Germany| DPD |
-| ITWH2   | Italy | PostAT |
-| ITWH2   | Italy | GLS |
-| ITWH2   | Italy | BRT |
 | ITWH6   | Italy | SDA |
-| ITWH7   | Italy  | GLS |
+| ITWH6   | Italy | BRT |
 | PLWH1   | Poland | DPD PL |
 | PLWH1   | Poland | InPost |
 | PLWH1   | Poland | Allegro |
@@ -178,8 +173,7 @@ Link to the production user interface: https://ui.wapi.com/ (please ask your man
 | SKWH2   | Slovakia | SPS |
 | SKWH2   | Austria | SPS |
 | ESWH3   | Spain | CorreosExpress |
-| ESWH3   | Spain | MRW |
-| ESWH3   | Spain | SEUR |
+| ESWH3   | Spain | GLS |
 | ESWH3   | Spain | CTT |
 | ESWH3   | Spain | Nacex |
 | ESWH3   | Spain | GLS |
@@ -194,9 +188,9 @@ Link to the production user interface: https://ui.wapi.com/ (please ask your man
 | UKWH1   | United Kingdom | DPD |
 | UKWH1   | United Kingdom | Evri |
 | UKWH1   | United Kingdom | Royal Mail |
-| USWH1   | USA | UPS |
 | MXWH1   | Mexico | Merq | 
 | MXWH1   | Mexico | TIUI |
+| MXWH1   | Mexico | Coordinatora |
 
 </details>
 
