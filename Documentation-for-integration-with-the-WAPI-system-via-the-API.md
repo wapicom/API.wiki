@@ -1652,16 +1652,6 @@ After creation, products must be approved by our logistics team. You need to sub
 content-type: application/json
 token: <a guid, provided specially for you>
 ```
-**Body:**
-```js
-[
-  {
-    "id":"336445",                                             // Required, (Type:String, Integer),           ID of the product in your system
-    "description":"some text",                                 // Required, (Type:String),                    Description of the product, only numbers, Latin alphabet and symbols: -+_.,:;!?*'"%&#()[]
-    "fullDescription":"some text",                             // Required, (Type:String),                    Extra information about the product, only numbers, Latin alphabet and symbols: -+_.,:;!?*'"%&#()[]
-    "sku":"DERM-62",                                           // Required, (Type:String),                    Product SKU
-    "Category"                                                 // Required, (Type:String),                    Product category must be strictly one of the following: "Cosmetics", "Food group", "Nutra/Supplements", "Physical Products", "Others"
-    "Product type"                                             // Required, (Type:String),                    Product type is dependant on the Product Category field. "Product type" must match "Category": 
 <details>
   <summary>"Category" - "Product type" dependency table: </summary>
   
@@ -1694,7 +1684,17 @@ token: <a guid, provided specially for you>
 |               |              | Weight loss            |    |  |
 
 </details>
-
+```
+**Body:**
+```js
+[
+  {
+    "id":"336445",                                             // Required, (Type:String, Integer),           ID of the product in your system
+    "description":"some text",                                 // Required, (Type:String),                    Description of the product, only numbers, Latin alphabet and symbols: -+_.,:;!?*'"%&#()[]
+    "fullDescription":"some text",                             // Required, (Type:String),                    Extra information about the product, only numbers, Latin alphabet and symbols: -+_.,:;!?*'"%&#()[]
+    "sku":"DERM-62",                                           // Required, (Type:String),                    Product SKU
+    "Category"                                                 // Required, (Type:String),                    Product category must be strictly one of the following: "Cosmetics", "Food group", "Nutra/Supplements", "Physical Products", "Others"
+    "Product type"                                             // Required, (Type:String),                    Product type is dependant on the Product Category field. **"Product type" must match "Category"; see the "Category" - "Product type" dependency table fo reference**
     "skuAdditional":"Face care cream",                         // Optional, (Type:String),                    Additional product SKU
     "skuExternal":"DERM-62 krem do twarzy",                    // Optional, (Type:String),                    Additional product SKU, for example, from marketplace
     "additionalService":true,                                  // Optional, (Type:Boolean - By default:false),If the product is an additional service
