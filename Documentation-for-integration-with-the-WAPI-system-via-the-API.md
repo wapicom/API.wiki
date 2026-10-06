@@ -1660,6 +1660,41 @@ token: <a guid, provided specially for you>
     "description":"some text",                                 // Required, (Type:String),                    Description of the product, only numbers, Latin alphabet and symbols: -+_.,:;!?*'"%&#()[]
     "fullDescription":"some text",                             // Required, (Type:String),                    Extra information about the product, only numbers, Latin alphabet and symbols: -+_.,:;!?*'"%&#()[]
     "sku":"DERM-62",                                           // Required, (Type:String),                    Product SKU
+    "Category"                                                 // Required, (Type:String),                    Product category must be strictly one of the following: "Cosmetics", "Food group", "Nutra/Supplements", "Physical Products", "Others"
+    "Product type"                                             // Required, (Type:String),                    Product type is dependant on the Product Category field. "Product type" must match "Category": 
+<details>
+  <summary>"Category" - "Product type" dependency table: </summary>
+  
+| "Cosmetics"   | "Food group" | "Nutra/Supplements"    | "Physical Products" | "Others"     |
+| ------------- | ------------ | ---------------------- | ------------------- | ------------ |
+| Cosmetics     | Food         | Anti-Aging             | Adult toys          | Carton boxes |
+| Gels & creams |              | Beauty and health      | Bags                | Catalogs     |
+| Skin Care     |              | Cognitive Support      | Clothes             | Manuals      |
+|               |              | Cystitis               | Electronics         | Scratchcards |
+|               |              | Dental Tools           | Household           | Other        |
+|               |              | Diabetes               | Pet Food            |  |
+|               |              | Fungi                  | Souvenirs           |  |
+|               |              | Hair Care              |    |  |
+|               |              | Hearing                |    |  |
+|               |              | Heart Health           |    |  |
+|               |              | Hemorrhoids            |    |  |
+|               |              | Hypertension           |    |  |
+|               |              | Intimate Care          |    |  |
+|               |              | Joint Health           |    |  |
+|               |              | Parasites              |    |  |
+|               |              | Potency                |    |  |
+|               |              | Prostate Support       |    |  |
+|               |              | Respiratory            |    |  |
+|               |              | Sleep Support          |    |  |
+|               |              | Sports nutrition       |    |  |
+|               |              | Stress Relief          |    |  |
+|               |              | Supplements & Vitamins |    |  |
+|               |              | Veins                  |    |  |
+|               |              | Vision                 |    |  |
+|               |              | Weight loss            |    |  |
+
+</details>
+
     "skuAdditional":"Face care cream",                         // Optional, (Type:String),                    Additional product SKU
     "skuExternal":"DERM-62 krem do twarzy",                    // Optional, (Type:String),                    Additional product SKU, for example, from marketplace
     "additionalService":true,                                  // Optional, (Type:Boolean - By default:false),If the product is an additional service
