@@ -1684,7 +1684,7 @@ token: <a guid, provided specially for you>
 |               |              | Weight loss            |    |  |
 
 </details>
-```
+
 **Body:**
 ```js
 [
