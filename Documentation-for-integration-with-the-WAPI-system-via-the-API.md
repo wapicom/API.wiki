@@ -362,7 +362,6 @@ _Please fill in "Receiver" for Mexico orders in this format:_
     "id":"NTM07M",                                       // Required,   (Type: String),   Сode of a pickup point
     "description":"Vicino all'ospedale di Arco" ,        // Required,   (Type: String),   Some additional information
     "name":"point NTM07M",                               // Required,   (Type: String),   Name of a pickup point
-    "country":"IT",                                      // Required,   (Type: String),   Code of a country in Alpha-2 code
     "zipCode":"38062",                                   // Required,   (Type: String),   ZipCode of a pickup point
     "city":"Arco",                                       // Required,   (Type: String),   City of a pickup point
     "address":"Via Francesco II di Borbone, 12"          // Required,   (Type: String),   An address of a pickup point
