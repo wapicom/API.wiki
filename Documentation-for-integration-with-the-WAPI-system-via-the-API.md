@@ -123,6 +123,9 @@ Link to the production user interface: https://ui.wapi.com/ (please ask your man
 | DEWH7   | Germany| DHL |
 | DEWH7   | Germany| PostAT |
 | DEWH7   | Germany| DPD |
+| ITWH3   | Italy | BRT |
+| ITWH3   | Italy | GLS |
+| ITWH3   | Italy | Poste italiane |
 | ITWH6   | Italy | SDA |
 | ITWH6   | Italy | BRT |
 | PLWH1   | Poland | DPD PL |
@@ -142,8 +145,7 @@ Link to the production user interface: https://ui.wapi.com/ (please ask your man
 | BGWH2   | Romania | FanCourier |
 | BGWH2   | Romania | Ekont |
 | BGWH2   | Romania | Packeta |
-| BGWH2   | Romania | Speedy |
-| BGWH2   | Romania | GLS |
+| BGWH2   | Romania | ExpressOne |
 | BGWH4   | Bulgaria | Cargus  |
 | BGWH4   | Bulgaria | Sameday |
 | BGWH4   | Bulgaria | GLS     |
@@ -178,13 +180,15 @@ Link to the production user interface: https://ui.wapi.com/ (please ask your man
 | ESWH3   | Spain | Nacex |
 | ESWH3   | Spain | GLS |
 | ESWH4   | Spain | CorreosExpress |
+| ESWH4   | Spain | Correos Standart |
 | ESWH4   | Spain | CTT |
-| ESWH4   | Spain | Nacex |
 | ESWH4   | Spain | GLS |
 | ESWH5   | Spain |  TIPSA |
 | ESWH5   | Spain | CorreosExpress |
 | ESWH5   | Spain | Nacex |
 | ESWH5   | Spain | CTT |
+| ESWH5   | Spain | GLS |
+| ESWH5   | Spain | Inpost |
 | UKWH1   | United Kingdom | DPD |
 | UKWH1   | United Kingdom | Evri |
 | UKWH1   | United Kingdom | Royal Mail |
@@ -635,6 +639,9 @@ The validation rules at each level are listed below (will be updated over time).
 | SPS  | Address |  Must be no longer than 70 characters |  Address exceeds 70 symbols  |
 | SPS  | Full name |  Must be no longer than 35 characters |  Full name exceeds 35 symbols  |
 | GLS  | Comment |  Must be no longer than 58 characters |    |
+| SEUR  | Full name |  Must be no longer than 50 characters | Full name exceeds 50 symbols    |
+| SEUR  | Address|  Must be no longer than 70 characters | Address exceeds 70 symbols    |
+
 
 </details>
 
