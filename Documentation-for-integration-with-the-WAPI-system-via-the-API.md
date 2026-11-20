@@ -621,13 +621,15 @@ The validation rules at each level are listed below (will be updated over time).
 | Nacex  | Comment  |  Shouldn't contain cyrillic symbols  |  Comment contains cyrillic symbols  |
 | Nacex  | City  |  Shouldn't contain cyrillic symbols  |  City contains cyrillic symbols  |
 | Ekont  | Pickup point description  |  Shouldn't contain any characters except numbers and @ |  PickupPoint Description contents incorrect value  |
-| SDA  | Address |  Must be no longer than 30 characters |  Address exceeds 30 symbols  |
+| SDA  | Address |  Must be no longer than 32 characters |  Address exceeds 32 symbols  |
 | SDA  | Comment |  Must be no longer than 30 characters |  Comment exceeds 30 symbols  |
+| Poste Italiane  | Address |  Must be no longer than 32 characters |  Address exceeds 32 symbols  |
 | Nacex  | Zip-code |  ZIP must be like XXXX-XXX (for Portugal) |  ZIP must be like XXXX-XXX  |
 | BRT  | Address |  Must be no longer than 35 characters |  Address exceeds 35 symbols  |
 | BRT  | Address |  Shouldn't contain cyrillic symbols | Address contains cyrillic symbols  |
 | BRT  | Comment |  Must be no longer than 70 characters |   Comment exceeds 70 symbols  |
 | BRT  | Comment |  Shouldn't contain cyrillic symbols |  Comment contains cyrillic symbols |
+| BRT  | Full name |  Must be no longer than 35 characters|  Fullname exceeds 35 symbols  |
 | Packeta  | City  |  Must be no longer than 32 characters   |  City exceeds 32 symbols  |
 | Overseas Express  | Address  |  Must be no longer than 70 characters   |  Address exceeds 70 symbols |
 | DHL  | Address |  Must be no longer than 50 characters |  Address exceeds 50 symbols  |
