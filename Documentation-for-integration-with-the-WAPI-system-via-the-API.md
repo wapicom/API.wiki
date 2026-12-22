@@ -222,7 +222,6 @@ token: <a guid, provided specially for you>
     "externalNumber":"982782587RR"                         // Optional,  (Type: String, Integer - By default: ""), External order number from a marketplace or something like that
   },
 
-"antiFraud":true                                           // Optional, (Type: Boolean), Activate WAPIChecker for this order. Use it only if the WAPIChecker type is set to "Required by order" (this should be managed in the subscription settings).
 "date":"2023-04-25T10:54:12",                              // Required,  (Type: String),                           String with a date of the order in UTC
 "taxIncludedInPrice":true,                                 // Optional,  (Type: Boolean - By default: true),       Used for the invoices for the orders to the customs zone. If you specify it as "false" - you need to fill "tax" field in the product line section
 "comment":"some comment ",                                 // Optional,  (Type: String - By default: ""),          Shipment label comment, Recommended length - maximum 30 characters (depending on courier service)
@@ -400,7 +399,6 @@ _Please fill in "Receiver" for Mexico orders in this format:_
   "success": true,
   "errorMessage": null,
   "warehouse": "ESWH3",
-  "antiFraudResult": {}                          // Depends on the subscription type (described below). This is returned when the WAPIChecker type is set to "All orders", or when it is set to "Required by order" and "antiFraud": true is included in the order creation request.
   "statusInfo": "Rubiks cube twist",
   "data": {
     "uuid": "a8b38af4-110d-11ef-abc3-40b076915bcc",
@@ -416,7 +414,6 @@ _Please fill in "Receiver" for Mexico orders in this format:_
   "success": false,
   "errorMessage": null,
   "warehouse": null,
-  "antiFraudResult": {}                          // Depends on the subscription type (described below). This is returned when the WAPIChecker type is set to "All orders", or when it is set to "Required by order" and "antiFraud": true is included in the order creation request.
   "statusInfo": "Not enough stock",
   "data": {
     "uuid": "a8b38af4-110d-11ef-abc3-40b076915bcc",
@@ -432,7 +429,6 @@ _Please fill in "Receiver" for Mexico orders in this format:_
   "success": true,
   "errorMessage": null,
   "warehouse": "ESWH3",
-  "antiFraudResult": {}                          // Depends on the subscription type (described below). This is returned when the WAPIChecker type is set to "All orders", or when it is set to "Required by order" and "antiFraud": true is included in the order creation request.
   "statusInfo": "Rubiks cube twist",
   "data": {
     "uuid": "a8b38af4-110d-11ef-abc3-40b076915bcc",
@@ -447,7 +443,6 @@ _Please fill in "Receiver" for Mexico orders in this format:_
 {
   "success": false,
   "errorMessage": "Validation error: incorrect zipcode",
-  "antiFraudResult": {}                          // Depends on the subscription type (described below). This is returned when the WAPIChecker type is set to "All orders", or when it is set to "Required by order" and "antiFraud": true is included in the order creation request.
   "warehouse": null,
   "statusInfo": null,
   "data": {
@@ -457,90 +452,7 @@ _Please fill in "Receiver" for Mexico orders in this format:_
 "status": null
 }
 ```
-### WAPIChecker result
-```js
-//If WAPIChecker subscription type is "Detailed Scoring & Recommendation Check", then the response for antiFraudResult is:
-{
-"subscription": "Detailed Scoring & Recommendation Check",
-"zone": "Red",                    // "Grey", "Yellow", "Green", "Red" 
-"action": "Allow",                //  "Allow", "Block"
-"status": "Red zone",             // Information about the current zone (can be managed in your subscription settings)
-"result": {
-"ordersCount": 5,                 // Orders count by the phone number
-"successful": 1,                  // Delivered orders
-"failure": 4,                     // Returned orders
-"inTransit": 1,                   // In transit orders
-"buyout": 20,                     // Buyout in %
-"averageCheck": 82.4, 
-"lastOrderDate": "2023-04-25T10:54:12",
-"averageProductsCount": 2.8, 
-"productsTypes": {
-"Supplements & Vitamins ": {
-"ordersCount": 1,
-"successful": 0,
-"failure": 1,
-"inTransit": 1,    
-"zone": "Red",        
-"buyout": 0,
-"averageCheck": 0,
-"averageProductsCount": 1,
-"orderHasProduct": false
-},
-"Potency": {
-"ordersCount": 5,
-"successful": 1,
-"failure": 4,
-"inTransit": 1,    
-"zone": "Red",  
-"buyout": 20,
-"averageCheck": 82.4,
-"averageProductsCount": 2.6,
-"orderHasProduct": true // will be "true" if current order includes this product type
-}
-}
-}
-}
-```
 
-
-```js
-//If WAPIChecker subscription type is "Advanced Сheck", then the response for antiFraudResult is:
-{
-"subscription": "Advanced Сheck",
-"zone": "Red",
-"action": "Allow",
-"status": "Red zone",
-"result": {
-"ordersCount": 34,
-"successful": 1,
-"lastOrderDate": "2023-04-25T10:54:12",
-"failure": 33,
-"inTransit": 1,    
-"buyout": 3,
-"productsTypes": [
-"Beauty and health",
-"Catalogs",
-"Heart",
-"Potency",
-"Prostate Support",
-"Scratchcards",
-"Supplements & Vitamins "
-],
-"averageCheck": 116.88,
-"averageProductsCount": 4.29
-}
-}
-```
-```js
-//If WAPIChecker subscription type is "Standard Check", then the response for antiFraudResult is:
-
-{
-"subscription": "Standard Check",
-"zone": "Red",
-"action": "Allow",
-"status": "Red zone"
-}
-```
 
 ## How to edit order to WAPI
 
@@ -1896,23 +1808,7 @@ token: <a guid, provided specially for you>
 ]
 ```
 
-## How to check phone number by WAPIChecker
->`POST /AntiFraudByPhoneNumber
 
-**Headers:**
-```text
-content-type: application/json
-token: <a guid, provided specially for you>
-```
-**Body:**
-```js
-{
-    "phoneNumber":"+351XXXXXXXXX", /// Phone number
-    "country": "PT"                /// Country code
-}
-```
-**Response:**
-see [WAPIChecker result](https://github.com/wapicom/API/wiki/Documentation-for-integration-with-the-WAPI-system-via-the-API#wapichecker-result)
 
 ### Payment by Link
 **1.** The POST request is executed in the same way with the data you transfer to our database.
